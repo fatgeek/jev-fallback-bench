@@ -1,0 +1,258 @@
+{
+ "opentdb_jev": {
+  "n": 1000,
+  "accuracy": 0.842,
+  "errors": 0,
+  "p50": 0.097,
+  "p90": 0.122,
+  "p99": 0.193,
+  "max": 0.345,
+  "confidence_buckets": [
+   {
+    "from": 0,
+    "to": 0.3,
+    "n": 113,
+    "accuracy": 0.381
+   },
+   {
+    "from": 0.3,
+    "to": 0.5,
+    "n": 100,
+    "accuracy": 0.62
+   },
+   {
+    "from": 0.5,
+    "to": 0.7,
+    "n": 101,
+    "accuracy": 0.693
+   },
+   {
+    "from": 0.7,
+    "to": 0.8,
+    "n": 42,
+    "accuracy": 0.762
+   },
+   {
+    "from": 0.8,
+    "to": 0.9,
+    "n": 42,
+    "accuracy": 0.881
+   },
+   {
+    "from": 0.9,
+    "to": 1.0,
+    "n": 602,
+    "accuracy": 0.993
+   }
+  ]
+ },
+ "bakeoff_100": {
+  "jev": {
+   "n": 100,
+   "accuracy": 0.97,
+   "unparsed_or_error": 0,
+   "p50": 0.062,
+   "p90": 0.078,
+   "p99": 0.124,
+   "max": 0.124
+  },
+  "anthropic_claude-haiku-5.5": {
+   "n": 100,
+   "accuracy": 0.92,
+   "unparsed_or_error": 0,
+   "p50": 0.579,
+   "p90": 0.818,
+   "p99": 0.995,
+   "max": 0.995
+  },
+  "google_gemini-3.1-flash-lite": {
+   "n": 100,
+   "accuracy": 0.97,
+   "unparsed_or_error": 0,
+   "p50": 0.388,
+   "p90": 0.52,
+   "p99": 0.653,
+   "max": 0.653
+  },
+  "mistralai_mistral-small-2603": {
+   "n": 100,
+   "accuracy": 0.89,
+   "unparsed_or_error": 0,
+   "p50": 0.41,
+   "p90": 0.713,
+   "p99": 1.699,
+   "max": 1.699
+  },
+  "openai_gpt-oss-120b": {
+   "n": 100,
+   "accuracy": 0.78,
+   "unparsed_or_error": 19,
+   "p50": 0.312,
+   "p90": 0.523,
+   "p99": 0.738,
+   "max": 0.738
+  }
+ },
+ "full_912": {
+  "jev": {
+   "n": 912,
+   "accuracy": 0.932,
+   "p50": 0.062,
+   "p90": 0.077,
+   "p99": 0.13,
+   "max": 0.223
+  },
+  "gemini": {
+   "n": 912,
+   "accuracy": 0.966,
+   "p50": 0.336,
+   "p90": 0.44,
+   "p99": 0.654,
+   "max": 1.14
+  },
+  "jev_misses": 62,
+  "gemini_right_on_jev_misses": 49,
+  "jev_conf_below_0.8": {
+   "n": 206,
+   "jev_accuracy": 0.723,
+   "gemini_accuracy": 0.893
+  },
+  "jev_confidence_buckets": [
+   {
+    "from": 0,
+    "to": 0.3,
+    "n": 42,
+    "accuracy": 0.476
+   },
+   {
+    "from": 0.3,
+    "to": 0.5,
+    "n": 58,
+    "accuracy": 0.672
+   },
+   {
+    "from": 0.5,
+    "to": 0.7,
+    "n": 66,
+    "accuracy": 0.848
+   },
+   {
+    "from": 0.7,
+    "to": 0.8,
+    "n": 40,
+    "accuracy": 0.85
+   },
+   {
+    "from": 0.8,
+    "to": 0.9,
+    "n": 71,
+    "accuracy": 0.972
+   },
+   {
+    "from": 0.9,
+    "to": 1.0,
+    "n": 635,
+    "accuracy": 0.995
+   }
+  ]
+ },
+ "policy_jev_then_gemini": {
+  "accuracy": 0.97,
+  "escalated_share": 0.226,
+  "p50": 0.064,
+  "p90": 0.412,
+  "p99": 0.53,
+  "max": 0.959,
+  "rule": "Jev first; ask Gemini if Jev confidence < 0.8 or Jev slower than 0.5 s"
+ },
+ "policy_parallel_both": {
+  "accuracy": 0.97,
+  "p50": 0.064,
+  "p90": 0.347,
+  "p99": 0.464,
+  "max": 0.9
+ },
+ "ocr_desktop": {
+  "n": 912,
+  "ocr_secs": {
+   "p50": 1.345,
+   "p90": 1.56,
+   "p99": 1.923,
+   "max": 2.193
+  },
+  "accuracy_from_ocr_text": 0.967,
+  "answered_by": {
+   "backup": 212,
+   "jev": 700
+  },
+  "answer_secs": {
+   "p50": 0.072,
+   "p90": 0.44,
+   "p99": 0.615,
+   "max": 0.713
+  },
+  "total_secs": {
+   "p50": 1.461,
+   "p90": 1.848,
+   "p99": 2.167,
+   "max": 2.627
+  }
+ },
+ "phone_run1": {
+  "images": 912,
+  "completed": 912,
+  "accuracy": 0.964,
+  "stages_p50": {
+   "cap_s": 0.345,
+   "locate_s": 0.548,
+   "ocr_s": 0.831,
+   "answer_s": 0.241,
+   "tap_s": 0.066
+  },
+  "pipeline_s": {
+   "p50": 2.095,
+   "p90": 2.566,
+   "p99": 2.927,
+   "max": 3.176
+  },
+  "ocr_clue_exact": 868,
+  "ocr_choices_exact_all4": 857,
+  "misses": 33,
+  "misses_with_imperfect_ocr": 5,
+  "answered_by": {
+   "backup": {
+    "n": 211,
+    "accuracy": 0.877
+   },
+   "jev": {
+    "n": 698,
+    "accuracy": 0.99
+   },
+   "jev-late": {
+    "n": 3,
+    "accuracy": 1.0
+   }
+  }
+ },
+ "phone_fast": {
+  "images": 912,
+  "completed": 911,
+  "errors": [
+   "layout not found (0 answer boxes)"
+  ],
+  "accuracy": 0.97,
+  "pipeline_s": {
+   "p50": 0.913,
+   "p90": 1.359,
+   "p99": 1.65,
+   "max": 2.607
+  },
+  "stages_p50": {
+   "cap_s": 0.338,
+   "locate_s": 0.015,
+   "ocr_s": 0.199,
+   "answer_s": 0.24,
+   "tap_s": 0.073
+  }
+ }
+}

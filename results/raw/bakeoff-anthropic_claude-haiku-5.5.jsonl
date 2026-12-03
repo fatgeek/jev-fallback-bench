@@ -1,0 +1,100 @@
+{"i": 137, "secs": 0.54, "pick": 0, "ok": true, "error": null, "provider": "Amazon Bedrock", "reasoning_tokens": 0}
+{"i": 582, "secs": 0.554, "pick": 0, "ok": true, "error": null, "provider": "Amazon Bedrock", "reasoning_tokens": 0}
+{"i": 867, "secs": 0.57, "pick": 0, "ok": true, "error": null, "provider": "Amazon Bedrock", "reasoning_tokens": 0}
+{"i": 821, "secs": 0.541, "pick": 1, "ok": true, "error": null, "provider": "Amazon Bedrock", "reasoning_tokens": 0}
+{"i": 782, "secs": 0.711, "pick": 0, "ok": true, "error": null, "provider": "Amazon Bedrock", "reasoning_tokens": 0}
+{"i": 64, "secs": 0.604, "pick": 2, "ok": true, "error": null, "provider": "Amazon Bedrock", "reasoning_tokens": 0}
+{"i": 261, "secs": 0.84, "pick": 3, "ok": true, "error": null, "provider": "Amazon Bedrock", "reasoning_tokens": 0}
+{"i": 120, "secs": 0.788, "pick": 1, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 0}
+{"i": 507, "secs": 0.879, "pick": 0, "ok": true, "error": null, "provider": "Amazon Bedrock", "reasoning_tokens": 0}
+{"i": 779, "secs": 0.649, "pick": 3, "ok": true, "error": null, "provider": "Amazon Bedrock", "reasoning_tokens": 0}
+{"i": 460, "secs": 0.616, "pick": 3, "ok": true, "error": null, "provider": "Amazon Bedrock", "reasoning_tokens": 0}
+{"i": 483, "secs": 0.854, "pick": 0, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 0}
+{"i": 667, "secs": 0.632, "pick": 3, "ok": true, "error": null, "provider": "Amazon Bedrock", "reasoning_tokens": 0}
+{"i": 388, "secs": 0.514, "pick": 1, "ok": true, "error": null, "provider": "Amazon Bedrock", "reasoning_tokens": 0}
+{"i": 807, "secs": 0.632, "pick": 0, "ok": true, "error": null, "provider": "Amazon Bedrock", "reasoning_tokens": 0}
+{"i": 214, "secs": 0.501, "pick": 0, "ok": true, "error": null, "provider": "Amazon Bedrock", "reasoning_tokens": 0}
+{"i": 96, "secs": 0.576, "pick": 3, "ok": true, "error": null, "provider": "Amazon Bedrock", "reasoning_tokens": 0}
+{"i": 499, "secs": 0.747, "pick": 2, "ok": true, "error": null, "provider": "Amazon Bedrock", "reasoning_tokens": 0}
+{"i": 29, "secs": 0.582, "pick": 2, "ok": true, "error": null, "provider": "Amazon Bedrock", "reasoning_tokens": 0}
+{"i": 855, "secs": 0.617, "pick": 1, "ok": true, "error": null, "provider": "Amazon Bedrock", "reasoning_tokens": 0}
+{"i": 399, "secs": 0.542, "pick": 3, "ok": true, "error": null, "provider": "Amazon Bedrock", "reasoning_tokens": 0}
+{"i": 443, "secs": 0.571, "pick": 1, "ok": true, "error": null, "provider": "Amazon Bedrock", "reasoning_tokens": 0}
+{"i": 622, "secs": 0.529, "pick": 2, "ok": true, "error": null, "provider": "Amazon Bedrock", "reasoning_tokens": 0}
+{"i": 780, "secs": 0.573, "pick": 0, "ok": false, "error": null, "provider": "Amazon Bedrock", "reasoning_tokens": 0}
+{"i": 785, "secs": 0.59, "pick": 2, "ok": true, "error": null, "provider": "Amazon Bedrock", "reasoning_tokens": 0}
+{"i": 2, "secs": 0.448, "pick": 1, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 0}
+{"i": 712, "secs": 0.549, "pick": 2, "ok": true, "error": null, "provider": "Amazon Bedrock", "reasoning_tokens": 0}
+{"i": 456, "secs": 0.479, "pick": 1, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 0}
+{"i": 272, "secs": 0.411, "pick": 3, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 0}
+{"i": 738, "secs": 0.442, "pick": 2, "ok": false, "error": null, "provider": "Google", "reasoning_tokens": 0}
+{"i": 908, "secs": 0.658, "pick": 2, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 0}
+{"i": 234, "secs": 0.661, "pick": 3, "ok": true, "error": null, "provider": "Amazon Bedrock", "reasoning_tokens": 0}
+{"i": 605, "secs": 0.499, "pick": 2, "ok": true, "error": null, "provider": "Amazon Bedrock", "reasoning_tokens": 0}
+{"i": 104, "secs": 0.466, "pick": 3, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 0}
+{"i": 325, "secs": 0.548, "pick": 2, "ok": false, "error": null, "provider": "Amazon Bedrock", "reasoning_tokens": 0}
+{"i": 31, "secs": 0.574, "pick": 3, "ok": true, "error": null, "provider": "Amazon Bedrock", "reasoning_tokens": 0}
+{"i": 22, "secs": 0.602, "pick": 0, "ok": false, "error": null, "provider": "Amazon Bedrock", "reasoning_tokens": 0}
+{"i": 26, "secs": 0.963, "pick": 1, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 0}
+{"i": 665, "secs": 0.508, "pick": 1, "ok": true, "error": null, "provider": "Amazon Bedrock", "reasoning_tokens": 0}
+{"i": 554, "secs": 0.773, "pick": 0, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 0}
+{"i": 9, "secs": 0.71, "pick": 3, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 0}
+{"i": 390, "secs": 0.682, "pick": 2, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 0}
+{"i": 702, "secs": 0.612, "pick": 3, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 0}
+{"i": 221, "secs": 0.637, "pick": 2, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 0}
+{"i": 432, "secs": 0.818, "pick": 0, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 0}
+{"i": 743, "secs": 0.425, "pick": 2, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 0}
+{"i": 893, "secs": 0.605, "pick": 2, "ok": true, "error": null, "provider": "Amazon Bedrock", "reasoning_tokens": 0}
+{"i": 540, "secs": 0.524, "pick": 2, "ok": true, "error": null, "provider": "Amazon Bedrock", "reasoning_tokens": 0}
+{"i": 227, "secs": 0.454, "pick": 1, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 0}
+{"i": 907, "secs": 0.574, "pick": 0, "ok": true, "error": null, "provider": "Amazon Bedrock", "reasoning_tokens": 0}
+{"i": 448, "secs": 0.565, "pick": 0, "ok": true, "error": null, "provider": "Amazon Bedrock", "reasoning_tokens": 0}
+{"i": 903, "secs": 0.995, "pick": 2, "ok": true, "error": null, "provider": "Azure", "reasoning_tokens": 0}
+{"i": 566, "secs": 0.701, "pick": 0, "ok": true, "error": null, "provider": "Azure", "reasoning_tokens": 0}
+{"i": 238, "secs": 0.838, "pick": 2, "ok": false, "error": null, "provider": "Anthropic", "reasoning_tokens": 0}
+{"i": 353, "secs": 0.871, "pick": 1, "ok": true, "error": null, "provider": "Azure", "reasoning_tokens": 0}
+{"i": 236, "secs": 0.632, "pick": 0, "ok": false, "error": null, "provider": "Azure", "reasoning_tokens": 0}
+{"i": 693, "secs": 0.591, "pick": 1, "ok": true, "error": null, "provider": "Amazon Bedrock", "reasoning_tokens": 0}
+{"i": 224, "secs": 0.666, "pick": 3, "ok": true, "error": null, "provider": "Azure", "reasoning_tokens": 0}
+{"i": 902, "secs": 0.741, "pick": 3, "ok": true, "error": null, "provider": "Azure", "reasoning_tokens": 0}
+{"i": 470, "secs": 0.402, "pick": 3, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 0}
+{"i": 296, "secs": 0.753, "pick": 2, "ok": true, "error": null, "provider": "Azure", "reasoning_tokens": 0}
+{"i": 875, "secs": 0.938, "pick": 0, "ok": true, "error": null, "provider": "Azure", "reasoning_tokens": 0}
+{"i": 426, "secs": 0.67, "pick": 3, "ok": true, "error": null, "provider": "Azure", "reasoning_tokens": 0}
+{"i": 569, "secs": 0.495, "pick": 3, "ok": true, "error": null, "provider": "Azure", "reasoning_tokens": 0}
+{"i": 657, "secs": 0.682, "pick": 2, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 0}
+{"i": 102, "secs": 0.701, "pick": 3, "ok": true, "error": null, "provider": "Amazon Bedrock", "reasoning_tokens": 0}
+{"i": 190, "secs": 0.615, "pick": 3, "ok": true, "error": null, "provider": "Amazon Bedrock", "reasoning_tokens": 0}
+{"i": 644, "secs": 0.587, "pick": 2, "ok": true, "error": null, "provider": "Azure", "reasoning_tokens": 0}
+{"i": 741, "secs": 0.537, "pick": 3, "ok": true, "error": null, "provider": "Amazon Bedrock", "reasoning_tokens": 0}
+{"i": 303, "secs": 0.691, "pick": 1, "ok": true, "error": null, "provider": "Azure", "reasoning_tokens": 0}
+{"i": 123, "secs": 0.596, "pick": 1, "ok": false, "error": null, "provider": "Azure", "reasoning_tokens": 0}
+{"i": 760, "secs": 0.544, "pick": 2, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 0}
+{"i": 340, "secs": 0.404, "pick": 3, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 0}
+{"i": 882, "secs": 0.574, "pick": 2, "ok": true, "error": null, "provider": "Amazon Bedrock", "reasoning_tokens": 0}
+{"i": 728, "secs": 0.563, "pick": 1, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 0}
+{"i": 512, "secs": 0.355, "pick": 0, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 0}
+{"i": 909, "secs": 0.537, "pick": 2, "ok": true, "error": null, "provider": "Amazon Bedrock", "reasoning_tokens": 0}
+{"i": 519, "secs": 0.506, "pick": 0, "ok": true, "error": null, "provider": "Azure", "reasoning_tokens": 0}
+{"i": 686, "secs": 0.529, "pick": 1, "ok": true, "error": null, "provider": "Amazon Bedrock", "reasoning_tokens": 0}
+{"i": 194, "secs": 0.546, "pick": 1, "ok": true, "error": null, "provider": "Amazon Bedrock", "reasoning_tokens": 0}
+{"i": 310, "secs": 0.572, "pick": 3, "ok": true, "error": null, "provider": "Amazon Bedrock", "reasoning_tokens": 0}
+{"i": 290, "secs": 0.595, "pick": 1, "ok": false, "error": null, "provider": "Google", "reasoning_tokens": 0}
+{"i": 601, "secs": 0.567, "pick": 1, "ok": true, "error": null, "provider": "Azure", "reasoning_tokens": 0}
+{"i": 511, "secs": 0.421, "pick": 1, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 0}
+{"i": 517, "secs": 0.525, "pick": 1, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 0}
+{"i": 402, "secs": 0.708, "pick": 1, "ok": true, "error": null, "provider": "Azure", "reasoning_tokens": 0}
+{"i": 603, "secs": 0.412, "pick": 1, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 0}
+{"i": 35, "secs": 0.586, "pick": 3, "ok": true, "error": null, "provider": "Amazon Bedrock", "reasoning_tokens": 0}
+{"i": 491, "secs": 0.612, "pick": 0, "ok": true, "error": null, "provider": "Azure", "reasoning_tokens": 0}
+{"i": 248, "secs": 0.63, "pick": 1, "ok": true, "error": null, "provider": "Azure", "reasoning_tokens": 0}
+{"i": 761, "secs": 0.554, "pick": 3, "ok": true, "error": null, "provider": "Amazon Bedrock", "reasoning_tokens": 0}
+{"i": 816, "secs": 0.575, "pick": 3, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 0}
+{"i": 413, "secs": 0.645, "pick": 0, "ok": true, "error": null, "provider": "Amazon Bedrock", "reasoning_tokens": 0}
+{"i": 424, "secs": 0.641, "pick": 1, "ok": true, "error": null, "provider": "Amazon Bedrock", "reasoning_tokens": 0}
+{"i": 680, "secs": 0.525, "pick": 0, "ok": true, "error": null, "provider": "Amazon Bedrock", "reasoning_tokens": 0}
+{"i": 177, "secs": 0.311, "pick": 0, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 0}
+{"i": 375, "secs": 0.483, "pick": 0, "ok": true, "error": null, "provider": "Azure", "reasoning_tokens": 0}
+{"i": 561, "secs": 0.954, "pick": 3, "ok": true, "error": null, "provider": "Amazon Bedrock", "reasoning_tokens": 0}
+{"i": 719, "secs": 0.507, "pick": 0, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 0}
+{"i": 794, "secs": 0.438, "pick": 2, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 0}

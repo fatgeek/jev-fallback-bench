@@ -1,0 +1,8 @@
+{"question": "This metal, symbol Fe, rusts when it meets water and oxygen", "choices": ["Iron", "Tin", "Lead", "Zinc"], "correct_index": 0}
+{"question": "A fortnight is this many days", "choices": ["Ten", "Twelve", "Fourteen", "Twenty-one"], "correct_index": 2}
+{"question": "The longest river in South America empties into this ocean", "choices": ["Pacific", "Atlantic", "Indian", "Arctic"], "correct_index": 1}
+{"question": "Water boils at 100 degrees on this temperature scale named for a Swedish astronomer", "choices": ["Fahrenheit", "Kelvin", "Rankine", "Celsius"], "correct_index": 3}
+{"question": "This planet has the shortest year in our solar system", "choices": ["Venus", "Mercury", "Mars", "Earth"], "correct_index": 1}
+{"question": "In chess, this piece can only move diagonally", "choices": ["Rook", "Knight", "Bishop", "King"], "correct_index": 2}
+{"question": "A haiku traditionally has this many syllables in all", "choices": ["Seventeen", "Fourteen", "Twelve", "Nineteen"], "correct_index": 0}
+{"question": "This gas makes up most of the air we breathe", "choices": ["Oxygen", "Carbon dioxide", "Argon", "Nitrogen"], "correct_index": 3}

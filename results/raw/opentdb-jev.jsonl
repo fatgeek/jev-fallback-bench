@@ -1,0 +1,1000 @@
+{"i": 1, "category": "Entertainment: Musicals & Theatres", "difficulty": "medium", "secs": 0.258, "tokens": 340, "confidence": 1.0, "ok": true, "error": false}
+{"i": 2, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.246, "tokens": 334, "confidence": 1.0, "ok": true, "error": false}
+{"i": 3, "category": "Entertainment: Film", "difficulty": "medium", "secs": 0.238, "tokens": 338, "confidence": 1.0, "ok": true, "error": false}
+{"i": 4, "category": "Sports", "difficulty": "medium", "secs": 0.237, "tokens": 343, "confidence": 1.0, "ok": true, "error": false}
+{"i": 5, "category": "Entertainment: Video Games", "difficulty": "easy", "secs": 0.263, "tokens": 346, "confidence": 0.47, "ok": true, "error": false}
+{"i": 6, "category": "Entertainment: Music", "difficulty": "hard", "secs": 0.251, "tokens": 334, "confidence": 0.08, "ok": false, "error": false}
+{"i": 7, "category": "History", "difficulty": "easy", "secs": 0.261, "tokens": 332, "confidence": 0.92, "ok": true, "error": false}
+{"i": 8, "category": "History", "difficulty": "medium", "secs": 0.193, "tokens": 349, "confidence": 1.0, "ok": true, "error": false}
+{"i": 9, "category": "Entertainment: Video Games", "difficulty": "hard", "secs": 0.057, "tokens": 348, "confidence": 0.33, "ok": false, "error": false}
+{"i": 10, "category": "Entertainment: Books", "difficulty": "easy", "secs": 0.108, "tokens": 329, "confidence": 1.0, "ok": true, "error": false}
+{"i": 11, "category": "Geography", "difficulty": "medium", "secs": 0.09, "tokens": 323, "confidence": 1.0, "ok": true, "error": false}
+{"i": 12, "category": "Sports", "difficulty": "easy", "secs": 0.117, "tokens": 320, "confidence": 1.0, "ok": true, "error": false}
+{"i": 13, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.116, "tokens": 330, "confidence": 0.15, "ok": false, "error": false}
+{"i": 14, "category": "Entertainment: Japanese Anime & Manga", "difficulty": "medium", "secs": 0.068, "tokens": 343, "confidence": 1.0, "ok": true, "error": false}
+{"i": 15, "category": "Geography", "difficulty": "medium", "secs": 0.096, "tokens": 321, "confidence": 1.0, "ok": true, "error": false}
+{"i": 16, "category": "Entertainment: Television", "difficulty": "medium", "secs": 0.102, "tokens": 331, "confidence": 0.76, "ok": true, "error": false}
+{"i": 17, "category": "Science: Mathematics", "difficulty": "medium", "secs": 0.1, "tokens": 344, "confidence": 1.0, "ok": true, "error": false}
+{"i": 18, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.062, "tokens": 331, "confidence": 0.29, "ok": false, "error": false}
+{"i": 19, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.088, "tokens": 333, "confidence": 0.13, "ok": true, "error": false}
+{"i": 20, "category": "Entertainment: Video Games", "difficulty": "easy", "secs": 0.1, "tokens": 333, "confidence": 0.47, "ok": true, "error": false}
+{"i": 21, "category": "Mythology", "difficulty": "hard", "secs": 0.091, "tokens": 338, "confidence": 1.0, "ok": true, "error": false}
+{"i": 22, "category": "Science: Mathematics", "difficulty": "hard", "secs": 0.112, "tokens": 334, "confidence": 1.0, "ok": true, "error": false}
+{"i": 23, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.076, "tokens": 334, "confidence": 0.89, "ok": true, "error": false}
+{"i": 24, "category": "Mythology", "difficulty": "easy", "secs": 0.095, "tokens": 327, "confidence": 1.0, "ok": true, "error": false}
+{"i": 25, "category": "Science: Gadgets", "difficulty": "medium", "secs": 0.113, "tokens": 328, "confidence": 1.0, "ok": true, "error": false}
+{"i": 26, "category": "Entertainment: Film", "difficulty": "hard", "secs": 0.069, "tokens": 337, "confidence": 0.68, "ok": true, "error": false}
+{"i": 27, "category": "Geography", "difficulty": "medium", "secs": 0.096, "tokens": 323, "confidence": 0.65, "ok": true, "error": false}
+{"i": 28, "category": "Science & Nature", "difficulty": "medium", "secs": 0.098, "tokens": 345, "confidence": 0.91, "ok": true, "error": false}
+{"i": 29, "category": "Mythology", "difficulty": "medium", "secs": 0.11, "tokens": 325, "confidence": 0.95, "ok": true, "error": false}
+{"i": 30, "category": "Entertainment: Music", "difficulty": "medium", "secs": 0.097, "tokens": 338, "confidence": 0.35, "ok": true, "error": false}
+{"i": 31, "category": "Entertainment: Film", "difficulty": "medium", "secs": 0.079, "tokens": 347, "confidence": 1.0, "ok": true, "error": false}
+{"i": 32, "category": "Entertainment: Video Games", "difficulty": "easy", "secs": 0.097, "tokens": 336, "confidence": 1.0, "ok": true, "error": false}
+{"i": 33, "category": "Geography", "difficulty": "easy", "secs": 0.121, "tokens": 321, "confidence": 1.0, "ok": true, "error": false}
+{"i": 34, "category": "Art", "difficulty": "medium", "secs": 0.127, "tokens": 322, "confidence": 1.0, "ok": true, "error": false}
+{"i": 35, "category": "Politics", "difficulty": "medium", "secs": 0.143, "tokens": 343, "confidence": 1.0, "ok": true, "error": false}
+{"i": 36, "category": "Sports", "difficulty": "medium", "secs": 0.063, "tokens": 340, "confidence": 1.0, "ok": true, "error": false}
+{"i": 37, "category": "Entertainment: Music", "difficulty": "easy", "secs": 0.112, "tokens": 347, "confidence": 1.0, "ok": true, "error": false}
+{"i": 38, "category": "Entertainment: Video Games", "difficulty": "easy", "secs": 0.153, "tokens": 321, "confidence": 1.0, "ok": true, "error": false}
+{"i": 39, "category": "Celebrities", "difficulty": "easy", "secs": 0.115, "tokens": 326, "confidence": 0.51, "ok": true, "error": false}
+{"i": 40, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.108, "tokens": 336, "confidence": 0.37, "ok": false, "error": false}
+{"i": 41, "category": "Entertainment: Japanese Anime & Manga", "difficulty": "medium", "secs": 0.065, "tokens": 336, "confidence": 1.0, "ok": true, "error": false}
+{"i": 42, "category": "General Knowledge", "difficulty": "medium", "secs": 0.095, "tokens": 349, "confidence": 0.6, "ok": true, "error": false}
+{"i": 43, "category": "Entertainment: Television", "difficulty": "medium", "secs": 0.119, "tokens": 328, "confidence": 0.63, "ok": true, "error": false}
+{"i": 44, "category": "Entertainment: Cartoon & Animations", "difficulty": "hard", "secs": 0.112, "tokens": 335, "confidence": 1.0, "ok": true, "error": false}
+{"i": 45, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.106, "tokens": 337, "confidence": 0.17, "ok": true, "error": false}
+{"i": 46, "category": "Entertainment: Film", "difficulty": "medium", "secs": 0.059, "tokens": 331, "confidence": 1.0, "ok": true, "error": false}
+{"i": 47, "category": "Science: Computers", "difficulty": "easy", "secs": 0.11, "tokens": 349, "confidence": 1.0, "ok": true, "error": false}
+{"i": 48, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.086, "tokens": 358, "confidence": 0.77, "ok": true, "error": false}
+{"i": 49, "category": "Entertainment: Music", "difficulty": "medium", "secs": 0.083, "tokens": 348, "confidence": 0.05, "ok": false, "error": false}
+{"i": 50, "category": "Science: Computers", "difficulty": "medium", "secs": 0.097, "tokens": 333, "confidence": 1.0, "ok": true, "error": false}
+{"i": 51, "category": "Entertainment: Video Games", "difficulty": "easy", "secs": 0.068, "tokens": 334, "confidence": 0.27, "ok": true, "error": false}
+{"i": 52, "category": "Entertainment: Video Games", "difficulty": "easy", "secs": 0.079, "tokens": 323, "confidence": 0.41, "ok": true, "error": false}
+{"i": 53, "category": "Politics", "difficulty": "medium", "secs": 0.128, "tokens": 337, "confidence": 1.0, "ok": true, "error": false}
+{"i": 54, "category": "History", "difficulty": "medium", "secs": 0.1, "tokens": 334, "confidence": 0.99, "ok": true, "error": false}
+{"i": 55, "category": "Sports", "difficulty": "medium", "secs": 0.105, "tokens": 337, "confidence": 0.36, "ok": true, "error": false}
+{"i": 56, "category": "Geography", "difficulty": "medium", "secs": 0.091, "tokens": 321, "confidence": 0.35, "ok": true, "error": false}
+{"i": 57, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.098, "tokens": 345, "confidence": 0.25, "ok": true, "error": false}
+{"i": 58, "category": "Entertainment: Comics", "difficulty": "medium", "secs": 0.1, "tokens": 327, "confidence": 0.24, "ok": true, "error": false}
+{"i": 59, "category": "Geography", "difficulty": "medium", "secs": 0.099, "tokens": 336, "confidence": 1.0, "ok": true, "error": false}
+{"i": 60, "category": "Entertainment: Video Games", "difficulty": "hard", "secs": 0.109, "tokens": 345, "confidence": 0.32, "ok": true, "error": false}
+{"i": 61, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.105, "tokens": 335, "confidence": 1.0, "ok": true, "error": false}
+{"i": 62, "category": "Entertainment: Music", "difficulty": "hard", "secs": 0.104, "tokens": 339, "confidence": 0.4, "ok": false, "error": false}
+{"i": 63, "category": "Entertainment: Music", "difficulty": "medium", "secs": 0.114, "tokens": 341, "confidence": 1.0, "ok": true, "error": false}
+{"i": 64, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.127, "tokens": 332, "confidence": 0.92, "ok": true, "error": false}
+{"i": 65, "category": "Entertainment: Music", "difficulty": "medium", "secs": 0.115, "tokens": 318, "confidence": 0.67, "ok": true, "error": false}
+{"i": 66, "category": "Entertainment: Music", "difficulty": "hard", "secs": 0.062, "tokens": 322, "confidence": 0.19, "ok": true, "error": false}
+{"i": 67, "category": "Entertainment: Board Games", "difficulty": "easy", "secs": 0.084, "tokens": 321, "confidence": 1.0, "ok": true, "error": false}
+{"i": 68, "category": "Entertainment: Video Games", "difficulty": "easy", "secs": 0.095, "tokens": 333, "confidence": 1.0, "ok": true, "error": false}
+{"i": 69, "category": "Entertainment: Music", "difficulty": "medium", "secs": 0.057, "tokens": 331, "confidence": 1.0, "ok": true, "error": false}
+{"i": 70, "category": "General Knowledge", "difficulty": "easy", "secs": 0.1, "tokens": 325, "confidence": 1.0, "ok": true, "error": false}
+{"i": 71, "category": "Entertainment: Film", "difficulty": "easy", "secs": 0.104, "tokens": 325, "confidence": 1.0, "ok": true, "error": false}
+{"i": 72, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.102, "tokens": 338, "confidence": 1.0, "ok": true, "error": false}
+{"i": 73, "category": "Entertainment: Music", "difficulty": "hard", "secs": 0.085, "tokens": 333, "confidence": 0.6, "ok": true, "error": false}
+{"i": 74, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.098, "tokens": 329, "confidence": 0.67, "ok": true, "error": false}
+{"i": 75, "category": "Entertainment: Music", "difficulty": "medium", "secs": 0.102, "tokens": 325, "confidence": 0.24, "ok": false, "error": false}
+{"i": 76, "category": "Entertainment: Television", "difficulty": "medium", "secs": 0.062, "tokens": 345, "confidence": 1.0, "ok": true, "error": false}
+{"i": 77, "category": "General Knowledge", "difficulty": "easy", "secs": 0.098, "tokens": 359, "confidence": 0.56, "ok": true, "error": false}
+{"i": 78, "category": "Entertainment: Video Games", "difficulty": "hard", "secs": 0.12, "tokens": 336, "confidence": 0.32, "ok": true, "error": false}
+{"i": 79, "category": "Entertainment: Music", "difficulty": "medium", "secs": 0.075, "tokens": 333, "confidence": 0.13, "ok": false, "error": false}
+{"i": 80, "category": "Sports", "difficulty": "medium", "secs": 0.089, "tokens": 327, "confidence": 0.81, "ok": true, "error": false}
+{"i": 81, "category": "Entertainment: Books", "difficulty": "hard", "secs": 0.137, "tokens": 339, "confidence": 1.0, "ok": true, "error": false}
+{"i": 82, "category": "Sports", "difficulty": "medium", "secs": 0.157, "tokens": 332, "confidence": 1.0, "ok": true, "error": false}
+{"i": 83, "category": "Entertainment: Japanese Anime & Manga", "difficulty": "medium", "secs": 0.096, "tokens": 328, "confidence": 0.79, "ok": false, "error": false}
+{"i": 84, "category": "Entertainment: Japanese Anime & Manga", "difficulty": "medium", "secs": 0.096, "tokens": 341, "confidence": 1.0, "ok": true, "error": false}
+{"i": 85, "category": "Entertainment: Music", "difficulty": "hard", "secs": 0.098, "tokens": 331, "confidence": 0.93, "ok": true, "error": false}
+{"i": 86, "category": "Sports", "difficulty": "medium", "secs": 0.059, "tokens": 348, "confidence": 0.96, "ok": true, "error": false}
+{"i": 87, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.144, "tokens": 358, "confidence": 0.29, "ok": false, "error": false}
+{"i": 88, "category": "History", "difficulty": "hard", "secs": 0.132, "tokens": 340, "confidence": 1.0, "ok": true, "error": false}
+{"i": 89, "category": "Entertainment: Japanese Anime & Manga", "difficulty": "medium", "secs": 0.103, "tokens": 338, "confidence": 0.19, "ok": true, "error": false}
+{"i": 90, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.1, "tokens": 332, "confidence": 0.55, "ok": false, "error": false}
+{"i": 91, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.064, "tokens": 331, "confidence": 1.0, "ok": true, "error": false}
+{"i": 92, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.169, "tokens": 340, "confidence": 0.15, "ok": false, "error": false}
+{"i": 93, "category": "Entertainment: Cartoon & Animations", "difficulty": "medium", "secs": 0.105, "tokens": 334, "confidence": 0.64, "ok": true, "error": false}
+{"i": 94, "category": "Entertainment: Musicals & Theatres", "difficulty": "medium", "secs": 0.133, "tokens": 339, "confidence": 1.0, "ok": true, "error": false}
+{"i": 95, "category": "Entertainment: Board Games", "difficulty": "hard", "secs": 0.059, "tokens": 345, "confidence": 0.39, "ok": true, "error": false}
+{"i": 96, "category": "Entertainment: Japanese Anime & Manga", "difficulty": "medium", "secs": 0.108, "tokens": 346, "confidence": 0.6, "ok": false, "error": false}
+{"i": 97, "category": "General Knowledge", "difficulty": "medium", "secs": 0.104, "tokens": 346, "confidence": 0.57, "ok": true, "error": false}
+{"i": 98, "category": "Entertainment: Film", "difficulty": "easy", "secs": 0.103, "tokens": 336, "confidence": 0.71, "ok": false, "error": false}
+{"i": 99, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.137, "tokens": 345, "confidence": 0.63, "ok": false, "error": false}
+{"i": 100, "category": "Entertainment: Television", "difficulty": "easy", "secs": 0.096, "tokens": 336, "confidence": 1.0, "ok": true, "error": false}
+{"i": 101, "category": "Entertainment: Video Games", "difficulty": "easy", "secs": 0.072, "tokens": 334, "confidence": 0.47, "ok": true, "error": false}
+{"i": 102, "category": "Entertainment: Cartoon & Animations", "difficulty": "hard", "secs": 0.122, "tokens": 361, "confidence": 0.49, "ok": true, "error": false}
+{"i": 103, "category": "Science: Computers", "difficulty": "easy", "secs": 0.088, "tokens": 322, "confidence": 1.0, "ok": true, "error": false}
+{"i": 104, "category": "General Knowledge", "difficulty": "hard", "secs": 0.066, "tokens": 326, "confidence": 1.0, "ok": true, "error": false}
+{"i": 105, "category": "Entertainment: Film", "difficulty": "easy", "secs": 0.11, "tokens": 336, "confidence": 0.51, "ok": true, "error": false}
+{"i": 106, "category": "Celebrities", "difficulty": "hard", "secs": 0.096, "tokens": 330, "confidence": 0.64, "ok": true, "error": false}
+{"i": 107, "category": "Science & Nature", "difficulty": "easy", "secs": 0.079, "tokens": 322, "confidence": 1.0, "ok": true, "error": false}
+{"i": 108, "category": "Entertainment: Music", "difficulty": "hard", "secs": 0.093, "tokens": 352, "confidence": 0.29, "ok": true, "error": false}
+{"i": 109, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.092, "tokens": 353, "confidence": 1.0, "ok": true, "error": false}
+{"i": 110, "category": "Celebrities", "difficulty": "medium", "secs": 0.087, "tokens": 326, "confidence": 0.56, "ok": true, "error": false}
+{"i": 111, "category": "General Knowledge", "difficulty": "hard", "secs": 0.063, "tokens": 336, "confidence": 0.97, "ok": true, "error": false}
+{"i": 112, "category": "History", "difficulty": "hard", "secs": 0.109, "tokens": 329, "confidence": 0.96, "ok": true, "error": false}
+{"i": 113, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.113, "tokens": 324, "confidence": 1.0, "ok": true, "error": false}
+{"i": 114, "category": "Entertainment: Video Games", "difficulty": "hard", "secs": 0.139, "tokens": 346, "confidence": 0.21, "ok": false, "error": false}
+{"i": 115, "category": "Entertainment: Television", "difficulty": "easy", "secs": 0.085, "tokens": 330, "confidence": 1.0, "ok": true, "error": false}
+{"i": 116, "category": "Entertainment: Books", "difficulty": "hard", "secs": 0.104, "tokens": 373, "confidence": 1.0, "ok": true, "error": false}
+{"i": 117, "category": "Entertainment: Film", "difficulty": "medium", "secs": 0.062, "tokens": 357, "confidence": 0.91, "ok": true, "error": false}
+{"i": 118, "category": "Science & Nature", "difficulty": "hard", "secs": 0.104, "tokens": 331, "confidence": 1.0, "ok": true, "error": false}
+{"i": 119, "category": "Sports", "difficulty": "medium", "secs": 0.095, "tokens": 330, "confidence": 0.43, "ok": true, "error": false}
+{"i": 120, "category": "General Knowledge", "difficulty": "easy", "secs": 0.064, "tokens": 327, "confidence": 1.0, "ok": true, "error": false}
+{"i": 121, "category": "History", "difficulty": "hard", "secs": 0.102, "tokens": 321, "confidence": 1.0, "ok": true, "error": false}
+{"i": 122, "category": "Sports", "difficulty": "medium", "secs": 0.091, "tokens": 325, "confidence": 1.0, "ok": true, "error": false}
+{"i": 123, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.072, "tokens": 326, "confidence": 1.0, "ok": true, "error": false}
+{"i": 124, "category": "Entertainment: Music", "difficulty": "medium", "secs": 0.095, "tokens": 344, "confidence": 0.96, "ok": true, "error": false}
+{"i": 125, "category": "General Knowledge", "difficulty": "medium", "secs": 0.123, "tokens": 334, "confidence": 1.0, "ok": true, "error": false}
+{"i": 126, "category": "Geography", "difficulty": "hard", "secs": 0.111, "tokens": 329, "confidence": 1.0, "ok": true, "error": false}
+{"i": 127, "category": "Entertainment: Cartoon & Animations", "difficulty": "medium", "secs": 0.117, "tokens": 342, "confidence": 0.08, "ok": false, "error": false}
+{"i": 128, "category": "Entertainment: Comics", "difficulty": "hard", "secs": 0.067, "tokens": 334, "confidence": 1.0, "ok": true, "error": false}
+{"i": 129, "category": "Sports", "difficulty": "easy", "secs": 0.111, "tokens": 333, "confidence": 0.39, "ok": true, "error": false}
+{"i": 130, "category": "Entertainment: Music", "difficulty": "medium", "secs": 0.115, "tokens": 340, "confidence": 0.92, "ok": true, "error": false}
+{"i": 131, "category": "Entertainment: Video Games", "difficulty": "hard", "secs": 0.104, "tokens": 319, "confidence": 1.0, "ok": true, "error": false}
+{"i": 132, "category": "Entertainment: Video Games", "difficulty": "easy", "secs": 0.112, "tokens": 330, "confidence": 1.0, "ok": true, "error": false}
+{"i": 133, "category": "General Knowledge", "difficulty": "easy", "secs": 0.069, "tokens": 324, "confidence": 1.0, "ok": true, "error": false}
+{"i": 134, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.102, "tokens": 346, "confidence": 0.17, "ok": true, "error": false}
+{"i": 135, "category": "Science: Computers", "difficulty": "hard", "secs": 0.093, "tokens": 336, "confidence": 1.0, "ok": true, "error": false}
+{"i": 136, "category": "Animals", "difficulty": "hard", "secs": 0.093, "tokens": 320, "confidence": 0.57, "ok": true, "error": false}
+{"i": 137, "category": "Geography", "difficulty": "medium", "secs": 0.093, "tokens": 320, "confidence": 1.0, "ok": true, "error": false}
+{"i": 138, "category": "Entertainment: Video Games", "difficulty": "hard", "secs": 0.064, "tokens": 332, "confidence": 0.84, "ok": true, "error": false}
+{"i": 139, "category": "Entertainment: Music", "difficulty": "easy", "secs": 0.077, "tokens": 327, "confidence": 0.96, "ok": true, "error": false}
+{"i": 140, "category": "History", "difficulty": "medium", "secs": 0.1, "tokens": 335, "confidence": 1.0, "ok": true, "error": false}
+{"i": 141, "category": "Entertainment: Television", "difficulty": "medium", "secs": 0.086, "tokens": 355, "confidence": 0.45, "ok": false, "error": false}
+{"i": 142, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.07, "tokens": 347, "confidence": 0.21, "ok": false, "error": false}
+{"i": 143, "category": "Entertainment: Cartoon & Animations", "difficulty": "medium", "secs": 0.079, "tokens": 345, "confidence": 0.84, "ok": true, "error": false}
+{"i": 144, "category": "Entertainment: Video Games", "difficulty": "easy", "secs": 0.079, "tokens": 334, "confidence": 0.31, "ok": true, "error": false}
+{"i": 145, "category": "Entertainment: Video Games", "difficulty": "easy", "secs": 0.14, "tokens": 337, "confidence": 0.21, "ok": false, "error": false}
+{"i": 146, "category": "Sports", "difficulty": "medium", "secs": 0.102, "tokens": 326, "confidence": 0.8, "ok": true, "error": false}
+{"i": 147, "category": "Entertainment: Film", "difficulty": "medium", "secs": 0.102, "tokens": 330, "confidence": 1.0, "ok": true, "error": false}
+{"i": 148, "category": "Entertainment: Music", "difficulty": "medium", "secs": 0.079, "tokens": 333, "confidence": 0.4, "ok": true, "error": false}
+{"i": 149, "category": "Science & Nature", "difficulty": "medium", "secs": 0.108, "tokens": 323, "confidence": 1.0, "ok": true, "error": false}
+{"i": 150, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.06, "tokens": 329, "confidence": 0.25, "ok": false, "error": false}
+{"i": 151, "category": "History", "difficulty": "medium", "secs": 0.104, "tokens": 331, "confidence": 1.0, "ok": true, "error": false}
+{"i": 152, "category": "Entertainment: Television", "difficulty": "medium", "secs": 0.102, "tokens": 328, "confidence": 1.0, "ok": true, "error": false}
+{"i": 153, "category": "Science & Nature", "difficulty": "hard", "secs": 0.127, "tokens": 323, "confidence": 1.0, "ok": true, "error": false}
+{"i": 154, "category": "Entertainment: Film", "difficulty": "hard", "secs": 0.073, "tokens": 350, "confidence": 0.24, "ok": true, "error": false}
+{"i": 155, "category": "Science: Mathematics", "difficulty": "medium", "secs": 0.1, "tokens": 333, "confidence": 1.0, "ok": true, "error": false}
+{"i": 156, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.077, "tokens": 358, "confidence": 0.45, "ok": true, "error": false}
+{"i": 157, "category": "Entertainment: Japanese Anime & Manga", "difficulty": "medium", "secs": 0.1, "tokens": 328, "confidence": 1.0, "ok": true, "error": false}
+{"i": 158, "category": "Science: Computers", "difficulty": "medium", "secs": 0.093, "tokens": 327, "confidence": 1.0, "ok": true, "error": false}
+{"i": 159, "category": "Entertainment: Music", "difficulty": "easy", "secs": 0.1, "tokens": 349, "confidence": 1.0, "ok": true, "error": false}
+{"i": 160, "category": "Entertainment: Television", "difficulty": "medium", "secs": 0.113, "tokens": 333, "confidence": 0.97, "ok": true, "error": false}
+{"i": 161, "category": "Entertainment: Television", "difficulty": "easy", "secs": 0.097, "tokens": 334, "confidence": 1.0, "ok": true, "error": false}
+{"i": 162, "category": "Entertainment: Cartoon & Animations", "difficulty": "hard", "secs": 0.085, "tokens": 336, "confidence": 0.96, "ok": true, "error": false}
+{"i": 163, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.101, "tokens": 335, "confidence": 0.36, "ok": false, "error": false}
+{"i": 164, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.127, "tokens": 327, "confidence": 0.64, "ok": false, "error": false}
+{"i": 165, "category": "General Knowledge", "difficulty": "hard", "secs": 0.099, "tokens": 332, "confidence": 0.79, "ok": true, "error": false}
+{"i": 166, "category": "Entertainment: Video Games", "difficulty": "easy", "secs": 0.104, "tokens": 324, "confidence": 0.52, "ok": true, "error": false}
+{"i": 167, "category": "Vehicles", "difficulty": "medium", "secs": 0.085, "tokens": 337, "confidence": 0.65, "ok": true, "error": false}
+{"i": 168, "category": "Entertainment: Japanese Anime & Manga", "difficulty": "medium", "secs": 0.064, "tokens": 332, "confidence": 1.0, "ok": true, "error": false}
+{"i": 169, "category": "History", "difficulty": "medium", "secs": 0.096, "tokens": 330, "confidence": 1.0, "ok": true, "error": false}
+{"i": 170, "category": "General Knowledge", "difficulty": "easy", "secs": 0.098, "tokens": 337, "confidence": 1.0, "ok": true, "error": false}
+{"i": 171, "category": "Entertainment: Books", "difficulty": "medium", "secs": 0.085, "tokens": 331, "confidence": 1.0, "ok": true, "error": false}
+{"i": 172, "category": "Entertainment: Television", "difficulty": "easy", "secs": 0.109, "tokens": 336, "confidence": 0.83, "ok": true, "error": false}
+{"i": 173, "category": "History", "difficulty": "medium", "secs": 0.063, "tokens": 335, "confidence": 1.0, "ok": true, "error": false}
+{"i": 174, "category": "Celebrities", "difficulty": "easy", "secs": 0.088, "tokens": 351, "confidence": 1.0, "ok": true, "error": false}
+{"i": 175, "category": "History", "difficulty": "hard", "secs": 0.162, "tokens": 343, "confidence": 1.0, "ok": true, "error": false}
+{"i": 176, "category": "History", "difficulty": "hard", "secs": 0.1, "tokens": 359, "confidence": 0.44, "ok": true, "error": false}
+{"i": 177, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.1, "tokens": 334, "confidence": 0.44, "ok": true, "error": false}
+{"i": 178, "category": "Geography", "difficulty": "medium", "secs": 0.105, "tokens": 324, "confidence": 0.99, "ok": true, "error": false}
+{"i": 179, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.094, "tokens": 327, "confidence": 0.44, "ok": true, "error": false}
+{"i": 180, "category": "Entertainment: Japanese Anime & Manga", "difficulty": "easy", "secs": 0.079, "tokens": 324, "confidence": 0.56, "ok": false, "error": false}
+{"i": 181, "category": "Entertainment: Video Games", "difficulty": "easy", "secs": 0.102, "tokens": 338, "confidence": 1.0, "ok": true, "error": false}
+{"i": 182, "category": "Entertainment: Japanese Anime & Manga", "difficulty": "medium", "secs": 0.097, "tokens": 338, "confidence": 1.0, "ok": true, "error": false}
+{"i": 183, "category": "Science & Nature", "difficulty": "medium", "secs": 0.12, "tokens": 321, "confidence": 1.0, "ok": true, "error": false}
+{"i": 184, "category": "Mythology", "difficulty": "hard", "secs": 0.103, "tokens": 337, "confidence": 1.0, "ok": true, "error": false}
+{"i": 185, "category": "Entertainment: Television", "difficulty": "hard", "secs": 0.072, "tokens": 336, "confidence": 0.75, "ok": true, "error": false}
+{"i": 186, "category": "Entertainment: Comics", "difficulty": "medium", "secs": 0.107, "tokens": 336, "confidence": 0.23, "ok": true, "error": false}
+{"i": 187, "category": "Entertainment: Video Games", "difficulty": "easy", "secs": 0.089, "tokens": 342, "confidence": 0.53, "ok": true, "error": false}
+{"i": 188, "category": "Politics", "difficulty": "medium", "secs": 0.105, "tokens": 331, "confidence": 0.81, "ok": false, "error": false}
+{"i": 189, "category": "Science & Nature", "difficulty": "hard", "secs": 0.08, "tokens": 321, "confidence": 1.0, "ok": true, "error": false}
+{"i": 190, "category": "Entertainment: Board Games", "difficulty": "medium", "secs": 0.104, "tokens": 341, "confidence": 0.16, "ok": false, "error": false}
+{"i": 191, "category": "Entertainment: Film", "difficulty": "medium", "secs": 0.076, "tokens": 330, "confidence": 0.59, "ok": true, "error": false}
+{"i": 192, "category": "Entertainment: Film", "difficulty": "hard", "secs": 0.085, "tokens": 340, "confidence": 0.97, "ok": true, "error": false}
+{"i": 193, "category": "Art", "difficulty": "easy", "secs": 0.072, "tokens": 333, "confidence": 1.0, "ok": true, "error": false}
+{"i": 194, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.143, "tokens": 339, "confidence": 0.29, "ok": false, "error": false}
+{"i": 195, "category": "Sports", "difficulty": "hard", "secs": 0.098, "tokens": 321, "confidence": 0.99, "ok": true, "error": false}
+{"i": 196, "category": "Science: Gadgets", "difficulty": "medium", "secs": 0.082, "tokens": 328, "confidence": 1.0, "ok": true, "error": false}
+{"i": 197, "category": "Entertainment: Music", "difficulty": "medium", "secs": 0.1, "tokens": 331, "confidence": 0.43, "ok": false, "error": false}
+{"i": 198, "category": "General Knowledge", "difficulty": "medium", "secs": 0.063, "tokens": 353, "confidence": 0.92, "ok": true, "error": false}
+{"i": 199, "category": "Entertainment: Television", "difficulty": "easy", "secs": 0.109, "tokens": 337, "confidence": 1.0, "ok": true, "error": false}
+{"i": 200, "category": "Art", "difficulty": "medium", "secs": 0.089, "tokens": 331, "confidence": 1.0, "ok": true, "error": false}
+{"i": 201, "category": "Science & Nature", "difficulty": "medium", "secs": 0.155, "tokens": 325, "confidence": 1.0, "ok": true, "error": false}
+{"i": 202, "category": "Entertainment: Japanese Anime & Manga", "difficulty": "medium", "secs": 0.093, "tokens": 349, "confidence": 0.2, "ok": false, "error": false}
+{"i": 203, "category": "Science: Mathematics", "difficulty": "medium", "secs": 0.08, "tokens": 336, "confidence": 0.79, "ok": true, "error": false}
+{"i": 204, "category": "Entertainment: Music", "difficulty": "medium", "secs": 0.083, "tokens": 324, "confidence": 0.45, "ok": false, "error": false}
+{"i": 205, "category": "Politics", "difficulty": "medium", "secs": 0.132, "tokens": 337, "confidence": 0.96, "ok": true, "error": false}
+{"i": 206, "category": "Geography", "difficulty": "medium", "secs": 0.103, "tokens": 322, "confidence": 0.71, "ok": true, "error": false}
+{"i": 207, "category": "Science: Mathematics", "difficulty": "easy", "secs": 0.107, "tokens": 322, "confidence": 1.0, "ok": true, "error": false}
+{"i": 208, "category": "Entertainment: Books", "difficulty": "medium", "secs": 0.092, "tokens": 330, "confidence": 1.0, "ok": true, "error": false}
+{"i": 209, "category": "Entertainment: Video Games", "difficulty": "easy", "secs": 0.065, "tokens": 333, "confidence": 0.32, "ok": false, "error": false}
+{"i": 210, "category": "Animals", "difficulty": "hard", "secs": 0.098, "tokens": 326, "confidence": 1.0, "ok": true, "error": false}
+{"i": 211, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.127, "tokens": 338, "confidence": 0.37, "ok": true, "error": false}
+{"i": 212, "category": "Entertainment: Film", "difficulty": "easy", "secs": 0.107, "tokens": 329, "confidence": 1.0, "ok": true, "error": false}
+{"i": 213, "category": "Entertainment: Video Games", "difficulty": "easy", "secs": 0.093, "tokens": 333, "confidence": 0.6, "ok": true, "error": false}
+{"i": 214, "category": "Entertainment: Television", "difficulty": "easy", "secs": 0.076, "tokens": 343, "confidence": 0.57, "ok": true, "error": false}
+{"i": 215, "category": "Entertainment: Music", "difficulty": "easy", "secs": 0.098, "tokens": 336, "confidence": 1.0, "ok": true, "error": false}
+{"i": 216, "category": "Entertainment: Japanese Anime & Manga", "difficulty": "hard", "secs": 0.093, "tokens": 334, "confidence": 0.33, "ok": false, "error": false}
+{"i": 217, "category": "Celebrities", "difficulty": "medium", "secs": 0.078, "tokens": 354, "confidence": 1.0, "ok": true, "error": false}
+{"i": 218, "category": "Entertainment: Japanese Anime & Manga", "difficulty": "hard", "secs": 0.096, "tokens": 326, "confidence": 1.0, "ok": true, "error": false}
+{"i": 219, "category": "Mythology", "difficulty": "medium", "secs": 0.104, "tokens": 331, "confidence": 1.0, "ok": true, "error": false}
+{"i": 220, "category": "Entertainment: Books", "difficulty": "medium", "secs": 0.065, "tokens": 354, "confidence": 1.0, "ok": true, "error": false}
+{"i": 221, "category": "Science & Nature", "difficulty": "hard", "secs": 0.106, "tokens": 332, "confidence": 1.0, "ok": true, "error": false}
+{"i": 222, "category": "Entertainment: Video Games", "difficulty": "hard", "secs": 0.092, "tokens": 354, "confidence": 0.72, "ok": true, "error": false}
+{"i": 223, "category": "Entertainment: Music", "difficulty": "medium", "secs": 0.091, "tokens": 335, "confidence": 0.97, "ok": true, "error": false}
+{"i": 224, "category": "Entertainment: Music", "difficulty": "medium", "secs": 0.098, "tokens": 341, "confidence": 1.0, "ok": true, "error": false}
+{"i": 225, "category": "Science & Nature", "difficulty": "medium", "secs": 0.115, "tokens": 321, "confidence": 0.65, "ok": true, "error": false}
+{"i": 226, "category": "General Knowledge", "difficulty": "medium", "secs": 0.098, "tokens": 333, "confidence": 1.0, "ok": true, "error": false}
+{"i": 227, "category": "Entertainment: Japanese Anime & Manga", "difficulty": "easy", "secs": 0.059, "tokens": 340, "confidence": 1.0, "ok": true, "error": false}
+{"i": 228, "category": "Entertainment: Video Games", "difficulty": "hard", "secs": 0.084, "tokens": 345, "confidence": 0.09, "ok": false, "error": false}
+{"i": 229, "category": "Vehicles", "difficulty": "medium", "secs": 0.099, "tokens": 324, "confidence": 0.99, "ok": true, "error": false}
+{"i": 230, "category": "Politics", "difficulty": "medium", "secs": 0.129, "tokens": 335, "confidence": 1.0, "ok": true, "error": false}
+{"i": 231, "category": "Entertainment: Japanese Anime & Manga", "difficulty": "medium", "secs": 0.122, "tokens": 334, "confidence": 0.61, "ok": true, "error": false}
+{"i": 232, "category": "Entertainment: Video Games", "difficulty": "hard", "secs": 0.106, "tokens": 332, "confidence": 0.15, "ok": false, "error": false}
+{"i": 233, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.057, "tokens": 338, "confidence": 1.0, "ok": true, "error": false}
+{"i": 234, "category": "History", "difficulty": "medium", "secs": 0.081, "tokens": 335, "confidence": 0.35, "ok": true, "error": false}
+{"i": 235, "category": "Entertainment: Comics", "difficulty": "medium", "secs": 0.104, "tokens": 330, "confidence": 1.0, "ok": true, "error": false}
+{"i": 236, "category": "Entertainment: Cartoon & Animations", "difficulty": "medium", "secs": 0.062, "tokens": 337, "confidence": 0.85, "ok": true, "error": false}
+{"i": 237, "category": "Entertainment: Television", "difficulty": "easy", "secs": 0.115, "tokens": 344, "confidence": 0.63, "ok": false, "error": false}
+{"i": 238, "category": "Sports", "difficulty": "easy", "secs": 0.108, "tokens": 323, "confidence": 1.0, "ok": true, "error": false}
+{"i": 239, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.091, "tokens": 335, "confidence": 0.39, "ok": false, "error": false}
+{"i": 240, "category": "Entertainment: Video Games", "difficulty": "easy", "secs": 0.097, "tokens": 336, "confidence": 0.31, "ok": false, "error": false}
+{"i": 241, "category": "Entertainment: Video Games", "difficulty": "easy", "secs": 0.113, "tokens": 331, "confidence": 1.0, "ok": true, "error": false}
+{"i": 242, "category": "Mythology", "difficulty": "easy", "secs": 0.096, "tokens": 328, "confidence": 0.76, "ok": true, "error": false}
+{"i": 243, "category": "Entertainment: Japanese Anime & Manga", "difficulty": "medium", "secs": 0.06, "tokens": 345, "confidence": 0.48, "ok": false, "error": false}
+{"i": 244, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.107, "tokens": 334, "confidence": 0.25, "ok": false, "error": false}
+{"i": 245, "category": "General Knowledge", "difficulty": "medium", "secs": 0.097, "tokens": 326, "confidence": 1.0, "ok": true, "error": false}
+{"i": 246, "category": "Entertainment: Video Games", "difficulty": "hard", "secs": 0.077, "tokens": 338, "confidence": 0.33, "ok": false, "error": false}
+{"i": 247, "category": "General Knowledge", "difficulty": "medium", "secs": 0.093, "tokens": 321, "confidence": 1.0, "ok": true, "error": false}
+{"i": 248, "category": "General Knowledge", "difficulty": "hard", "secs": 0.092, "tokens": 332, "confidence": 0.39, "ok": true, "error": false}
+{"i": 249, "category": "Geography", "difficulty": "hard", "secs": 0.086, "tokens": 326, "confidence": 1.0, "ok": true, "error": false}
+{"i": 250, "category": "Entertainment: Video Games", "difficulty": "easy", "secs": 0.114, "tokens": 325, "confidence": 0.55, "ok": false, "error": false}
+{"i": 251, "category": "Entertainment: Music", "difficulty": "medium", "secs": 0.085, "tokens": 323, "confidence": 1.0, "ok": true, "error": false}
+{"i": 252, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.082, "tokens": 377, "confidence": 0.37, "ok": false, "error": false}
+{"i": 253, "category": "History", "difficulty": "medium", "secs": 0.066, "tokens": 348, "confidence": 1.0, "ok": true, "error": false}
+{"i": 254, "category": "Art", "difficulty": "medium", "secs": 0.112, "tokens": 326, "confidence": 0.99, "ok": true, "error": false}
+{"i": 255, "category": "Entertainment: Board Games", "difficulty": "easy", "secs": 0.098, "tokens": 355, "confidence": 1.0, "ok": true, "error": false}
+{"i": 256, "category": "Entertainment: Music", "difficulty": "easy", "secs": 0.097, "tokens": 329, "confidence": 1.0, "ok": true, "error": false}
+{"i": 257, "category": "Entertainment: Cartoon & Animations", "difficulty": "hard", "secs": 0.105, "tokens": 342, "confidence": 0.99, "ok": true, "error": false}
+{"i": 258, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.096, "tokens": 331, "confidence": 0.97, "ok": true, "error": false}
+{"i": 259, "category": "Entertainment: Books", "difficulty": "medium", "secs": 0.097, "tokens": 335, "confidence": 1.0, "ok": true, "error": false}
+{"i": 260, "category": "History", "difficulty": "medium", "secs": 0.067, "tokens": 339, "confidence": 1.0, "ok": true, "error": false}
+{"i": 261, "category": "Entertainment: Comics", "difficulty": "medium", "secs": 0.08, "tokens": 352, "confidence": 0.52, "ok": true, "error": false}
+{"i": 262, "category": "Entertainment: Film", "difficulty": "easy", "secs": 0.106, "tokens": 330, "confidence": 0.99, "ok": true, "error": false}
+{"i": 263, "category": "Geography", "difficulty": "easy", "secs": 0.096, "tokens": 328, "confidence": 1.0, "ok": true, "error": false}
+{"i": 264, "category": "General Knowledge", "difficulty": "hard", "secs": 0.102, "tokens": 341, "confidence": 0.56, "ok": true, "error": false}
+{"i": 265, "category": "General Knowledge", "difficulty": "hard", "secs": 0.061, "tokens": 331, "confidence": 0.43, "ok": true, "error": false}
+{"i": 266, "category": "Entertainment: Cartoon & Animations", "difficulty": "medium", "secs": 0.099, "tokens": 356, "confidence": 0.16, "ok": true, "error": false}
+{"i": 267, "category": "Entertainment: Cartoon & Animations", "difficulty": "medium", "secs": 0.099, "tokens": 338, "confidence": 0.48, "ok": true, "error": false}
+{"i": 268, "category": "Entertainment: Comics", "difficulty": "easy", "secs": 0.126, "tokens": 327, "confidence": 1.0, "ok": true, "error": false}
+{"i": 269, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.144, "tokens": 325, "confidence": 0.23, "ok": false, "error": false}
+{"i": 270, "category": "History", "difficulty": "hard", "secs": 0.065, "tokens": 340, "confidence": 1.0, "ok": true, "error": false}
+{"i": 271, "category": "Entertainment: Music", "difficulty": "medium", "secs": 0.088, "tokens": 339, "confidence": 0.79, "ok": true, "error": false}
+{"i": 272, "category": "Entertainment: Japanese Anime & Manga", "difficulty": "medium", "secs": 0.108, "tokens": 333, "confidence": 0.77, "ok": true, "error": false}
+{"i": 273, "category": "Science: Computers", "difficulty": "medium", "secs": 0.102, "tokens": 331, "confidence": 1.0, "ok": true, "error": false}
+{"i": 274, "category": "Entertainment: Video Games", "difficulty": "easy", "secs": 0.1, "tokens": 336, "confidence": 0.73, "ok": true, "error": false}
+{"i": 275, "category": "Entertainment: Music", "difficulty": "medium", "secs": 0.096, "tokens": 346, "confidence": 1.0, "ok": true, "error": false}
+{"i": 276, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.066, "tokens": 335, "confidence": 0.83, "ok": false, "error": false}
+{"i": 277, "category": "Entertainment: Film", "difficulty": "easy", "secs": 0.102, "tokens": 326, "confidence": 1.0, "ok": true, "error": false}
+{"i": 278, "category": "Entertainment: Film", "difficulty": "medium", "secs": 0.093, "tokens": 342, "confidence": 1.0, "ok": true, "error": false}
+{"i": 279, "category": "Science: Computers", "difficulty": "easy", "secs": 0.097, "tokens": 338, "confidence": 0.6, "ok": true, "error": false}
+{"i": 280, "category": "Geography", "difficulty": "hard", "secs": 0.118, "tokens": 326, "confidence": 0.91, "ok": true, "error": false}
+{"i": 281, "category": "Entertainment: Comics", "difficulty": "medium", "secs": 0.08, "tokens": 364, "confidence": 0.24, "ok": false, "error": false}
+{"i": 282, "category": "Entertainment: Comics", "difficulty": "medium", "secs": 0.094, "tokens": 344, "confidence": 1.0, "ok": true, "error": false}
+{"i": 283, "category": "Entertainment: Comics", "difficulty": "medium", "secs": 0.093, "tokens": 327, "confidence": 1.0, "ok": true, "error": false}
+{"i": 284, "category": "Entertainment: Video Games", "difficulty": "easy", "secs": 0.072, "tokens": 331, "confidence": 1.0, "ok": true, "error": false}
+{"i": 285, "category": "Geography", "difficulty": "medium", "secs": 0.097, "tokens": 344, "confidence": 0.45, "ok": true, "error": false}
+{"i": 286, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.109, "tokens": 328, "confidence": 0.87, "ok": false, "error": false}
+{"i": 287, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.107, "tokens": 336, "confidence": 0.51, "ok": false, "error": false}
+{"i": 288, "category": "Entertainment: Music", "difficulty": "easy", "secs": 0.103, "tokens": 334, "confidence": 1.0, "ok": true, "error": false}
+{"i": 289, "category": "Sports", "difficulty": "easy", "secs": 0.11, "tokens": 329, "confidence": 1.0, "ok": true, "error": false}
+{"i": 290, "category": "Entertainment: Music", "difficulty": "medium", "secs": 0.113, "tokens": 331, "confidence": 1.0, "ok": true, "error": false}
+{"i": 291, "category": "Animals", "difficulty": "hard", "secs": 0.071, "tokens": 336, "confidence": 1.0, "ok": true, "error": false}
+{"i": 292, "category": "Entertainment: Cartoon & Animations", "difficulty": "medium", "secs": 0.076, "tokens": 326, "confidence": 0.59, "ok": true, "error": false}
+{"i": 293, "category": "Science & Nature", "difficulty": "easy", "secs": 0.14, "tokens": 324, "confidence": 1.0, "ok": true, "error": false}
+{"i": 294, "category": "History", "difficulty": "medium", "secs": 0.114, "tokens": 330, "confidence": 1.0, "ok": true, "error": false}
+{"i": 295, "category": "Entertainment: Music", "difficulty": "medium", "secs": 0.111, "tokens": 335, "confidence": 0.71, "ok": true, "error": false}
+{"i": 296, "category": "Entertainment: Video Games", "difficulty": "easy", "secs": 0.101, "tokens": 325, "confidence": 0.99, "ok": true, "error": false}
+{"i": 297, "category": "Science: Computers", "difficulty": "hard", "secs": 0.078, "tokens": 336, "confidence": 0.71, "ok": true, "error": false}
+{"i": 298, "category": "Entertainment: Board Games", "difficulty": "hard", "secs": 0.063, "tokens": 335, "confidence": 0.36, "ok": false, "error": false}
+{"i": 299, "category": "Entertainment: Music", "difficulty": "easy", "secs": 0.112, "tokens": 337, "confidence": 0.87, "ok": true, "error": false}
+{"i": 300, "category": "Entertainment: Video Games", "difficulty": "easy", "secs": 0.099, "tokens": 331, "confidence": 1.0, "ok": true, "error": false}
+{"i": 301, "category": "Entertainment: Music", "difficulty": "medium", "secs": 0.061, "tokens": 334, "confidence": 1.0, "ok": true, "error": false}
+{"i": 302, "category": "Entertainment: Film", "difficulty": "easy", "secs": 0.165, "tokens": 350, "confidence": 0.41, "ok": true, "error": false}
+{"i": 303, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.094, "tokens": 327, "confidence": 0.99, "ok": true, "error": false}
+{"i": 304, "category": "Entertainment: Japanese Anime & Manga", "difficulty": "hard", "secs": 0.109, "tokens": 350, "confidence": 0.36, "ok": true, "error": false}
+{"i": 305, "category": "Entertainment: Books", "difficulty": "easy", "secs": 0.088, "tokens": 351, "confidence": 1.0, "ok": true, "error": false}
+{"i": 306, "category": "Science: Computers", "difficulty": "hard", "secs": 0.088, "tokens": 332, "confidence": 1.0, "ok": true, "error": false}
+{"i": 307, "category": "Entertainment: Japanese Anime & Manga", "difficulty": "hard", "secs": 0.118, "tokens": 332, "confidence": 0.51, "ok": true, "error": false}
+{"i": 308, "category": "Entertainment: Video Games", "difficulty": "easy", "secs": 0.106, "tokens": 325, "confidence": 0.44, "ok": true, "error": false}
+{"i": 309, "category": "History", "difficulty": "hard", "secs": 0.06, "tokens": 337, "confidence": 0.31, "ok": true, "error": false}
+{"i": 310, "category": "Science & Nature", "difficulty": "medium", "secs": 0.072, "tokens": 336, "confidence": 1.0, "ok": true, "error": false}
+{"i": 311, "category": "Entertainment: Film", "difficulty": "medium", "secs": 0.099, "tokens": 338, "confidence": 0.6, "ok": true, "error": false}
+{"i": 312, "category": "Entertainment: Music", "difficulty": "medium", "secs": 0.099, "tokens": 337, "confidence": 0.11, "ok": false, "error": false}
+{"i": 313, "category": "Entertainment: Film", "difficulty": "medium", "secs": 0.102, "tokens": 328, "confidence": 1.0, "ok": true, "error": false}
+{"i": 314, "category": "Entertainment: Cartoon & Animations", "difficulty": "easy", "secs": 0.345, "tokens": 341, "confidence": 0.83, "ok": true, "error": false}
+{"i": 315, "category": "Entertainment: Books", "difficulty": "hard", "secs": 0.112, "tokens": 331, "confidence": 1.0, "ok": true, "error": false}
+{"i": 316, "category": "Science & Nature", "difficulty": "medium", "secs": 0.099, "tokens": 329, "confidence": 0.99, "ok": true, "error": false}
+{"i": 317, "category": "Entertainment: Video Games", "difficulty": "hard", "secs": 0.095, "tokens": 335, "confidence": 0.95, "ok": true, "error": false}
+{"i": 318, "category": "Geography", "difficulty": "easy", "secs": 0.066, "tokens": 320, "confidence": 1.0, "ok": true, "error": false}
+{"i": 319, "category": "General Knowledge", "difficulty": "easy", "secs": 0.111, "tokens": 331, "confidence": 1.0, "ok": true, "error": false}
+{"i": 320, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.095, "tokens": 347, "confidence": 0.67, "ok": true, "error": false}
+{"i": 321, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.133, "tokens": 335, "confidence": 0.15, "ok": true, "error": false}
+{"i": 322, "category": "General Knowledge", "difficulty": "easy", "secs": 0.07, "tokens": 330, "confidence": 1.0, "ok": true, "error": false}
+{"i": 323, "category": "Entertainment: Television", "difficulty": "easy", "secs": 0.175, "tokens": 348, "confidence": 0.73, "ok": false, "error": false}
+{"i": 324, "category": "History", "difficulty": "medium", "secs": 0.108, "tokens": 350, "confidence": 1.0, "ok": true, "error": false}
+{"i": 325, "category": "Entertainment: Japanese Anime & Manga", "difficulty": "hard", "secs": 0.094, "tokens": 348, "confidence": 0.16, "ok": false, "error": false}
+{"i": 326, "category": "Celebrities", "difficulty": "medium", "secs": 0.175, "tokens": 336, "confidence": 1.0, "ok": true, "error": false}
+{"i": 327, "category": "Entertainment: Television", "difficulty": "medium", "secs": 0.066, "tokens": 334, "confidence": 0.79, "ok": true, "error": false}
+{"i": 328, "category": "Entertainment: Video Games", "difficulty": "easy", "secs": 0.099, "tokens": 321, "confidence": 1.0, "ok": true, "error": false}
+{"i": 329, "category": "Entertainment: Cartoon & Animations", "difficulty": "easy", "secs": 0.107, "tokens": 332, "confidence": 1.0, "ok": true, "error": false}
+{"i": 330, "category": "Entertainment: Music", "difficulty": "medium", "secs": 0.131, "tokens": 329, "confidence": 1.0, "ok": true, "error": false}
+{"i": 331, "category": "History", "difficulty": "hard", "secs": 0.125, "tokens": 346, "confidence": 1.0, "ok": true, "error": false}
+{"i": 332, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.071, "tokens": 322, "confidence": 0.17, "ok": true, "error": false}
+{"i": 333, "category": "Entertainment: Board Games", "difficulty": "easy", "secs": 0.104, "tokens": 332, "confidence": 0.4, "ok": false, "error": false}
+{"i": 334, "category": "General Knowledge", "difficulty": "medium", "secs": 0.096, "tokens": 323, "confidence": 1.0, "ok": true, "error": false}
+{"i": 335, "category": "Entertainment: Japanese Anime & Manga", "difficulty": "medium", "secs": 0.07, "tokens": 355, "confidence": 1.0, "ok": true, "error": false}
+{"i": 336, "category": "Entertainment: Film", "difficulty": "medium", "secs": 0.093, "tokens": 331, "confidence": 1.0, "ok": true, "error": false}
+{"i": 337, "category": "Geography", "difficulty": "easy", "secs": 0.092, "tokens": 333, "confidence": 1.0, "ok": true, "error": false}
+{"i": 338, "category": "Science: Computers", "difficulty": "easy", "secs": 0.128, "tokens": 322, "confidence": 1.0, "ok": true, "error": false}
+{"i": 339, "category": "Entertainment: Television", "difficulty": "easy", "secs": 0.082, "tokens": 328, "confidence": 1.0, "ok": true, "error": false}
+{"i": 340, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.144, "tokens": 324, "confidence": 0.95, "ok": true, "error": false}
+{"i": 341, "category": "Entertainment: Comics", "difficulty": "medium", "secs": 0.103, "tokens": 343, "confidence": 1.0, "ok": true, "error": false}
+{"i": 342, "category": "Entertainment: Music", "difficulty": "medium", "secs": 0.062, "tokens": 338, "confidence": 1.0, "ok": true, "error": false}
+{"i": 343, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.091, "tokens": 333, "confidence": 1.0, "ok": true, "error": false}
+{"i": 344, "category": "General Knowledge", "difficulty": "easy", "secs": 0.107, "tokens": 338, "confidence": 0.49, "ok": true, "error": false}
+{"i": 345, "category": "Entertainment: Books", "difficulty": "easy", "secs": 0.104, "tokens": 334, "confidence": 1.0, "ok": true, "error": false}
+{"i": 346, "category": "Entertainment: Video Games", "difficulty": "easy", "secs": 0.098, "tokens": 342, "confidence": 0.99, "ok": true, "error": false}
+{"i": 347, "category": "History", "difficulty": "hard", "secs": 0.055, "tokens": 331, "confidence": 1.0, "ok": true, "error": false}
+{"i": 348, "category": "Entertainment: Music", "difficulty": "medium", "secs": 0.117, "tokens": 334, "confidence": 0.12, "ok": false, "error": false}
+{"i": 349, "category": "Sports", "difficulty": "easy", "secs": 0.113, "tokens": 330, "confidence": 1.0, "ok": true, "error": false}
+{"i": 350, "category": "Science & Nature", "difficulty": "hard", "secs": 0.096, "tokens": 327, "confidence": 1.0, "ok": true, "error": false}
+{"i": 351, "category": "Entertainment: Video Games", "difficulty": "easy", "secs": 0.125, "tokens": 329, "confidence": 0.75, "ok": true, "error": false}
+{"i": 352, "category": "Entertainment: Music", "difficulty": "easy", "secs": 0.064, "tokens": 348, "confidence": 1.0, "ok": true, "error": false}
+{"i": 353, "category": "Entertainment: Video Games", "difficulty": "hard", "secs": 0.102, "tokens": 339, "confidence": 0.33, "ok": false, "error": false}
+{"i": 354, "category": "Entertainment: Music", "difficulty": "medium", "secs": 0.099, "tokens": 324, "confidence": 1.0, "ok": true, "error": false}
+{"i": 355, "category": "Politics", "difficulty": "easy", "secs": 0.112, "tokens": 326, "confidence": 0.99, "ok": true, "error": false}
+{"i": 356, "category": "History", "difficulty": "medium", "secs": 0.064, "tokens": 322, "confidence": 1.0, "ok": true, "error": false}
+{"i": 357, "category": "Entertainment: Japanese Anime & Manga", "difficulty": "medium", "secs": 0.084, "tokens": 332, "confidence": 0.96, "ok": true, "error": false}
+{"i": 358, "category": "Entertainment: Video Games", "difficulty": "hard", "secs": 0.11, "tokens": 340, "confidence": 0.12, "ok": false, "error": false}
+{"i": 359, "category": "Science & Nature", "difficulty": "easy", "secs": 0.107, "tokens": 325, "confidence": 1.0, "ok": true, "error": false}
+{"i": 360, "category": "Science: Mathematics", "difficulty": "medium", "secs": 0.103, "tokens": 360, "confidence": 0.99, "ok": true, "error": false}
+{"i": 361, "category": "Entertainment: Television", "difficulty": "hard", "secs": 0.09, "tokens": 331, "confidence": 0.99, "ok": true, "error": false}
+{"i": 362, "category": "Celebrities", "difficulty": "medium", "secs": 0.08, "tokens": 330, "confidence": 0.69, "ok": true, "error": false}
+{"i": 363, "category": "Entertainment: Music", "difficulty": "easy", "secs": 0.06, "tokens": 334, "confidence": 1.0, "ok": true, "error": false}
+{"i": 364, "category": "Entertainment: Video Games", "difficulty": "easy", "secs": 0.103, "tokens": 337, "confidence": 0.44, "ok": false, "error": false}
+{"i": 365, "category": "Entertainment: Video Games", "difficulty": "easy", "secs": 0.112, "tokens": 325, "confidence": 0.44, "ok": true, "error": false}
+{"i": 366, "category": "Entertainment: Television", "difficulty": "easy", "secs": 0.063, "tokens": 328, "confidence": 1.0, "ok": true, "error": false}
+{"i": 367, "category": "Entertainment: Video Games", "difficulty": "easy", "secs": 0.099, "tokens": 332, "confidence": 0.09, "ok": false, "error": false}
+{"i": 368, "category": "Entertainment: Video Games", "difficulty": "hard", "secs": 0.092, "tokens": 333, "confidence": 0.44, "ok": false, "error": false}
+{"i": 369, "category": "History", "difficulty": "medium", "secs": 0.093, "tokens": 331, "confidence": 0.48, "ok": true, "error": false}
+{"i": 370, "category": "Entertainment: Music", "difficulty": "medium", "secs": 0.117, "tokens": 335, "confidence": 0.09, "ok": false, "error": false}
+{"i": 371, "category": "Entertainment: Video Games", "difficulty": "hard", "secs": 0.102, "tokens": 333, "confidence": 0.59, "ok": true, "error": false}
+{"i": 372, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.101, "tokens": 336, "confidence": 0.45, "ok": false, "error": false}
+{"i": 373, "category": "Entertainment: Video Games", "difficulty": "easy", "secs": 0.066, "tokens": 336, "confidence": 1.0, "ok": true, "error": false}
+{"i": 374, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.106, "tokens": 342, "confidence": 0.63, "ok": true, "error": false}
+{"i": 375, "category": "Science & Nature", "difficulty": "hard", "secs": 0.107, "tokens": 341, "confidence": 0.91, "ok": true, "error": false}
+{"i": 376, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.099, "tokens": 344, "confidence": 0.56, "ok": false, "error": false}
+{"i": 377, "category": "Entertainment: Video Games", "difficulty": "easy", "secs": 0.091, "tokens": 326, "confidence": 0.27, "ok": true, "error": false}
+{"i": 378, "category": "Science: Computers", "difficulty": "hard", "secs": 0.067, "tokens": 335, "confidence": 1.0, "ok": true, "error": false}
+{"i": 379, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.091, "tokens": 337, "confidence": 0.79, "ok": true, "error": false}
+{"i": 380, "category": "Sports", "difficulty": "medium", "secs": 0.129, "tokens": 330, "confidence": 0.25, "ok": false, "error": false}
+{"i": 381, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.101, "tokens": 330, "confidence": 0.72, "ok": true, "error": false}
+{"i": 382, "category": "Entertainment: Music", "difficulty": "medium", "secs": 0.103, "tokens": 334, "confidence": 0.31, "ok": true, "error": false}
+{"i": 383, "category": "Entertainment: Video Games", "difficulty": "hard", "secs": 0.065, "tokens": 339, "confidence": 0.43, "ok": true, "error": false}
+{"i": 384, "category": "General Knowledge", "difficulty": "hard", "secs": 0.081, "tokens": 344, "confidence": 1.0, "ok": true, "error": false}
+{"i": 385, "category": "Entertainment: Video Games", "difficulty": "easy", "secs": 0.09, "tokens": 325, "confidence": 1.0, "ok": true, "error": false}
+{"i": 386, "category": "Sports", "difficulty": "hard", "secs": 0.105, "tokens": 338, "confidence": 0.87, "ok": true, "error": false}
+{"i": 387, "category": "Entertainment: Video Games", "difficulty": "hard", "secs": 0.08, "tokens": 334, "confidence": 0.12, "ok": false, "error": false}
+{"i": 388, "category": "Entertainment: Video Games", "difficulty": "easy", "secs": 0.134, "tokens": 328, "confidence": 1.0, "ok": true, "error": false}
+{"i": 389, "category": "Politics", "difficulty": "medium", "secs": 0.068, "tokens": 354, "confidence": 1.0, "ok": true, "error": false}
+{"i": 390, "category": "Entertainment: Video Games", "difficulty": "hard", "secs": 0.09, "tokens": 337, "confidence": 0.92, "ok": true, "error": false}
+{"i": 391, "category": "History", "difficulty": "medium", "secs": 0.077, "tokens": 347, "confidence": 1.0, "ok": true, "error": false}
+{"i": 392, "category": "Entertainment: Books", "difficulty": "hard", "secs": 0.084, "tokens": 337, "confidence": 0.36, "ok": false, "error": false}
+{"i": 393, "category": "Science: Gadgets", "difficulty": "medium", "secs": 0.09, "tokens": 321, "confidence": 1.0, "ok": true, "error": false}
+{"i": 394, "category": "Entertainment: Music", "difficulty": "medium", "secs": 0.096, "tokens": 334, "confidence": 0.39, "ok": false, "error": false}
+{"i": 395, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.098, "tokens": 337, "confidence": 0.29, "ok": true, "error": false}
+{"i": 396, "category": "Entertainment: Board Games", "difficulty": "easy", "secs": 0.069, "tokens": 338, "confidence": 1.0, "ok": true, "error": false}
+{"i": 397, "category": "Entertainment: Video Games", "difficulty": "easy", "secs": 0.101, "tokens": 333, "confidence": 0.15, "ok": true, "error": false}
+{"i": 398, "category": "Sports", "difficulty": "medium", "secs": 0.089, "tokens": 324, "confidence": 0.53, "ok": true, "error": false}
+{"i": 399, "category": "Entertainment: Japanese Anime & Manga", "difficulty": "hard", "secs": 0.098, "tokens": 328, "confidence": 0.49, "ok": true, "error": false}
+{"i": 400, "category": "General Knowledge", "difficulty": "easy", "secs": 0.1, "tokens": 322, "confidence": 1.0, "ok": true, "error": false}
+{"i": 401, "category": "Entertainment: Video Games", "difficulty": "hard", "secs": 0.101, "tokens": 335, "confidence": 0.68, "ok": true, "error": false}
+{"i": 402, "category": "Mythology", "difficulty": "medium", "secs": 0.065, "tokens": 319, "confidence": 1.0, "ok": true, "error": false}
+{"i": 403, "category": "Entertainment: Film", "difficulty": "medium", "secs": 0.087, "tokens": 322, "confidence": 0.43, "ok": false, "error": false}
+{"i": 404, "category": "Entertainment: Comics", "difficulty": "hard", "secs": 0.1, "tokens": 330, "confidence": 1.0, "ok": true, "error": false}
+{"i": 405, "category": "General Knowledge", "difficulty": "medium", "secs": 0.093, "tokens": 330, "confidence": 1.0, "ok": true, "error": false}
+{"i": 406, "category": "Entertainment: Video Games", "difficulty": "easy", "secs": 0.127, "tokens": 331, "confidence": 0.36, "ok": true, "error": false}
+{"i": 407, "category": "Science & Nature", "difficulty": "easy", "secs": 0.057, "tokens": 328, "confidence": 1.0, "ok": true, "error": false}
+{"i": 408, "category": "Sports", "difficulty": "hard", "secs": 0.105, "tokens": 347, "confidence": 1.0, "ok": true, "error": false}
+{"i": 409, "category": "Sports", "difficulty": "easy", "secs": 0.115, "tokens": 329, "confidence": 0.44, "ok": false, "error": false}
+{"i": 410, "category": "Entertainment: Television", "difficulty": "easy", "secs": 0.127, "tokens": 324, "confidence": 0.81, "ok": true, "error": false}
+{"i": 411, "category": "Geography", "difficulty": "medium", "secs": 0.098, "tokens": 329, "confidence": 0.84, "ok": true, "error": false}
+{"i": 412, "category": "History", "difficulty": "easy", "secs": 0.083, "tokens": 336, "confidence": 1.0, "ok": true, "error": false}
+{"i": 413, "category": "Science & Nature", "difficulty": "hard", "secs": 0.064, "tokens": 341, "confidence": 1.0, "ok": true, "error": false}
+{"i": 414, "category": "Science & Nature", "difficulty": "medium", "secs": 0.111, "tokens": 324, "confidence": 1.0, "ok": true, "error": false}
+{"i": 415, "category": "History", "difficulty": "medium", "secs": 0.094, "tokens": 328, "confidence": 1.0, "ok": true, "error": false}
+{"i": 416, "category": "Entertainment: Film", "difficulty": "medium", "secs": 0.096, "tokens": 343, "confidence": 1.0, "ok": true, "error": false}
+{"i": 417, "category": "Entertainment: Cartoon & Animations", "difficulty": "medium", "secs": 0.071, "tokens": 347, "confidence": 0.87, "ok": true, "error": false}
+{"i": 418, "category": "General Knowledge", "difficulty": "hard", "secs": 0.094, "tokens": 329, "confidence": 1.0, "ok": true, "error": false}
+{"i": 419, "category": "Entertainment: Film", "difficulty": "medium", "secs": 0.129, "tokens": 333, "confidence": 1.0, "ok": true, "error": false}
+{"i": 420, "category": "Entertainment: Video Games", "difficulty": "easy", "secs": 0.105, "tokens": 334, "confidence": 0.83, "ok": true, "error": false}
+{"i": 421, "category": "Entertainment: Television", "difficulty": "medium", "secs": 0.113, "tokens": 343, "confidence": 1.0, "ok": true, "error": false}
+{"i": 422, "category": "History", "difficulty": "hard", "secs": 0.12, "tokens": 343, "confidence": 0.25, "ok": false, "error": false}
+{"i": 423, "category": "Entertainment: Video Games", "difficulty": "hard", "secs": 0.068, "tokens": 339, "confidence": 0.64, "ok": true, "error": false}
+{"i": 424, "category": "Entertainment: Music", "difficulty": "easy", "secs": 0.095, "tokens": 327, "confidence": 1.0, "ok": true, "error": false}
+{"i": 425, "category": "Entertainment: Music", "difficulty": "easy", "secs": 0.096, "tokens": 331, "confidence": 1.0, "ok": true, "error": false}
+{"i": 426, "category": "Sports", "difficulty": "easy", "secs": 0.097, "tokens": 324, "confidence": 1.0, "ok": true, "error": false}
+{"i": 427, "category": "Science: Mathematics", "difficulty": "medium", "secs": 0.13, "tokens": 323, "confidence": 1.0, "ok": true, "error": false}
+{"i": 428, "category": "Geography", "difficulty": "easy", "secs": 0.096, "tokens": 328, "confidence": 1.0, "ok": true, "error": false}
+{"i": 429, "category": "Vehicles", "difficulty": "easy", "secs": 0.064, "tokens": 327, "confidence": 1.0, "ok": true, "error": false}
+{"i": 430, "category": "Entertainment: Video Games", "difficulty": "hard", "secs": 0.097, "tokens": 340, "confidence": 0.15, "ok": true, "error": false}
+{"i": 431, "category": "History", "difficulty": "hard", "secs": 0.088, "tokens": 357, "confidence": 1.0, "ok": true, "error": false}
+{"i": 432, "category": "General Knowledge", "difficulty": "hard", "secs": 0.134, "tokens": 333, "confidence": 0.64, "ok": true, "error": false}
+{"i": 433, "category": "Geography", "difficulty": "medium", "secs": 0.098, "tokens": 325, "confidence": 0.91, "ok": true, "error": false}
+{"i": 434, "category": "History", "difficulty": "easy", "secs": 0.096, "tokens": 323, "confidence": 1.0, "ok": true, "error": false}
+{"i": 435, "category": "History", "difficulty": "easy", "secs": 0.059, "tokens": 347, "confidence": 1.0, "ok": true, "error": false}
+{"i": 436, "category": "Politics", "difficulty": "medium", "secs": 0.094, "tokens": 337, "confidence": 0.56, "ok": true, "error": false}
+{"i": 437, "category": "Science & Nature", "difficulty": "medium", "secs": 0.119, "tokens": 328, "confidence": 0.88, "ok": true, "error": false}
+{"i": 438, "category": "Entertainment: Board Games", "difficulty": "easy", "secs": 0.096, "tokens": 329, "confidence": 1.0, "ok": true, "error": false}
+{"i": 439, "category": "Entertainment: Music", "difficulty": "medium", "secs": 0.062, "tokens": 335, "confidence": 1.0, "ok": true, "error": false}
+{"i": 440, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.09, "tokens": 326, "confidence": 0.45, "ok": true, "error": false}
+{"i": 441, "category": "Sports", "difficulty": "medium", "secs": 0.104, "tokens": 329, "confidence": 1.0, "ok": true, "error": false}
+{"i": 442, "category": "Entertainment: Film", "difficulty": "easy", "secs": 0.075, "tokens": 337, "confidence": 1.0, "ok": true, "error": false}
+{"i": 443, "category": "History", "difficulty": "medium", "secs": 0.087, "tokens": 347, "confidence": 1.0, "ok": true, "error": false}
+{"i": 444, "category": "Science & Nature", "difficulty": "hard", "secs": 0.079, "tokens": 327, "confidence": 1.0, "ok": true, "error": false}
+{"i": 445, "category": "Mythology", "difficulty": "easy", "secs": 0.089, "tokens": 326, "confidence": 1.0, "ok": true, "error": false}
+{"i": 446, "category": "Geography", "difficulty": "easy", "secs": 0.096, "tokens": 326, "confidence": 1.0, "ok": true, "error": false}
+{"i": 447, "category": "Sports", "difficulty": "hard", "secs": 0.105, "tokens": 345, "confidence": 0.25, "ok": true, "error": false}
+{"i": 448, "category": "Science: Computers", "difficulty": "hard", "secs": 0.089, "tokens": 333, "confidence": 1.0, "ok": true, "error": false}
+{"i": 449, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.09, "tokens": 336, "confidence": 0.25, "ok": true, "error": false}
+{"i": 450, "category": "History", "difficulty": "easy", "secs": 0.09, "tokens": 331, "confidence": 1.0, "ok": true, "error": false}
+{"i": 451, "category": "Entertainment: Television", "difficulty": "easy", "secs": 0.073, "tokens": 348, "confidence": 1.0, "ok": true, "error": false}
+{"i": 452, "category": "Science: Computers", "difficulty": "medium", "secs": 0.103, "tokens": 326, "confidence": 1.0, "ok": true, "error": false}
+{"i": 453, "category": "Entertainment: Cartoon & Animations", "difficulty": "easy", "secs": 0.102, "tokens": 334, "confidence": 0.51, "ok": false, "error": false}
+{"i": 454, "category": "Geography", "difficulty": "easy", "secs": 0.1, "tokens": 324, "confidence": 1.0, "ok": true, "error": false}
+{"i": 455, "category": "Sports", "difficulty": "hard", "secs": 0.088, "tokens": 345, "confidence": 1.0, "ok": true, "error": false}
+{"i": 456, "category": "Sports", "difficulty": "medium", "secs": 0.081, "tokens": 332, "confidence": 1.0, "ok": true, "error": false}
+{"i": 457, "category": "Entertainment: Video Games", "difficulty": "easy", "secs": 0.086, "tokens": 332, "confidence": 0.53, "ok": false, "error": false}
+{"i": 458, "category": "Entertainment: Comics", "difficulty": "easy", "secs": 0.059, "tokens": 326, "confidence": 1.0, "ok": true, "error": false}
+{"i": 459, "category": "Science: Mathematics", "difficulty": "medium", "secs": 0.1, "tokens": 331, "confidence": 0.99, "ok": true, "error": false}
+{"i": 460, "category": "General Knowledge", "difficulty": "easy", "secs": 0.089, "tokens": 319, "confidence": 1.0, "ok": true, "error": false}
+{"i": 461, "category": "Entertainment: Video Games", "difficulty": "hard", "secs": 0.105, "tokens": 336, "confidence": 0.29, "ok": false, "error": false}
+{"i": 462, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.066, "tokens": 333, "confidence": 1.0, "ok": true, "error": false}
+{"i": 463, "category": "General Knowledge", "difficulty": "hard", "secs": 0.092, "tokens": 342, "confidence": 1.0, "ok": true, "error": false}
+{"i": 464, "category": "Entertainment: Film", "difficulty": "easy", "secs": 0.111, "tokens": 334, "confidence": 0.72, "ok": true, "error": false}
+{"i": 465, "category": "Entertainment: Music", "difficulty": "easy", "secs": 0.113, "tokens": 344, "confidence": 1.0, "ok": true, "error": false}
+{"i": 466, "category": "Entertainment: Television", "difficulty": "easy", "secs": 0.116, "tokens": 326, "confidence": 1.0, "ok": true, "error": false}
+{"i": 467, "category": "Science: Computers", "difficulty": "hard", "secs": 0.099, "tokens": 322, "confidence": 1.0, "ok": true, "error": false}
+{"i": 468, "category": "Entertainment: Video Games", "difficulty": "easy", "secs": 0.119, "tokens": 331, "confidence": 1.0, "ok": true, "error": false}
+{"i": 469, "category": "Entertainment: Film", "difficulty": "easy", "secs": 0.067, "tokens": 338, "confidence": 1.0, "ok": true, "error": false}
+{"i": 470, "category": "Entertainment: Books", "difficulty": "easy", "secs": 0.127, "tokens": 338, "confidence": 0.77, "ok": true, "error": false}
+{"i": 471, "category": "General Knowledge", "difficulty": "medium", "secs": 0.095, "tokens": 332, "confidence": 1.0, "ok": true, "error": false}
+{"i": 472, "category": "Geography", "difficulty": "hard", "secs": 0.114, "tokens": 325, "confidence": 1.0, "ok": true, "error": false}
+{"i": 473, "category": "General Knowledge", "difficulty": "hard", "secs": 0.1, "tokens": 359, "confidence": 1.0, "ok": true, "error": false}
+{"i": 474, "category": "Entertainment: Film", "difficulty": "easy", "secs": 0.101, "tokens": 336, "confidence": 0.97, "ok": true, "error": false}
+{"i": 475, "category": "Geography", "difficulty": "hard", "secs": 0.08, "tokens": 324, "confidence": 1.0, "ok": true, "error": false}
+{"i": 476, "category": "Entertainment: Comics", "difficulty": "medium", "secs": 0.101, "tokens": 340, "confidence": 0.2, "ok": true, "error": false}
+{"i": 477, "category": "Entertainment: Film", "difficulty": "medium", "secs": 0.109, "tokens": 339, "confidence": 1.0, "ok": true, "error": false}
+{"i": 478, "category": "Entertainment: Video Games", "difficulty": "hard", "secs": 0.092, "tokens": 330, "confidence": 0.68, "ok": false, "error": false}
+{"i": 479, "category": "Science: Computers", "difficulty": "hard", "secs": 0.073, "tokens": 321, "confidence": 0.97, "ok": true, "error": false}
+{"i": 480, "category": "History", "difficulty": "hard", "secs": 0.093, "tokens": 339, "confidence": 1.0, "ok": true, "error": false}
+{"i": 481, "category": "Sports", "difficulty": "medium", "secs": 0.127, "tokens": 340, "confidence": 0.87, "ok": true, "error": false}
+{"i": 482, "category": "Entertainment: Film", "difficulty": "easy", "secs": 0.103, "tokens": 349, "confidence": 0.97, "ok": true, "error": false}
+{"i": 483, "category": "Science: Computers", "difficulty": "medium", "secs": 0.099, "tokens": 324, "confidence": 0.39, "ok": false, "error": false}
+{"i": 484, "category": "Entertainment: Japanese Anime & Manga", "difficulty": "medium", "secs": 0.105, "tokens": 338, "confidence": 0.21, "ok": false, "error": false}
+{"i": 485, "category": "Science: Computers", "difficulty": "easy", "secs": 0.097, "tokens": 320, "confidence": 1.0, "ok": true, "error": false}
+{"i": 486, "category": "Science: Mathematics", "difficulty": "medium", "secs": 0.06, "tokens": 328, "confidence": 1.0, "ok": true, "error": false}
+{"i": 487, "category": "Science & Nature", "difficulty": "medium", "secs": 0.09, "tokens": 326, "confidence": 0.64, "ok": false, "error": false}
+{"i": 488, "category": "History", "difficulty": "medium", "secs": 0.102, "tokens": 332, "confidence": 1.0, "ok": true, "error": false}
+{"i": 489, "category": "Entertainment: Video Games", "difficulty": "easy", "secs": 0.106, "tokens": 339, "confidence": 0.99, "ok": true, "error": false}
+{"i": 490, "category": "General Knowledge", "difficulty": "easy", "secs": 0.082, "tokens": 334, "confidence": 1.0, "ok": true, "error": false}
+{"i": 491, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.058, "tokens": 334, "confidence": 0.69, "ok": false, "error": false}
+{"i": 492, "category": "Entertainment: Video Games", "difficulty": "easy", "secs": 0.119, "tokens": 326, "confidence": 0.99, "ok": true, "error": false}
+{"i": 493, "category": "Science: Mathematics", "difficulty": "hard", "secs": 0.093, "tokens": 316, "confidence": 0.8, "ok": true, "error": false}
+{"i": 494, "category": "General Knowledge", "difficulty": "medium", "secs": 0.092, "tokens": 359, "confidence": 0.87, "ok": true, "error": false}
+{"i": 495, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.086, "tokens": 334, "confidence": 0.15, "ok": true, "error": false}
+{"i": 496, "category": "Entertainment: Board Games", "difficulty": "medium", "secs": 0.065, "tokens": 331, "confidence": 0.28, "ok": true, "error": false}
+{"i": 497, "category": "Entertainment: Video Games", "difficulty": "easy", "secs": 0.096, "tokens": 349, "confidence": 0.28, "ok": false, "error": false}
+{"i": 498, "category": "Entertainment: Books", "difficulty": "hard", "secs": 0.085, "tokens": 337, "confidence": 0.99, "ok": true, "error": false}
+{"i": 499, "category": "Entertainment: Film", "difficulty": "easy", "secs": 0.122, "tokens": 339, "confidence": 0.47, "ok": true, "error": false}
+{"i": 500, "category": "Entertainment: Video Games", "difficulty": "easy", "secs": 0.104, "tokens": 332, "confidence": 0.57, "ok": true, "error": false}
+{"i": 501, "category": "Entertainment: Japanese Anime & Manga", "difficulty": "hard", "secs": 0.102, "tokens": 334, "confidence": 0.36, "ok": true, "error": false}
+{"i": 502, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.104, "tokens": 342, "confidence": 0.55, "ok": true, "error": false}
+{"i": 503, "category": "Entertainment: Japanese Anime & Manga", "difficulty": "hard", "secs": 0.079, "tokens": 337, "confidence": 0.95, "ok": true, "error": false}
+{"i": 504, "category": "Entertainment: Film", "difficulty": "easy", "secs": 0.102, "tokens": 330, "confidence": 0.99, "ok": true, "error": false}
+{"i": 505, "category": "General Knowledge", "difficulty": "medium", "secs": 0.118, "tokens": 328, "confidence": 1.0, "ok": true, "error": false}
+{"i": 506, "category": "General Knowledge", "difficulty": "medium", "secs": 0.1, "tokens": 328, "confidence": 0.75, "ok": true, "error": false}
+{"i": 507, "category": "Entertainment: Video Games", "difficulty": "hard", "secs": 0.125, "tokens": 342, "confidence": 0.21, "ok": false, "error": false}
+{"i": 508, "category": "Entertainment: Cartoon & Animations", "difficulty": "easy", "secs": 0.078, "tokens": 334, "confidence": 1.0, "ok": true, "error": false}
+{"i": 509, "category": "Entertainment: Books", "difficulty": "medium", "secs": 0.093, "tokens": 346, "confidence": 0.65, "ok": false, "error": false}
+{"i": 510, "category": "General Knowledge", "difficulty": "hard", "secs": 0.111, "tokens": 320, "confidence": 0.96, "ok": true, "error": false}
+{"i": 511, "category": "General Knowledge", "difficulty": "medium", "secs": 0.092, "tokens": 330, "confidence": 1.0, "ok": true, "error": false}
+{"i": 512, "category": "Science: Gadgets", "difficulty": "easy", "secs": 0.095, "tokens": 337, "confidence": 1.0, "ok": true, "error": false}
+{"i": 513, "category": "History", "difficulty": "medium", "secs": 0.1, "tokens": 347, "confidence": 0.17, "ok": false, "error": false}
+{"i": 514, "category": "Science & Nature", "difficulty": "medium", "secs": 0.104, "tokens": 345, "confidence": 0.97, "ok": true, "error": false}
+{"i": 515, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.065, "tokens": 334, "confidence": 0.23, "ok": false, "error": false}
+{"i": 516, "category": "Entertainment: Film", "difficulty": "easy", "secs": 0.09, "tokens": 333, "confidence": 1.0, "ok": true, "error": false}
+{"i": 517, "category": "History", "difficulty": "medium", "secs": 0.145, "tokens": 352, "confidence": 1.0, "ok": true, "error": false}
+{"i": 518, "category": "Science: Computers", "difficulty": "medium", "secs": 0.102, "tokens": 326, "confidence": 1.0, "ok": true, "error": false}
+{"i": 519, "category": "History", "difficulty": "medium", "secs": 0.113, "tokens": 350, "confidence": 1.0, "ok": true, "error": false}
+{"i": 520, "category": "Entertainment: Music", "difficulty": "medium", "secs": 0.103, "tokens": 342, "confidence": 0.27, "ok": false, "error": false}
+{"i": 521, "category": "Entertainment: Cartoon & Animations", "difficulty": "medium", "secs": 0.114, "tokens": 345, "confidence": 1.0, "ok": true, "error": false}
+{"i": 522, "category": "Entertainment: Music", "difficulty": "easy", "secs": 0.087, "tokens": 333, "confidence": 1.0, "ok": true, "error": false}
+{"i": 523, "category": "Science & Nature", "difficulty": "hard", "secs": 0.095, "tokens": 325, "confidence": 1.0, "ok": true, "error": false}
+{"i": 524, "category": "Entertainment: Japanese Anime & Manga", "difficulty": "medium", "secs": 0.122, "tokens": 331, "confidence": 0.93, "ok": true, "error": false}
+{"i": 525, "category": "Entertainment: Japanese Anime & Manga", "difficulty": "medium", "secs": 0.112, "tokens": 342, "confidence": 0.41, "ok": true, "error": false}
+{"i": 526, "category": "Entertainment: Film", "difficulty": "easy", "secs": 0.098, "tokens": 333, "confidence": 0.44, "ok": true, "error": false}
+{"i": 527, "category": "Science & Nature", "difficulty": "medium", "secs": 0.101, "tokens": 322, "confidence": 1.0, "ok": true, "error": false}
+{"i": 528, "category": "Entertainment: Japanese Anime & Manga", "difficulty": "easy", "secs": 0.081, "tokens": 324, "confidence": 1.0, "ok": true, "error": false}
+{"i": 529, "category": "General Knowledge", "difficulty": "easy", "secs": 0.071, "tokens": 328, "confidence": 1.0, "ok": true, "error": false}
+{"i": 530, "category": "Entertainment: Music", "difficulty": "medium", "secs": 0.089, "tokens": 326, "confidence": 0.97, "ok": true, "error": false}
+{"i": 531, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.104, "tokens": 327, "confidence": 0.88, "ok": true, "error": false}
+{"i": 532, "category": "Entertainment: Japanese Anime & Manga", "difficulty": "medium", "secs": 0.079, "tokens": 343, "confidence": 0.81, "ok": true, "error": false}
+{"i": 533, "category": "Entertainment: Music", "difficulty": "easy", "secs": 0.101, "tokens": 335, "confidence": 1.0, "ok": true, "error": false}
+{"i": 534, "category": "Entertainment: Japanese Anime & Manga", "difficulty": "medium", "secs": 0.079, "tokens": 339, "confidence": 1.0, "ok": true, "error": false}
+{"i": 535, "category": "Animals", "difficulty": "medium", "secs": 0.086, "tokens": 336, "confidence": 1.0, "ok": true, "error": false}
+{"i": 536, "category": "Entertainment: Comics", "difficulty": "hard", "secs": 0.105, "tokens": 339, "confidence": 1.0, "ok": true, "error": false}
+{"i": 537, "category": "History", "difficulty": "medium", "secs": 0.101, "tokens": 329, "confidence": 0.92, "ok": true, "error": false}
+{"i": 538, "category": "Science: Mathematics", "difficulty": "medium", "secs": 0.089, "tokens": 329, "confidence": 1.0, "ok": true, "error": false}
+{"i": 539, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.107, "tokens": 336, "confidence": 1.0, "ok": true, "error": false}
+{"i": 540, "category": "Entertainment: Board Games", "difficulty": "easy", "secs": 0.126, "tokens": 338, "confidence": 1.0, "ok": true, "error": false}
+{"i": 541, "category": "Entertainment: Video Games", "difficulty": "easy", "secs": 0.076, "tokens": 328, "confidence": 0.61, "ok": false, "error": false}
+{"i": 542, "category": "Celebrities", "difficulty": "medium", "secs": 0.11, "tokens": 356, "confidence": 0.99, "ok": true, "error": false}
+{"i": 543, "category": "Entertainment: Video Games", "difficulty": "easy", "secs": 0.104, "tokens": 327, "confidence": 1.0, "ok": true, "error": false}
+{"i": 544, "category": "General Knowledge", "difficulty": "hard", "secs": 0.086, "tokens": 343, "confidence": 1.0, "ok": true, "error": false}
+{"i": 545, "category": "Entertainment: Video Games", "difficulty": "easy", "secs": 0.073, "tokens": 339, "confidence": 0.48, "ok": true, "error": false}
+{"i": 546, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.105, "tokens": 334, "confidence": 1.0, "ok": true, "error": false}
+{"i": 547, "category": "Entertainment: Music", "difficulty": "medium", "secs": 0.111, "tokens": 332, "confidence": 0.15, "ok": true, "error": false}
+{"i": 548, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.058, "tokens": 326, "confidence": 0.56, "ok": false, "error": false}
+{"i": 549, "category": "Entertainment: Television", "difficulty": "medium", "secs": 0.103, "tokens": 337, "confidence": 0.97, "ok": true, "error": false}
+{"i": 550, "category": "Entertainment: Music", "difficulty": "medium", "secs": 0.085, "tokens": 328, "confidence": 0.67, "ok": true, "error": false}
+{"i": 551, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.112, "tokens": 324, "confidence": 0.99, "ok": true, "error": false}
+{"i": 552, "category": "Entertainment: Video Games", "difficulty": "hard", "secs": 0.17, "tokens": 336, "confidence": 0.88, "ok": true, "error": false}
+{"i": 553, "category": "History", "difficulty": "medium", "secs": 0.103, "tokens": 336, "confidence": 1.0, "ok": true, "error": false}
+{"i": 554, "category": "Entertainment: Music", "difficulty": "medium", "secs": 0.072, "tokens": 323, "confidence": 1.0, "ok": true, "error": false}
+{"i": 555, "category": "Entertainment: Comics", "difficulty": "medium", "secs": 0.084, "tokens": 347, "confidence": 1.0, "ok": true, "error": false}
+{"i": 556, "category": "Entertainment: Japanese Anime & Manga", "difficulty": "easy", "secs": 0.093, "tokens": 335, "confidence": 0.37, "ok": true, "error": false}
+{"i": 557, "category": "Entertainment: Board Games", "difficulty": "medium", "secs": 0.082, "tokens": 337, "confidence": 0.07, "ok": false, "error": false}
+{"i": 558, "category": "Entertainment: Film", "difficulty": "medium", "secs": 0.062, "tokens": 329, "confidence": 1.0, "ok": true, "error": false}
+{"i": 559, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.087, "tokens": 329, "confidence": 0.13, "ok": false, "error": false}
+{"i": 560, "category": "Entertainment: Music", "difficulty": "hard", "secs": 0.096, "tokens": 341, "confidence": 0.96, "ok": true, "error": false}
+{"i": 561, "category": "Entertainment: Comics", "difficulty": "medium", "secs": 0.101, "tokens": 324, "confidence": 1.0, "ok": true, "error": false}
+{"i": 562, "category": "Entertainment: Video Games", "difficulty": "easy", "secs": 0.102, "tokens": 331, "confidence": 1.0, "ok": true, "error": false}
+{"i": 563, "category": "Entertainment: Music", "difficulty": "easy", "secs": 0.066, "tokens": 341, "confidence": 0.99, "ok": true, "error": false}
+{"i": 564, "category": "Sports", "difficulty": "medium", "secs": 0.1, "tokens": 331, "confidence": 0.67, "ok": false, "error": false}
+{"i": 565, "category": "Geography", "difficulty": "hard", "secs": 0.091, "tokens": 346, "confidence": 1.0, "ok": true, "error": false}
+{"i": 566, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.134, "tokens": 359, "confidence": 0.01, "ok": false, "error": false}
+{"i": 567, "category": "General Knowledge", "difficulty": "easy", "secs": 0.112, "tokens": 329, "confidence": 1.0, "ok": true, "error": false}
+{"i": 568, "category": "Geography", "difficulty": "easy", "secs": 0.097, "tokens": 321, "confidence": 1.0, "ok": true, "error": false}
+{"i": 569, "category": "Entertainment: Cartoon & Animations", "difficulty": "easy", "secs": 0.084, "tokens": 340, "confidence": 1.0, "ok": true, "error": false}
+{"i": 570, "category": "Geography", "difficulty": "medium", "secs": 0.104, "tokens": 323, "confidence": 1.0, "ok": true, "error": false}
+{"i": 571, "category": "Science: Computers", "difficulty": "medium", "secs": 0.069, "tokens": 331, "confidence": 1.0, "ok": true, "error": false}
+{"i": 572, "category": "Entertainment: Video Games", "difficulty": "hard", "secs": 0.089, "tokens": 324, "confidence": 0.25, "ok": false, "error": false}
+{"i": 573, "category": "Entertainment: Video Games", "difficulty": "hard", "secs": 0.093, "tokens": 336, "confidence": 0.25, "ok": true, "error": false}
+{"i": 574, "category": "Entertainment: Books", "difficulty": "easy", "secs": 0.078, "tokens": 345, "confidence": 1.0, "ok": true, "error": false}
+{"i": 575, "category": "Entertainment: Books", "difficulty": "medium", "secs": 0.096, "tokens": 332, "confidence": 0.92, "ok": false, "error": false}
+{"i": 576, "category": "Entertainment: Film", "difficulty": "medium", "secs": 0.123, "tokens": 342, "confidence": 0.35, "ok": false, "error": false}
+{"i": 577, "category": "General Knowledge", "difficulty": "medium", "secs": 0.093, "tokens": 329, "confidence": 1.0, "ok": true, "error": false}
+{"i": 578, "category": "Science & Nature", "difficulty": "medium", "secs": 0.097, "tokens": 327, "confidence": 1.0, "ok": true, "error": false}
+{"i": 579, "category": "Sports", "difficulty": "medium", "secs": 0.081, "tokens": 346, "confidence": 0.04, "ok": false, "error": false}
+{"i": 580, "category": "Entertainment: Music", "difficulty": "medium", "secs": 0.084, "tokens": 325, "confidence": 0.29, "ok": false, "error": false}
+{"i": 581, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.123, "tokens": 341, "confidence": 0.43, "ok": false, "error": false}
+{"i": 582, "category": "Celebrities", "difficulty": "easy", "secs": 0.06, "tokens": 321, "confidence": 0.97, "ok": true, "error": false}
+{"i": 583, "category": "Entertainment: Video Games", "difficulty": "easy", "secs": 0.094, "tokens": 321, "confidence": 1.0, "ok": true, "error": false}
+{"i": 584, "category": "Entertainment: Video Games", "difficulty": "easy", "secs": 0.092, "tokens": 326, "confidence": 1.0, "ok": true, "error": false}
+{"i": 585, "category": "Entertainment: Television", "difficulty": "medium", "secs": 0.086, "tokens": 335, "confidence": 0.99, "ok": true, "error": false}
+{"i": 586, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.093, "tokens": 330, "confidence": 1.0, "ok": true, "error": false}
+{"i": 587, "category": "Entertainment: Music", "difficulty": "medium", "secs": 0.102, "tokens": 332, "confidence": 0.97, "ok": false, "error": false}
+{"i": 588, "category": "Entertainment: Video Games", "difficulty": "easy", "secs": 0.077, "tokens": 330, "confidence": 1.0, "ok": true, "error": false}
+{"i": 589, "category": "Entertainment: Television", "difficulty": "medium", "secs": 0.114, "tokens": 336, "confidence": 0.57, "ok": true, "error": false}
+{"i": 590, "category": "History", "difficulty": "medium", "secs": 0.094, "tokens": 334, "confidence": 1.0, "ok": true, "error": false}
+{"i": 591, "category": "General Knowledge", "difficulty": "medium", "secs": 0.091, "tokens": 328, "confidence": 1.0, "ok": true, "error": false}
+{"i": 592, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.097, "tokens": 337, "confidence": 0.96, "ok": true, "error": false}
+{"i": 593, "category": "Politics", "difficulty": "easy", "secs": 0.1, "tokens": 328, "confidence": 1.0, "ok": true, "error": false}
+{"i": 594, "category": "Animals", "difficulty": "medium", "secs": 0.104, "tokens": 352, "confidence": 0.64, "ok": true, "error": false}
+{"i": 595, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.075, "tokens": 328, "confidence": 0.39, "ok": false, "error": false}
+{"i": 596, "category": "Geography", "difficulty": "medium", "secs": 0.103, "tokens": 329, "confidence": 1.0, "ok": true, "error": false}
+{"i": 597, "category": "Entertainment: Film", "difficulty": "easy", "secs": 0.089, "tokens": 327, "confidence": 1.0, "ok": true, "error": false}
+{"i": 598, "category": "Art", "difficulty": "easy", "secs": 0.093, "tokens": 326, "confidence": 1.0, "ok": true, "error": false}
+{"i": 599, "category": "History", "difficulty": "medium", "secs": 0.119, "tokens": 328, "confidence": 1.0, "ok": true, "error": false}
+{"i": 600, "category": "Entertainment: Video Games", "difficulty": "easy", "secs": 0.059, "tokens": 338, "confidence": 0.44, "ok": true, "error": false}
+{"i": 601, "category": "Entertainment: Television", "difficulty": "medium", "secs": 0.095, "tokens": 342, "confidence": 0.27, "ok": false, "error": false}
+{"i": 602, "category": "Entertainment: Video Games", "difficulty": "hard", "secs": 0.079, "tokens": 346, "confidence": 0.41, "ok": true, "error": false}
+{"i": 603, "category": "Animals", "difficulty": "hard", "secs": 0.109, "tokens": 336, "confidence": 1.0, "ok": true, "error": false}
+{"i": 604, "category": "Science: Computers", "difficulty": "easy", "secs": 0.164, "tokens": 329, "confidence": 1.0, "ok": true, "error": false}
+{"i": 605, "category": "Entertainment: Japanese Anime & Manga", "difficulty": "hard", "secs": 0.124, "tokens": 331, "confidence": 1.0, "ok": true, "error": false}
+{"i": 606, "category": "Geography", "difficulty": "hard", "secs": 0.079, "tokens": 330, "confidence": 1.0, "ok": true, "error": false}
+{"i": 607, "category": "Mythology", "difficulty": "medium", "secs": 0.111, "tokens": 334, "confidence": 1.0, "ok": true, "error": false}
+{"i": 608, "category": "Entertainment: Books", "difficulty": "medium", "secs": 0.126, "tokens": 341, "confidence": 1.0, "ok": true, "error": false}
+{"i": 609, "category": "Sports", "difficulty": "medium", "secs": 0.099, "tokens": 335, "confidence": 0.95, "ok": true, "error": false}
+{"i": 610, "category": "Entertainment: Music", "difficulty": "easy", "secs": 0.084, "tokens": 321, "confidence": 1.0, "ok": true, "error": false}
+{"i": 611, "category": "History", "difficulty": "hard", "secs": 0.094, "tokens": 334, "confidence": 0.57, "ok": true, "error": false}
+{"i": 612, "category": "Entertainment: Video Games", "difficulty": "hard", "secs": 0.067, "tokens": 330, "confidence": 0.12, "ok": true, "error": false}
+{"i": 613, "category": "Science: Mathematics", "difficulty": "easy", "secs": 0.122, "tokens": 390, "confidence": 1.0, "ok": true, "error": false}
+{"i": 614, "category": "History", "difficulty": "medium", "secs": 0.093, "tokens": 323, "confidence": 1.0, "ok": false, "error": false}
+{"i": 615, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.14, "tokens": 341, "confidence": 0.89, "ok": false, "error": false}
+{"i": 616, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.136, "tokens": 333, "confidence": 0.45, "ok": false, "error": false}
+{"i": 617, "category": "Science: Computers", "difficulty": "hard", "secs": 0.066, "tokens": 333, "confidence": 0.57, "ok": true, "error": false}
+{"i": 618, "category": "Entertainment: Video Games", "difficulty": "hard", "secs": 0.097, "tokens": 325, "confidence": 0.23, "ok": false, "error": false}
+{"i": 619, "category": "General Knowledge", "difficulty": "medium", "secs": 0.098, "tokens": 331, "confidence": 0.72, "ok": true, "error": false}
+{"i": 620, "category": "General Knowledge", "difficulty": "easy", "secs": 0.095, "tokens": 318, "confidence": 1.0, "ok": true, "error": false}
+{"i": 621, "category": "Geography", "difficulty": "hard", "secs": 0.079, "tokens": 335, "confidence": 1.0, "ok": true, "error": false}
+{"i": 622, "category": "History", "difficulty": "medium", "secs": 0.113, "tokens": 323, "confidence": 1.0, "ok": true, "error": false}
+{"i": 623, "category": "Entertainment: Video Games", "difficulty": "easy", "secs": 0.089, "tokens": 329, "confidence": 0.99, "ok": true, "error": false}
+{"i": 624, "category": "Sports", "difficulty": "medium", "secs": 0.1, "tokens": 332, "confidence": 0.95, "ok": true, "error": false}
+{"i": 625, "category": "Entertainment: Video Games", "difficulty": "hard", "secs": 0.113, "tokens": 357, "confidence": 0.13, "ok": false, "error": false}
+{"i": 626, "category": "Entertainment: Video Games", "difficulty": "easy", "secs": 0.101, "tokens": 333, "confidence": 0.84, "ok": true, "error": false}
+{"i": 627, "category": "Entertainment: Video Games", "difficulty": "easy", "secs": 0.077, "tokens": 336, "confidence": 0.96, "ok": true, "error": false}
+{"i": 628, "category": "Celebrities", "difficulty": "medium", "secs": 0.114, "tokens": 318, "confidence": 0.65, "ok": false, "error": false}
+{"i": 629, "category": "Science & Nature", "difficulty": "easy", "secs": 0.066, "tokens": 324, "confidence": 1.0, "ok": true, "error": false}
+{"i": 630, "category": "Entertainment: Japanese Anime & Manga", "difficulty": "hard", "secs": 0.096, "tokens": 339, "confidence": 0.29, "ok": false, "error": false}
+{"i": 631, "category": "Entertainment: Video Games", "difficulty": "easy", "secs": 0.1, "tokens": 331, "confidence": 0.51, "ok": false, "error": false}
+{"i": 632, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.103, "tokens": 319, "confidence": 0.96, "ok": true, "error": false}
+{"i": 633, "category": "History", "difficulty": "hard", "secs": 0.103, "tokens": 332, "confidence": 1.0, "ok": true, "error": false}
+{"i": 634, "category": "Geography", "difficulty": "hard", "secs": 0.063, "tokens": 332, "confidence": 0.91, "ok": true, "error": false}
+{"i": 635, "category": "General Knowledge", "difficulty": "medium", "secs": 0.097, "tokens": 361, "confidence": 0.99, "ok": true, "error": false}
+{"i": 636, "category": "Entertainment: Japanese Anime & Manga", "difficulty": "easy", "secs": 0.08, "tokens": 332, "confidence": 1.0, "ok": true, "error": false}
+{"i": 637, "category": "Sports", "difficulty": "hard", "secs": 0.089, "tokens": 349, "confidence": 0.99, "ok": true, "error": false}
+{"i": 638, "category": "Entertainment: Television", "difficulty": "medium", "secs": 0.077, "tokens": 350, "confidence": 0.61, "ok": true, "error": false}
+{"i": 639, "category": "Entertainment: Video Games", "difficulty": "easy", "secs": 0.08, "tokens": 341, "confidence": 1.0, "ok": true, "error": false}
+{"i": 640, "category": "Geography", "difficulty": "easy", "secs": 0.094, "tokens": 319, "confidence": 1.0, "ok": true, "error": false}
+{"i": 641, "category": "History", "difficulty": "easy", "secs": 0.108, "tokens": 328, "confidence": 1.0, "ok": true, "error": false}
+{"i": 642, "category": "Mythology", "difficulty": "hard", "secs": 0.08, "tokens": 331, "confidence": 0.97, "ok": true, "error": false}
+{"i": 643, "category": "Science: Gadgets", "difficulty": "medium", "secs": 0.084, "tokens": 331, "confidence": 1.0, "ok": true, "error": false}
+{"i": 644, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.084, "tokens": 326, "confidence": 0.68, "ok": true, "error": false}
+{"i": 645, "category": "Science: Computers", "difficulty": "medium", "secs": 0.095, "tokens": 330, "confidence": 0.53, "ok": true, "error": false}
+{"i": 646, "category": "Entertainment: Video Games", "difficulty": "easy", "secs": 0.083, "tokens": 329, "confidence": 0.63, "ok": false, "error": false}
+{"i": 647, "category": "Entertainment: Music", "difficulty": "medium", "secs": 0.082, "tokens": 336, "confidence": 1.0, "ok": true, "error": false}
+{"i": 648, "category": "General Knowledge", "difficulty": "easy", "secs": 0.096, "tokens": 346, "confidence": 0.88, "ok": true, "error": false}
+{"i": 649, "category": "Entertainment: Film", "difficulty": "easy", "secs": 0.096, "tokens": 343, "confidence": 1.0, "ok": true, "error": false}
+{"i": 650, "category": "Entertainment: Japanese Anime & Manga", "difficulty": "easy", "secs": 0.098, "tokens": 354, "confidence": 0.65, "ok": false, "error": false}
+{"i": 651, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.096, "tokens": 336, "confidence": 0.07, "ok": false, "error": false}
+{"i": 652, "category": "Celebrities", "difficulty": "medium", "secs": 0.105, "tokens": 342, "confidence": 0.65, "ok": true, "error": false}
+{"i": 653, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.077, "tokens": 348, "confidence": 0.16, "ok": true, "error": false}
+{"i": 654, "category": "Entertainment: Film", "difficulty": "hard", "secs": 0.069, "tokens": 344, "confidence": 0.4, "ok": false, "error": false}
+{"i": 655, "category": "Animals", "difficulty": "easy", "secs": 0.123, "tokens": 325, "confidence": 0.97, "ok": true, "error": false}
+{"i": 656, "category": "General Knowledge", "difficulty": "medium", "secs": 0.098, "tokens": 330, "confidence": 1.0, "ok": true, "error": false}
+{"i": 657, "category": "Entertainment: Film", "difficulty": "medium", "secs": 0.105, "tokens": 338, "confidence": 1.0, "ok": true, "error": false}
+{"i": 658, "category": "Science & Nature", "difficulty": "hard", "secs": 0.104, "tokens": 332, "confidence": 1.0, "ok": true, "error": false}
+{"i": 659, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.079, "tokens": 342, "confidence": 0.24, "ok": false, "error": false}
+{"i": 660, "category": "General Knowledge", "difficulty": "easy", "secs": 0.071, "tokens": 320, "confidence": 1.0, "ok": true, "error": false}
+{"i": 661, "category": "Science: Computers", "difficulty": "easy", "secs": 0.096, "tokens": 326, "confidence": 1.0, "ok": true, "error": false}
+{"i": 662, "category": "Science & Nature", "difficulty": "hard", "secs": 0.08, "tokens": 367, "confidence": 1.0, "ok": true, "error": false}
+{"i": 663, "category": "Entertainment: Film", "difficulty": "medium", "secs": 0.091, "tokens": 337, "confidence": 1.0, "ok": true, "error": false}
+{"i": 664, "category": "Science & Nature", "difficulty": "easy", "secs": 0.109, "tokens": 324, "confidence": 1.0, "ok": true, "error": false}
+{"i": 665, "category": "Entertainment: Video Games", "difficulty": "hard", "secs": 0.074, "tokens": 338, "confidence": 0.69, "ok": true, "error": false}
+{"i": 666, "category": "Sports", "difficulty": "easy", "secs": 0.079, "tokens": 327, "confidence": 1.0, "ok": true, "error": false}
+{"i": 667, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.099, "tokens": 330, "confidence": 0.95, "ok": true, "error": false}
+{"i": 668, "category": "History", "difficulty": "medium", "secs": 0.097, "tokens": 322, "confidence": 1.0, "ok": true, "error": false}
+{"i": 669, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.098, "tokens": 341, "confidence": 0.12, "ok": false, "error": false}
+{"i": 670, "category": "Entertainment: Film", "difficulty": "medium", "secs": 0.111, "tokens": 331, "confidence": 1.0, "ok": true, "error": false}
+{"i": 671, "category": "Entertainment: Video Games", "difficulty": "hard", "secs": 0.084, "tokens": 335, "confidence": 0.67, "ok": false, "error": false}
+{"i": 672, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.092, "tokens": 327, "confidence": 0.77, "ok": true, "error": false}
+{"i": 673, "category": "Entertainment: Video Games", "difficulty": "hard", "secs": 0.089, "tokens": 334, "confidence": 0.16, "ok": true, "error": false}
+{"i": 674, "category": "History", "difficulty": "hard", "secs": 0.102, "tokens": 322, "confidence": 1.0, "ok": true, "error": false}
+{"i": 675, "category": "Entertainment: Music", "difficulty": "medium", "secs": 0.122, "tokens": 337, "confidence": 0.71, "ok": true, "error": false}
+{"i": 676, "category": "Entertainment: Television", "difficulty": "hard", "secs": 0.093, "tokens": 341, "confidence": 0.6, "ok": true, "error": false}
+{"i": 677, "category": "General Knowledge", "difficulty": "hard", "secs": 0.092, "tokens": 330, "confidence": 0.48, "ok": true, "error": false}
+{"i": 678, "category": "Entertainment: Film", "difficulty": "medium", "secs": 0.092, "tokens": 339, "confidence": 0.99, "ok": true, "error": false}
+{"i": 679, "category": "Entertainment: Television", "difficulty": "medium", "secs": 0.06, "tokens": 334, "confidence": 1.0, "ok": true, "error": false}
+{"i": 680, "category": "Geography", "difficulty": "medium", "secs": 0.089, "tokens": 325, "confidence": 1.0, "ok": true, "error": false}
+{"i": 681, "category": "Science & Nature", "difficulty": "medium", "secs": 0.093, "tokens": 325, "confidence": 1.0, "ok": true, "error": false}
+{"i": 682, "category": "Entertainment: Video Games", "difficulty": "easy", "secs": 0.097, "tokens": 330, "confidence": 0.12, "ok": false, "error": false}
+{"i": 683, "category": "Geography", "difficulty": "hard", "secs": 0.098, "tokens": 332, "confidence": 1.0, "ok": true, "error": false}
+{"i": 684, "category": "Entertainment: Video Games", "difficulty": "hard", "secs": 0.113, "tokens": 345, "confidence": 0.11, "ok": true, "error": false}
+{"i": 685, "category": "Entertainment: Music", "difficulty": "hard", "secs": 0.063, "tokens": 334, "confidence": 0.21, "ok": true, "error": false}
+{"i": 686, "category": "Entertainment: Television", "difficulty": "medium", "secs": 0.097, "tokens": 326, "confidence": 1.0, "ok": true, "error": false}
+{"i": 687, "category": "Entertainment: Television", "difficulty": "hard", "secs": 0.12, "tokens": 337, "confidence": 0.76, "ok": false, "error": false}
+{"i": 688, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.114, "tokens": 356, "confidence": 0.97, "ok": true, "error": false}
+{"i": 689, "category": "Entertainment: Film", "difficulty": "easy", "secs": 0.09, "tokens": 335, "confidence": 1.0, "ok": true, "error": false}
+{"i": 690, "category": "Entertainment: Music", "difficulty": "easy", "secs": 0.07, "tokens": 337, "confidence": 1.0, "ok": true, "error": false}
+{"i": 691, "category": "Entertainment: Film", "difficulty": "hard", "secs": 0.101, "tokens": 335, "confidence": 0.55, "ok": true, "error": false}
+{"i": 692, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.099, "tokens": 336, "confidence": 0.89, "ok": true, "error": false}
+{"i": 693, "category": "Entertainment: Video Games", "difficulty": "hard", "secs": 0.094, "tokens": 336, "confidence": 1.0, "ok": true, "error": false}
+{"i": 694, "category": "History", "difficulty": "hard", "secs": 0.079, "tokens": 335, "confidence": 1.0, "ok": true, "error": false}
+{"i": 695, "category": "Animals", "difficulty": "hard", "secs": 0.065, "tokens": 335, "confidence": 0.95, "ok": true, "error": false}
+{"i": 696, "category": "Science: Computers", "difficulty": "medium", "secs": 0.094, "tokens": 345, "confidence": 1.0, "ok": true, "error": false}
+{"i": 697, "category": "Sports", "difficulty": "hard", "secs": 0.082, "tokens": 329, "confidence": 1.0, "ok": true, "error": false}
+{"i": 698, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.079, "tokens": 337, "confidence": 0.67, "ok": true, "error": false}
+{"i": 699, "category": "Entertainment: Books", "difficulty": "easy", "secs": 0.09, "tokens": 316, "confidence": 0.99, "ok": true, "error": false}
+{"i": 700, "category": "Geography", "difficulty": "hard", "secs": 0.085, "tokens": 339, "confidence": 1.0, "ok": true, "error": false}
+{"i": 701, "category": "Geography", "difficulty": "easy", "secs": 0.101, "tokens": 325, "confidence": 0.99, "ok": true, "error": false}
+{"i": 702, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.061, "tokens": 348, "confidence": 0.61, "ok": true, "error": false}
+{"i": 703, "category": "Science & Nature", "difficulty": "hard", "secs": 0.1, "tokens": 337, "confidence": 0.67, "ok": true, "error": false}
+{"i": 704, "category": "Entertainment: Board Games", "difficulty": "medium", "secs": 0.119, "tokens": 330, "confidence": 0.27, "ok": false, "error": false}
+{"i": 705, "category": "Entertainment: Music", "difficulty": "medium", "secs": 0.097, "tokens": 337, "confidence": 0.72, "ok": false, "error": false}
+{"i": 706, "category": "Entertainment: Video Games", "difficulty": "easy", "secs": 0.115, "tokens": 336, "confidence": 0.24, "ok": false, "error": false}
+{"i": 707, "category": "Mythology", "difficulty": "easy", "secs": 0.064, "tokens": 334, "confidence": 1.0, "ok": true, "error": false}
+{"i": 708, "category": "Entertainment: Television", "difficulty": "medium", "secs": 0.09, "tokens": 328, "confidence": 0.75, "ok": true, "error": false}
+{"i": 709, "category": "Geography", "difficulty": "hard", "secs": 0.091, "tokens": 323, "confidence": 1.0, "ok": true, "error": false}
+{"i": 710, "category": "Vehicles", "difficulty": "medium", "secs": 0.09, "tokens": 341, "confidence": 1.0, "ok": true, "error": false}
+{"i": 711, "category": "Entertainment: Japanese Anime & Manga", "difficulty": "medium", "secs": 0.092, "tokens": 342, "confidence": 1.0, "ok": true, "error": false}
+{"i": 712, "category": "Entertainment: Music", "difficulty": "easy", "secs": 0.07, "tokens": 340, "confidence": 0.99, "ok": true, "error": false}
+{"i": 713, "category": "Science & Nature", "difficulty": "hard", "secs": 0.108, "tokens": 327, "confidence": 1.0, "ok": true, "error": false}
+{"i": 714, "category": "Entertainment: Video Games", "difficulty": "easy", "secs": 0.091, "tokens": 326, "confidence": 0.13, "ok": false, "error": false}
+{"i": 715, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.094, "tokens": 326, "confidence": 0.65, "ok": false, "error": false}
+{"i": 716, "category": "Entertainment: Japanese Anime & Manga", "difficulty": "medium", "secs": 0.109, "tokens": 330, "confidence": 0.55, "ok": true, "error": false}
+{"i": 717, "category": "Science & Nature", "difficulty": "easy", "secs": 0.089, "tokens": 329, "confidence": 1.0, "ok": true, "error": false}
+{"i": 718, "category": "History", "difficulty": "medium", "secs": 0.103, "tokens": 338, "confidence": 1.0, "ok": true, "error": false}
+{"i": 719, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.081, "tokens": 340, "confidence": 0.33, "ok": true, "error": false}
+{"i": 720, "category": "Entertainment: Music", "difficulty": "medium", "secs": 0.06, "tokens": 323, "confidence": 0.95, "ok": true, "error": false}
+{"i": 721, "category": "Entertainment: Film", "difficulty": "easy", "secs": 0.132, "tokens": 337, "confidence": 0.67, "ok": true, "error": false}
+{"i": 722, "category": "Entertainment: Television", "difficulty": "medium", "secs": 0.091, "tokens": 333, "confidence": 0.35, "ok": true, "error": false}
+{"i": 723, "category": "General Knowledge", "difficulty": "easy", "secs": 0.092, "tokens": 324, "confidence": 1.0, "ok": true, "error": false}
+{"i": 724, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.101, "tokens": 336, "confidence": 0.92, "ok": true, "error": false}
+{"i": 725, "category": "Entertainment: Japanese Anime & Manga", "difficulty": "medium", "secs": 0.13, "tokens": 332, "confidence": 0.2, "ok": false, "error": false}
+{"i": 726, "category": "Entertainment: Japanese Anime & Manga", "difficulty": "medium", "secs": 0.097, "tokens": 328, "confidence": 1.0, "ok": true, "error": false}
+{"i": 727, "category": "Entertainment: Music", "difficulty": "medium", "secs": 0.097, "tokens": 339, "confidence": 1.0, "ok": true, "error": false}
+{"i": 728, "category": "Geography", "difficulty": "easy", "secs": 0.125, "tokens": 323, "confidence": 1.0, "ok": true, "error": false}
+{"i": 729, "category": "Entertainment: Video Games", "difficulty": "hard", "secs": 0.092, "tokens": 353, "confidence": 0.31, "ok": false, "error": false}
+{"i": 730, "category": "Mythology", "difficulty": "easy", "secs": 0.095, "tokens": 330, "confidence": 1.0, "ok": true, "error": false}
+{"i": 731, "category": "Entertainment: Television", "difficulty": "medium", "secs": 0.069, "tokens": 334, "confidence": 0.2, "ok": false, "error": false}
+{"i": 732, "category": "Geography", "difficulty": "medium", "secs": 0.103, "tokens": 324, "confidence": 1.0, "ok": true, "error": false}
+{"i": 733, "category": "Celebrities", "difficulty": "medium", "secs": 0.114, "tokens": 335, "confidence": 0.97, "ok": true, "error": false}
+{"i": 734, "category": "Entertainment: Video Games", "difficulty": "easy", "secs": 0.099, "tokens": 332, "confidence": 0.68, "ok": true, "error": false}
+{"i": 735, "category": "Entertainment: Film", "difficulty": "easy", "secs": 0.106, "tokens": 340, "confidence": 0.57, "ok": true, "error": false}
+{"i": 736, "category": "General Knowledge", "difficulty": "easy", "secs": 0.096, "tokens": 331, "confidence": 1.0, "ok": true, "error": false}
+{"i": 737, "category": "Entertainment: Film", "difficulty": "medium", "secs": 0.101, "tokens": 326, "confidence": 0.29, "ok": true, "error": false}
+{"i": 738, "category": "Entertainment: Film", "difficulty": "medium", "secs": 0.062, "tokens": 337, "confidence": 1.0, "ok": true, "error": false}
+{"i": 739, "category": "Entertainment: Video Games", "difficulty": "easy", "secs": 0.092, "tokens": 326, "confidence": 0.23, "ok": false, "error": false}
+{"i": 740, "category": "Entertainment: Cartoon & Animations", "difficulty": "medium", "secs": 0.096, "tokens": 334, "confidence": 0.41, "ok": false, "error": false}
+{"i": 741, "category": "Sports", "difficulty": "hard", "secs": 0.098, "tokens": 333, "confidence": 1.0, "ok": true, "error": false}
+{"i": 742, "category": "Entertainment: Video Games", "difficulty": "easy", "secs": 0.102, "tokens": 339, "confidence": 0.76, "ok": false, "error": false}
+{"i": 743, "category": "Science & Nature", "difficulty": "hard", "secs": 0.056, "tokens": 322, "confidence": 1.0, "ok": true, "error": false}
+{"i": 744, "category": "Animals", "difficulty": "medium", "secs": 0.087, "tokens": 339, "confidence": 0.77, "ok": true, "error": false}
+{"i": 745, "category": "History", "difficulty": "medium", "secs": 0.081, "tokens": 334, "confidence": 0.47, "ok": true, "error": false}
+{"i": 746, "category": "Entertainment: Books", "difficulty": "medium", "secs": 0.095, "tokens": 345, "confidence": 0.53, "ok": true, "error": false}
+{"i": 747, "category": "History", "difficulty": "medium", "secs": 0.095, "tokens": 346, "confidence": 0.99, "ok": true, "error": false}
+{"i": 748, "category": "Entertainment: Film", "difficulty": "easy", "secs": 0.061, "tokens": 330, "confidence": 0.92, "ok": true, "error": false}
+{"i": 749, "category": "Entertainment: Comics", "difficulty": "medium", "secs": 0.105, "tokens": 330, "confidence": 0.63, "ok": true, "error": false}
+{"i": 750, "category": "Entertainment: Music", "difficulty": "medium", "secs": 0.08, "tokens": 332, "confidence": 0.95, "ok": true, "error": false}
+{"i": 751, "category": "Celebrities", "difficulty": "easy", "secs": 0.073, "tokens": 328, "confidence": 1.0, "ok": true, "error": false}
+{"i": 752, "category": "Entertainment: Board Games", "difficulty": "medium", "secs": 0.097, "tokens": 336, "confidence": 0.41, "ok": true, "error": false}
+{"i": 753, "category": "Entertainment: Film", "difficulty": "easy", "secs": 0.097, "tokens": 330, "confidence": 1.0, "ok": true, "error": false}
+{"i": 754, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.083, "tokens": 352, "confidence": 0.28, "ok": true, "error": false}
+{"i": 755, "category": "Entertainment: Video Games", "difficulty": "easy", "secs": 0.129, "tokens": 334, "confidence": 0.24, "ok": false, "error": false}
+{"i": 756, "category": "Entertainment: Film", "difficulty": "easy", "secs": 0.097, "tokens": 333, "confidence": 0.93, "ok": true, "error": false}
+{"i": 757, "category": "Sports", "difficulty": "medium", "secs": 0.116, "tokens": 357, "confidence": 1.0, "ok": true, "error": false}
+{"i": 758, "category": "Science & Nature", "difficulty": "easy", "secs": 0.097, "tokens": 334, "confidence": 1.0, "ok": true, "error": false}
+{"i": 759, "category": "Entertainment: Cartoon & Animations", "difficulty": "medium", "secs": 0.107, "tokens": 336, "confidence": 0.45, "ok": false, "error": false}
+{"i": 760, "category": "History", "difficulty": "medium", "secs": 0.08, "tokens": 354, "confidence": 1.0, "ok": true, "error": false}
+{"i": 761, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.081, "tokens": 343, "confidence": 0.56, "ok": false, "error": false}
+{"i": 762, "category": "Entertainment: Music", "difficulty": "medium", "secs": 0.062, "tokens": 329, "confidence": 0.92, "ok": true, "error": false}
+{"i": 763, "category": "Entertainment: Video Games", "difficulty": "hard", "secs": 0.097, "tokens": 332, "confidence": 0.92, "ok": true, "error": false}
+{"i": 764, "category": "Politics", "difficulty": "medium", "secs": 0.099, "tokens": 328, "confidence": 1.0, "ok": true, "error": false}
+{"i": 765, "category": "General Knowledge", "difficulty": "easy", "secs": 0.059, "tokens": 318, "confidence": 1.0, "ok": false, "error": false}
+{"i": 766, "category": "Geography", "difficulty": "medium", "secs": 0.091, "tokens": 338, "confidence": 0.91, "ok": true, "error": false}
+{"i": 767, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.094, "tokens": 356, "confidence": 0.97, "ok": true, "error": false}
+{"i": 768, "category": "Entertainment: Video Games", "difficulty": "hard", "secs": 0.091, "tokens": 332, "confidence": 0.09, "ok": true, "error": false}
+{"i": 769, "category": "Mythology", "difficulty": "easy", "secs": 0.093, "tokens": 328, "confidence": 1.0, "ok": true, "error": false}
+{"i": 770, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.093, "tokens": 326, "confidence": 1.0, "ok": true, "error": false}
+{"i": 771, "category": "Entertainment: Books", "difficulty": "hard", "secs": 0.056, "tokens": 332, "confidence": 0.27, "ok": true, "error": false}
+{"i": 772, "category": "Entertainment: Board Games", "difficulty": "easy", "secs": 0.099, "tokens": 334, "confidence": 1.0, "ok": true, "error": false}
+{"i": 773, "category": "Entertainment: Cartoon & Animations", "difficulty": "hard", "secs": 0.092, "tokens": 370, "confidence": 0.33, "ok": false, "error": false}
+{"i": 774, "category": "History", "difficulty": "hard", "secs": 0.096, "tokens": 333, "confidence": 0.81, "ok": true, "error": false}
+{"i": 775, "category": "Entertainment: Video Games", "difficulty": "easy", "secs": 0.098, "tokens": 338, "confidence": 1.0, "ok": true, "error": false}
+{"i": 776, "category": "Entertainment: Video Games", "difficulty": "hard", "secs": 0.119, "tokens": 356, "confidence": 0.35, "ok": false, "error": false}
+{"i": 777, "category": "Art", "difficulty": "easy", "secs": 0.087, "tokens": 339, "confidence": 1.0, "ok": true, "error": false}
+{"i": 778, "category": "Entertainment: Musicals & Theatres", "difficulty": "medium", "secs": 0.058, "tokens": 339, "confidence": 0.88, "ok": true, "error": false}
+{"i": 779, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.08, "tokens": 332, "confidence": 0.64, "ok": true, "error": false}
+{"i": 780, "category": "Celebrities", "difficulty": "hard", "secs": 0.193, "tokens": 331, "confidence": 0.65, "ok": true, "error": false}
+{"i": 781, "category": "Geography", "difficulty": "medium", "secs": 0.063, "tokens": 325, "confidence": 1.0, "ok": true, "error": false}
+{"i": 782, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.095, "tokens": 334, "confidence": 0.92, "ok": true, "error": false}
+{"i": 783, "category": "Entertainment: Film", "difficulty": "easy", "secs": 0.071, "tokens": 339, "confidence": 1.0, "ok": true, "error": false}
+{"i": 784, "category": "Sports", "difficulty": "medium", "secs": 0.08, "tokens": 321, "confidence": 1.0, "ok": true, "error": false}
+{"i": 785, "category": "Entertainment: Japanese Anime & Manga", "difficulty": "easy", "secs": 0.098, "tokens": 331, "confidence": 0.99, "ok": true, "error": false}
+{"i": 786, "category": "Science: Computers", "difficulty": "easy", "secs": 0.104, "tokens": 331, "confidence": 1.0, "ok": true, "error": false}
+{"i": 787, "category": "History", "difficulty": "medium", "secs": 0.077, "tokens": 330, "confidence": 1.0, "ok": true, "error": false}
+{"i": 788, "category": "Entertainment: Board Games", "difficulty": "easy", "secs": 0.058, "tokens": 335, "confidence": 1.0, "ok": true, "error": false}
+{"i": 789, "category": "Entertainment: Television", "difficulty": "easy", "secs": 0.079, "tokens": 332, "confidence": 1.0, "ok": true, "error": false}
+{"i": 790, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.115, "tokens": 341, "confidence": 1.0, "ok": true, "error": false}
+{"i": 791, "category": "General Knowledge", "difficulty": "easy", "secs": 0.095, "tokens": 329, "confidence": 1.0, "ok": true, "error": false}
+{"i": 792, "category": "Entertainment: Video Games", "difficulty": "hard", "secs": 0.057, "tokens": 346, "confidence": 0.99, "ok": true, "error": false}
+{"i": 793, "category": "Geography", "difficulty": "medium", "secs": 0.097, "tokens": 325, "confidence": 1.0, "ok": true, "error": false}
+{"i": 794, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.08, "tokens": 334, "confidence": 1.0, "ok": true, "error": false}
+{"i": 795, "category": "Entertainment: Japanese Anime & Manga", "difficulty": "hard", "secs": 0.09, "tokens": 323, "confidence": 0.61, "ok": false, "error": false}
+{"i": 796, "category": "Entertainment: Music", "difficulty": "easy", "secs": 0.086, "tokens": 320, "confidence": 0.72, "ok": true, "error": false}
+{"i": 797, "category": "Geography", "difficulty": "easy", "secs": 0.065, "tokens": 330, "confidence": 0.95, "ok": true, "error": false}
+{"i": 798, "category": "Entertainment: Video Games", "difficulty": "hard", "secs": 0.078, "tokens": 333, "confidence": 0.65, "ok": true, "error": false}
+{"i": 799, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.102, "tokens": 351, "confidence": 0.15, "ok": true, "error": false}
+{"i": 800, "category": "General Knowledge", "difficulty": "medium", "secs": 0.124, "tokens": 354, "confidence": 0.31, "ok": false, "error": false}
+{"i": 801, "category": "General Knowledge", "difficulty": "easy", "secs": 0.135, "tokens": 328, "confidence": 1.0, "ok": true, "error": false}
+{"i": 802, "category": "History", "difficulty": "hard", "secs": 0.097, "tokens": 339, "confidence": 0.32, "ok": false, "error": false}
+{"i": 803, "category": "General Knowledge", "difficulty": "medium", "secs": 0.099, "tokens": 362, "confidence": 1.0, "ok": true, "error": false}
+{"i": 804, "category": "General Knowledge", "difficulty": "easy", "secs": 0.061, "tokens": 325, "confidence": 1.0, "ok": true, "error": false}
+{"i": 805, "category": "Sports", "difficulty": "easy", "secs": 0.08, "tokens": 321, "confidence": 1.0, "ok": true, "error": false}
+{"i": 806, "category": "Animals", "difficulty": "medium", "secs": 0.084, "tokens": 319, "confidence": 1.0, "ok": true, "error": false}
+{"i": 807, "category": "Science: Computers", "difficulty": "easy", "secs": 0.092, "tokens": 333, "confidence": 1.0, "ok": true, "error": false}
+{"i": 808, "category": "Science: Mathematics", "difficulty": "medium", "secs": 0.06, "tokens": 363, "confidence": 0.69, "ok": false, "error": false}
+{"i": 809, "category": "Entertainment: Music", "difficulty": "medium", "secs": 0.095, "tokens": 325, "confidence": 0.8, "ok": true, "error": false}
+{"i": 810, "category": "General Knowledge", "difficulty": "easy", "secs": 0.094, "tokens": 320, "confidence": 1.0, "ok": true, "error": false}
+{"i": 811, "category": "Art", "difficulty": "medium", "secs": 0.092, "tokens": 327, "confidence": 1.0, "ok": true, "error": false}
+{"i": 812, "category": "Entertainment: Books", "difficulty": "easy", "secs": 0.106, "tokens": 332, "confidence": 1.0, "ok": true, "error": false}
+{"i": 813, "category": "Geography", "difficulty": "hard", "secs": 0.104, "tokens": 329, "confidence": 1.0, "ok": true, "error": false}
+{"i": 814, "category": "History", "difficulty": "medium", "secs": 0.082, "tokens": 324, "confidence": 0.8, "ok": true, "error": false}
+{"i": 815, "category": "Geography", "difficulty": "medium", "secs": 0.075, "tokens": 320, "confidence": 0.99, "ok": true, "error": false}
+{"i": 816, "category": "History", "difficulty": "medium", "secs": 0.103, "tokens": 332, "confidence": 1.0, "ok": true, "error": false}
+{"i": 817, "category": "Animals", "difficulty": "hard", "secs": 0.135, "tokens": 325, "confidence": 0.43, "ok": true, "error": false}
+{"i": 818, "category": "Entertainment: Music", "difficulty": "medium", "secs": 0.102, "tokens": 338, "confidence": 0.87, "ok": true, "error": false}
+{"i": 819, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.097, "tokens": 344, "confidence": 0.19, "ok": true, "error": false}
+{"i": 820, "category": "Mythology", "difficulty": "medium", "secs": 0.115, "tokens": 325, "confidence": 0.99, "ok": true, "error": false}
+{"i": 821, "category": "Science: Computers", "difficulty": "easy", "secs": 0.067, "tokens": 333, "confidence": 1.0, "ok": true, "error": false}
+{"i": 822, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.098, "tokens": 328, "confidence": 0.91, "ok": true, "error": false}
+{"i": 823, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.138, "tokens": 358, "confidence": 0.91, "ok": true, "error": false}
+{"i": 824, "category": "Entertainment: Video Games", "difficulty": "easy", "secs": 0.111, "tokens": 330, "confidence": 0.97, "ok": true, "error": false}
+{"i": 825, "category": "Entertainment: Video Games", "difficulty": "easy", "secs": 0.066, "tokens": 335, "confidence": 1.0, "ok": true, "error": false}
+{"i": 826, "category": "Science & Nature", "difficulty": "medium", "secs": 0.108, "tokens": 343, "confidence": 1.0, "ok": true, "error": false}
+{"i": 827, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.122, "tokens": 327, "confidence": 1.0, "ok": true, "error": false}
+{"i": 828, "category": "Entertainment: Music", "difficulty": "medium", "secs": 0.185, "tokens": 334, "confidence": 1.0, "ok": true, "error": false}
+{"i": 829, "category": "Entertainment: Japanese Anime & Manga", "difficulty": "hard", "secs": 0.103, "tokens": 323, "confidence": 0.95, "ok": true, "error": false}
+{"i": 830, "category": "History", "difficulty": "easy", "secs": 0.103, "tokens": 329, "confidence": 1.0, "ok": true, "error": false}
+{"i": 831, "category": "Geography", "difficulty": "hard", "secs": 0.06, "tokens": 337, "confidence": 1.0, "ok": true, "error": false}
+{"i": 832, "category": "General Knowledge", "difficulty": "medium", "secs": 0.095, "tokens": 329, "confidence": 0.31, "ok": true, "error": false}
+{"i": 833, "category": "Science: Computers", "difficulty": "easy", "secs": 0.095, "tokens": 324, "confidence": 1.0, "ok": true, "error": false}
+{"i": 834, "category": "History", "difficulty": "hard", "secs": 0.102, "tokens": 348, "confidence": 1.0, "ok": true, "error": false}
+{"i": 835, "category": "General Knowledge", "difficulty": "hard", "secs": 0.061, "tokens": 329, "confidence": 0.92, "ok": true, "error": false}
+{"i": 836, "category": "Entertainment: Film", "difficulty": "medium", "secs": 0.079, "tokens": 333, "confidence": 0.97, "ok": true, "error": false}
+{"i": 837, "category": "Entertainment: Television", "difficulty": "easy", "secs": 0.125, "tokens": 330, "confidence": 0.93, "ok": true, "error": false}
+{"i": 838, "category": "Geography", "difficulty": "easy", "secs": 0.095, "tokens": 320, "confidence": 1.0, "ok": true, "error": false}
+{"i": 839, "category": "Geography", "difficulty": "medium", "secs": 0.092, "tokens": 331, "confidence": 1.0, "ok": true, "error": false}
+{"i": 840, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.075, "tokens": 331, "confidence": 0.43, "ok": true, "error": false}
+{"i": 841, "category": "Vehicles", "difficulty": "easy", "secs": 0.124, "tokens": 327, "confidence": 1.0, "ok": true, "error": false}
+{"i": 842, "category": "Entertainment: Video Games", "difficulty": "hard", "secs": 0.079, "tokens": 338, "confidence": 0.33, "ok": true, "error": false}
+{"i": 843, "category": "Entertainment: Music", "difficulty": "easy", "secs": 0.097, "tokens": 333, "confidence": 0.93, "ok": true, "error": false}
+{"i": 844, "category": "Entertainment: Video Games", "difficulty": "easy", "secs": 0.096, "tokens": 336, "confidence": 0.97, "ok": true, "error": false}
+{"i": 845, "category": "Entertainment: Music", "difficulty": "hard", "secs": 0.142, "tokens": 339, "confidence": 0.23, "ok": false, "error": false}
+{"i": 846, "category": "Geography", "difficulty": "medium", "secs": 0.064, "tokens": 364, "confidence": 0.43, "ok": false, "error": false}
+{"i": 847, "category": "Entertainment: Japanese Anime & Manga", "difficulty": "hard", "secs": 0.106, "tokens": 333, "confidence": 1.0, "ok": true, "error": false}
+{"i": 848, "category": "Science & Nature", "difficulty": "medium", "secs": 0.099, "tokens": 343, "confidence": 1.0, "ok": true, "error": false}
+{"i": 849, "category": "Art", "difficulty": "hard", "secs": 0.095, "tokens": 330, "confidence": 1.0, "ok": true, "error": false}
+{"i": 850, "category": "History", "difficulty": "easy", "secs": 0.109, "tokens": 336, "confidence": 1.0, "ok": true, "error": false}
+{"i": 851, "category": "Entertainment: Cartoon & Animations", "difficulty": "medium", "secs": 0.103, "tokens": 340, "confidence": 0.39, "ok": true, "error": false}
+{"i": 852, "category": "Entertainment: Video Games", "difficulty": "easy", "secs": 0.132, "tokens": 340, "confidence": 0.99, "ok": true, "error": false}
+{"i": 853, "category": "Entertainment: Board Games", "difficulty": "easy", "secs": 0.068, "tokens": 341, "confidence": 0.52, "ok": false, "error": false}
+{"i": 854, "category": "Entertainment: Music", "difficulty": "hard", "secs": 0.099, "tokens": 341, "confidence": 1.0, "ok": true, "error": false}
+{"i": 855, "category": "Entertainment: Board Games", "difficulty": "easy", "secs": 0.119, "tokens": 324, "confidence": 0.95, "ok": true, "error": false}
+{"i": 856, "category": "History", "difficulty": "medium", "secs": 0.089, "tokens": 338, "confidence": 1.0, "ok": true, "error": false}
+{"i": 857, "category": "Entertainment: Music", "difficulty": "hard", "secs": 0.122, "tokens": 329, "confidence": 0.03, "ok": false, "error": false}
+{"i": 858, "category": "Geography", "difficulty": "medium", "secs": 0.064, "tokens": 334, "confidence": 1.0, "ok": true, "error": false}
+{"i": 859, "category": "Entertainment: Music", "difficulty": "hard", "secs": 0.115, "tokens": 347, "confidence": 0.09, "ok": false, "error": false}
+{"i": 860, "category": "Geography", "difficulty": "hard", "secs": 0.109, "tokens": 333, "confidence": 1.0, "ok": true, "error": false}
+{"i": 861, "category": "General Knowledge", "difficulty": "easy", "secs": 0.108, "tokens": 330, "confidence": 1.0, "ok": true, "error": false}
+{"i": 862, "category": "History", "difficulty": "medium", "secs": 0.067, "tokens": 357, "confidence": 1.0, "ok": true, "error": false}
+{"i": 863, "category": "Science: Computers", "difficulty": "easy", "secs": 0.099, "tokens": 333, "confidence": 1.0, "ok": true, "error": false}
+{"i": 864, "category": "Mythology", "difficulty": "medium", "secs": 0.1, "tokens": 321, "confidence": 1.0, "ok": true, "error": false}
+{"i": 865, "category": "Entertainment: Television", "difficulty": "medium", "secs": 0.158, "tokens": 339, "confidence": 1.0, "ok": true, "error": false}
+{"i": 866, "category": "Sports", "difficulty": "easy", "secs": 0.102, "tokens": 332, "confidence": 0.35, "ok": true, "error": false}
+{"i": 867, "category": "Entertainment: Video Games", "difficulty": "easy", "secs": 0.058, "tokens": 336, "confidence": 1.0, "ok": true, "error": false}
+{"i": 868, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.101, "tokens": 332, "confidence": 0.64, "ok": true, "error": false}
+{"i": 869, "category": "Entertainment: Video Games", "difficulty": "easy", "secs": 0.104, "tokens": 331, "confidence": 0.11, "ok": true, "error": false}
+{"i": 870, "category": "Science & Nature", "difficulty": "medium", "secs": 0.092, "tokens": 322, "confidence": 1.0, "ok": true, "error": false}
+{"i": 871, "category": "Entertainment: Cartoon & Animations", "difficulty": "medium", "secs": 0.106, "tokens": 327, "confidence": 1.0, "ok": true, "error": false}
+{"i": 872, "category": "Science & Nature", "difficulty": "medium", "secs": 0.085, "tokens": 321, "confidence": 1.0, "ok": true, "error": false}
+{"i": 873, "category": "Entertainment: Music", "difficulty": "medium", "secs": 0.078, "tokens": 341, "confidence": 0.75, "ok": true, "error": false}
+{"i": 874, "category": "General Knowledge", "difficulty": "medium", "secs": 0.098, "tokens": 345, "confidence": 0.63, "ok": false, "error": false}
+{"i": 875, "category": "Entertainment: Music", "difficulty": "easy", "secs": 0.098, "tokens": 323, "confidence": 1.0, "ok": true, "error": false}
+{"i": 876, "category": "Sports", "difficulty": "medium", "secs": 0.098, "tokens": 328, "confidence": 0.81, "ok": true, "error": false}
+{"i": 877, "category": "Entertainment: Video Games", "difficulty": "hard", "secs": 0.174, "tokens": 339, "confidence": 0.15, "ok": false, "error": false}
+{"i": 878, "category": "General Knowledge", "difficulty": "hard", "secs": 0.113, "tokens": 333, "confidence": 1.0, "ok": true, "error": false}
+{"i": 879, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.094, "tokens": 332, "confidence": 0.19, "ok": false, "error": false}
+{"i": 880, "category": "General Knowledge", "difficulty": "hard", "secs": 0.081, "tokens": 325, "confidence": 1.0, "ok": true, "error": false}
+{"i": 881, "category": "Entertainment: Video Games", "difficulty": "hard", "secs": 0.1, "tokens": 341, "confidence": 1.0, "ok": true, "error": false}
+{"i": 882, "category": "Entertainment: Japanese Anime & Manga", "difficulty": "medium", "secs": 0.12, "tokens": 339, "confidence": 1.0, "ok": true, "error": false}
+{"i": 883, "category": "Entertainment: Video Games", "difficulty": "hard", "secs": 0.1, "tokens": 337, "confidence": 0.51, "ok": false, "error": false}
+{"i": 884, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.123, "tokens": 343, "confidence": 0.04, "ok": false, "error": false}
+{"i": 885, "category": "Entertainment: Video Games", "difficulty": "easy", "secs": 0.065, "tokens": 324, "confidence": 0.31, "ok": true, "error": false}
+{"i": 886, "category": "Geography", "difficulty": "hard", "secs": 0.144, "tokens": 326, "confidence": 0.96, "ok": true, "error": false}
+{"i": 887, "category": "Vehicles", "difficulty": "medium", "secs": 0.102, "tokens": 328, "confidence": 1.0, "ok": true, "error": false}
+{"i": 888, "category": "History", "difficulty": "hard", "secs": 0.117, "tokens": 327, "confidence": 1.0, "ok": true, "error": false}
+{"i": 889, "category": "Science: Computers", "difficulty": "medium", "secs": 0.063, "tokens": 338, "confidence": 1.0, "ok": true, "error": false}
+{"i": 890, "category": "Entertainment: Video Games", "difficulty": "easy", "secs": 0.09, "tokens": 325, "confidence": 0.76, "ok": false, "error": false}
+{"i": 891, "category": "Entertainment: Japanese Anime & Manga", "difficulty": "easy", "secs": 0.102, "tokens": 332, "confidence": 0.85, "ok": true, "error": false}
+{"i": 892, "category": "Politics", "difficulty": "medium", "secs": 0.126, "tokens": 337, "confidence": 0.84, "ok": true, "error": false}
+{"i": 893, "category": "Entertainment: Video Games", "difficulty": "easy", "secs": 0.113, "tokens": 338, "confidence": 0.72, "ok": false, "error": false}
+{"i": 894, "category": "Geography", "difficulty": "easy", "secs": 0.097, "tokens": 320, "confidence": 1.0, "ok": true, "error": false}
+{"i": 895, "category": "Science: Computers", "difficulty": "hard", "secs": 0.062, "tokens": 321, "confidence": 0.93, "ok": true, "error": false}
+{"i": 896, "category": "Sports", "difficulty": "medium", "secs": 0.099, "tokens": 330, "confidence": 1.0, "ok": true, "error": false}
+{"i": 897, "category": "General Knowledge", "difficulty": "easy", "secs": 0.12, "tokens": 316, "confidence": 1.0, "ok": true, "error": false}
+{"i": 898, "category": "General Knowledge", "difficulty": "easy", "secs": 0.079, "tokens": 330, "confidence": 1.0, "ok": true, "error": false}
+{"i": 899, "category": "Art", "difficulty": "easy", "secs": 0.072, "tokens": 330, "confidence": 1.0, "ok": true, "error": false}
+{"i": 900, "category": "Geography", "difficulty": "medium", "secs": 0.085, "tokens": 318, "confidence": 1.0, "ok": true, "error": false}
+{"i": 901, "category": "Geography", "difficulty": "easy", "secs": 0.142, "tokens": 319, "confidence": 1.0, "ok": true, "error": false}
+{"i": 902, "category": "Geography", "difficulty": "hard", "secs": 0.077, "tokens": 325, "confidence": 1.0, "ok": true, "error": false}
+{"i": 903, "category": "Entertainment: Film", "difficulty": "easy", "secs": 0.088, "tokens": 330, "confidence": 1.0, "ok": true, "error": false}
+{"i": 904, "category": "Celebrities", "difficulty": "medium", "secs": 0.112, "tokens": 335, "confidence": 0.48, "ok": true, "error": false}
+{"i": 905, "category": "Entertainment: Television", "difficulty": "hard", "secs": 0.109, "tokens": 371, "confidence": 0.77, "ok": true, "error": false}
+{"i": 906, "category": "Entertainment: Video Games", "difficulty": "easy", "secs": 0.058, "tokens": 356, "confidence": 0.85, "ok": true, "error": false}
+{"i": 907, "category": "Sports", "difficulty": "medium", "secs": 0.127, "tokens": 327, "confidence": 0.43, "ok": true, "error": false}
+{"i": 908, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.084, "tokens": 330, "confidence": 0.88, "ok": true, "error": false}
+{"i": 909, "category": "Entertainment: Board Games", "difficulty": "medium", "secs": 0.099, "tokens": 324, "confidence": 1.0, "ok": true, "error": false}
+{"i": 910, "category": "History", "difficulty": "medium", "secs": 0.085, "tokens": 331, "confidence": 1.0, "ok": true, "error": false}
+{"i": 911, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.106, "tokens": 338, "confidence": 0.75, "ok": false, "error": false}
+{"i": 912, "category": "Science & Nature", "difficulty": "easy", "secs": 0.101, "tokens": 322, "confidence": 0.91, "ok": true, "error": false}
+{"i": 913, "category": "Sports", "difficulty": "easy", "secs": 0.097, "tokens": 333, "confidence": 1.0, "ok": true, "error": false}
+{"i": 914, "category": "Science & Nature", "difficulty": "medium", "secs": 0.111, "tokens": 330, "confidence": 1.0, "ok": true, "error": false}
+{"i": 915, "category": "History", "difficulty": "easy", "secs": 0.098, "tokens": 327, "confidence": 1.0, "ok": true, "error": false}
+{"i": 916, "category": "General Knowledge", "difficulty": "easy", "secs": 0.109, "tokens": 335, "confidence": 0.97, "ok": true, "error": false}
+{"i": 917, "category": "Entertainment: Music", "difficulty": "medium", "secs": 0.093, "tokens": 319, "confidence": 0.87, "ok": true, "error": false}
+{"i": 918, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.071, "tokens": 331, "confidence": 0.73, "ok": false, "error": false}
+{"i": 919, "category": "Entertainment: Musicals & Theatres", "difficulty": "hard", "secs": 0.101, "tokens": 338, "confidence": 0.95, "ok": true, "error": false}
+{"i": 920, "category": "Entertainment: Japanese Anime & Manga", "difficulty": "hard", "secs": 0.102, "tokens": 329, "confidence": 0.29, "ok": true, "error": false}
+{"i": 921, "category": "Entertainment: Music", "difficulty": "hard", "secs": 0.101, "tokens": 331, "confidence": 0.19, "ok": false, "error": false}
+{"i": 922, "category": "Celebrities", "difficulty": "medium", "secs": 0.112, "tokens": 339, "confidence": 0.24, "ok": false, "error": false}
+{"i": 923, "category": "Entertainment: Film", "difficulty": "medium", "secs": 0.097, "tokens": 332, "confidence": 0.69, "ok": true, "error": false}
+{"i": 924, "category": "Geography", "difficulty": "hard", "secs": 0.073, "tokens": 325, "confidence": 0.28, "ok": false, "error": false}
+{"i": 925, "category": "Science: Computers", "difficulty": "medium", "secs": 0.112, "tokens": 355, "confidence": 0.84, "ok": true, "error": false}
+{"i": 926, "category": "Entertainment: Video Games", "difficulty": "hard", "secs": 0.107, "tokens": 351, "confidence": 0.84, "ok": true, "error": false}
+{"i": 927, "category": "Entertainment: Music", "difficulty": "medium", "secs": 0.112, "tokens": 335, "confidence": 1.0, "ok": true, "error": false}
+{"i": 928, "category": "Entertainment: Video Games", "difficulty": "hard", "secs": 0.153, "tokens": 336, "confidence": 1.0, "ok": true, "error": false}
+{"i": 929, "category": "Entertainment: Music", "difficulty": "medium", "secs": 0.107, "tokens": 328, "confidence": 1.0, "ok": true, "error": false}
+{"i": 930, "category": "Entertainment: Cartoon & Animations", "difficulty": "medium", "secs": 0.099, "tokens": 323, "confidence": 0.21, "ok": true, "error": false}
+{"i": 931, "category": "General Knowledge", "difficulty": "easy", "secs": 0.105, "tokens": 326, "confidence": 0.91, "ok": true, "error": false}
+{"i": 932, "category": "Entertainment: Musicals & Theatres", "difficulty": "hard", "secs": 0.121, "tokens": 340, "confidence": 1.0, "ok": true, "error": false}
+{"i": 933, "category": "Entertainment: Books", "difficulty": "medium", "secs": 0.069, "tokens": 338, "confidence": 0.79, "ok": true, "error": false}
+{"i": 934, "category": "Art", "difficulty": "hard", "secs": 0.079, "tokens": 328, "confidence": 0.93, "ok": true, "error": false}
+{"i": 935, "category": "History", "difficulty": "medium", "secs": 0.094, "tokens": 327, "confidence": 1.0, "ok": true, "error": false}
+{"i": 936, "category": "Entertainment: Music", "difficulty": "easy", "secs": 0.103, "tokens": 331, "confidence": 1.0, "ok": true, "error": false}
+{"i": 937, "category": "Entertainment: Music", "difficulty": "easy", "secs": 0.091, "tokens": 344, "confidence": 0.76, "ok": true, "error": false}
+{"i": 938, "category": "Entertainment: Japanese Anime & Manga", "difficulty": "medium", "secs": 0.091, "tokens": 330, "confidence": 0.21, "ok": true, "error": false}
+{"i": 939, "category": "Science: Mathematics", "difficulty": "easy", "secs": 0.099, "tokens": 322, "confidence": 1.0, "ok": true, "error": false}
+{"i": 940, "category": "Animals", "difficulty": "easy", "secs": 0.107, "tokens": 329, "confidence": 1.0, "ok": true, "error": false}
+{"i": 941, "category": "Politics", "difficulty": "medium", "secs": 0.112, "tokens": 333, "confidence": 1.0, "ok": true, "error": false}
+{"i": 942, "category": "Science: Computers", "difficulty": "medium", "secs": 0.166, "tokens": 328, "confidence": 1.0, "ok": true, "error": false}
+{"i": 943, "category": "Entertainment: Music", "difficulty": "medium", "secs": 0.185, "tokens": 322, "confidence": 0.97, "ok": true, "error": false}
+{"i": 944, "category": "History", "difficulty": "hard", "secs": 0.098, "tokens": 334, "confidence": 1.0, "ok": true, "error": false}
+{"i": 945, "category": "Entertainment: Books", "difficulty": "medium", "secs": 0.096, "tokens": 348, "confidence": 0.97, "ok": true, "error": false}
+{"i": 946, "category": "Entertainment: Film", "difficulty": "easy", "secs": 0.121, "tokens": 333, "confidence": 1.0, "ok": true, "error": false}
+{"i": 947, "category": "Science & Nature", "difficulty": "easy", "secs": 0.105, "tokens": 325, "confidence": 1.0, "ok": true, "error": false}
+{"i": 948, "category": "Science: Computers", "difficulty": "medium", "secs": 0.1, "tokens": 329, "confidence": 0.95, "ok": true, "error": false}
+{"i": 949, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.084, "tokens": 329, "confidence": 0.13, "ok": true, "error": false}
+{"i": 950, "category": "Science & Nature", "difficulty": "medium", "secs": 0.099, "tokens": 327, "confidence": 1.0, "ok": true, "error": false}
+{"i": 951, "category": "Geography", "difficulty": "medium", "secs": 0.092, "tokens": 329, "confidence": 1.0, "ok": true, "error": false}
+{"i": 952, "category": "Entertainment: Video Games", "difficulty": "hard", "secs": 0.095, "tokens": 338, "confidence": 0.36, "ok": true, "error": false}
+{"i": 953, "category": "General Knowledge", "difficulty": "easy", "secs": 0.149, "tokens": 322, "confidence": 1.0, "ok": true, "error": false}
+{"i": 954, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.1, "tokens": 341, "confidence": 0.75, "ok": true, "error": false}
+{"i": 955, "category": "Entertainment: Music", "difficulty": "medium", "secs": 0.077, "tokens": 337, "confidence": 0.55, "ok": true, "error": false}
+{"i": 956, "category": "Entertainment: Music", "difficulty": "easy", "secs": 0.097, "tokens": 351, "confidence": 0.36, "ok": true, "error": false}
+{"i": 957, "category": "Science: Computers", "difficulty": "easy", "secs": 0.093, "tokens": 337, "confidence": 1.0, "ok": true, "error": false}
+{"i": 958, "category": "Entertainment: Television", "difficulty": "easy", "secs": 0.149, "tokens": 343, "confidence": 1.0, "ok": true, "error": false}
+{"i": 959, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.085, "tokens": 344, "confidence": 0.97, "ok": true, "error": false}
+{"i": 960, "category": "Science & Nature", "difficulty": "easy", "secs": 0.068, "tokens": 317, "confidence": 1.0, "ok": true, "error": false}
+{"i": 961, "category": "History", "difficulty": "medium", "secs": 0.124, "tokens": 326, "confidence": 1.0, "ok": true, "error": false}
+{"i": 962, "category": "Entertainment: Japanese Anime & Manga", "difficulty": "easy", "secs": 0.104, "tokens": 333, "confidence": 0.96, "ok": true, "error": false}
+{"i": 963, "category": "Science: Computers", "difficulty": "hard", "secs": 0.106, "tokens": 328, "confidence": 0.99, "ok": true, "error": false}
+{"i": 964, "category": "General Knowledge", "difficulty": "hard", "secs": 0.164, "tokens": 338, "confidence": 0.77, "ok": true, "error": false}
+{"i": 965, "category": "Celebrities", "difficulty": "medium", "secs": 0.126, "tokens": 336, "confidence": 0.23, "ok": false, "error": false}
+{"i": 966, "category": "Sports", "difficulty": "medium", "secs": 0.065, "tokens": 335, "confidence": 0.6, "ok": true, "error": false}
+{"i": 967, "category": "Entertainment: Film", "difficulty": "easy", "secs": 0.093, "tokens": 335, "confidence": 1.0, "ok": true, "error": false}
+{"i": 968, "category": "Science & Nature", "difficulty": "easy", "secs": 0.104, "tokens": 324, "confidence": 1.0, "ok": true, "error": false}
+{"i": 969, "category": "Geography", "difficulty": "easy", "secs": 0.127, "tokens": 318, "confidence": 0.99, "ok": true, "error": false}
+{"i": 970, "category": "Entertainment: Video Games", "difficulty": "easy", "secs": 0.064, "tokens": 327, "confidence": 1.0, "ok": true, "error": false}
+{"i": 971, "category": "Entertainment: Television", "difficulty": "easy", "secs": 0.099, "tokens": 333, "confidence": 0.99, "ok": true, "error": false}
+{"i": 972, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.09, "tokens": 335, "confidence": 0.8, "ok": false, "error": false}
+{"i": 973, "category": "Entertainment: Television", "difficulty": "easy", "secs": 0.092, "tokens": 335, "confidence": 0.97, "ok": true, "error": false}
+{"i": 974, "category": "Entertainment: Music", "difficulty": "hard", "secs": 0.094, "tokens": 332, "confidence": 1.0, "ok": true, "error": false}
+{"i": 975, "category": "Geography", "difficulty": "hard", "secs": 0.071, "tokens": 341, "confidence": 0.95, "ok": true, "error": false}
+{"i": 976, "category": "Entertainment: Film", "difficulty": "easy", "secs": 0.092, "tokens": 331, "confidence": 1.0, "ok": true, "error": false}
+{"i": 977, "category": "Entertainment: Music", "difficulty": "hard", "secs": 0.097, "tokens": 351, "confidence": 0.07, "ok": true, "error": false}
+{"i": 978, "category": "Science & Nature", "difficulty": "easy", "secs": 0.103, "tokens": 327, "confidence": 1.0, "ok": true, "error": false}
+{"i": 979, "category": "Entertainment: Music", "difficulty": "medium", "secs": 0.111, "tokens": 335, "confidence": 0.24, "ok": true, "error": false}
+{"i": 980, "category": "Entertainment: Books", "difficulty": "easy", "secs": 0.086, "tokens": 339, "confidence": 1.0, "ok": true, "error": false}
+{"i": 981, "category": "Mythology", "difficulty": "medium", "secs": 0.102, "tokens": 329, "confidence": 1.0, "ok": true, "error": false}
+{"i": 982, "category": "Geography", "difficulty": "medium", "secs": 0.069, "tokens": 335, "confidence": 1.0, "ok": true, "error": false}
+{"i": 983, "category": "Entertainment: Video Games", "difficulty": "easy", "secs": 0.074, "tokens": 328, "confidence": 0.91, "ok": true, "error": false}
+{"i": 984, "category": "Entertainment: Music", "difficulty": "medium", "secs": 0.088, "tokens": 338, "confidence": 0.4, "ok": true, "error": false}
+{"i": 985, "category": "Entertainment: Music", "difficulty": "medium", "secs": 0.104, "tokens": 336, "confidence": 0.99, "ok": true, "error": false}
+{"i": 986, "category": "Animals", "difficulty": "easy", "secs": 0.102, "tokens": 326, "confidence": 1.0, "ok": true, "error": false}
+{"i": 987, "category": "History", "difficulty": "easy", "secs": 0.13, "tokens": 334, "confidence": 1.0, "ok": true, "error": false}
+{"i": 988, "category": "Geography", "difficulty": "hard", "secs": 0.114, "tokens": 334, "confidence": 1.0, "ok": true, "error": false}
+{"i": 989, "category": "Entertainment: Film", "difficulty": "easy", "secs": 0.098, "tokens": 340, "confidence": 1.0, "ok": true, "error": false}
+{"i": 990, "category": "General Knowledge", "difficulty": "easy", "secs": 0.124, "tokens": 331, "confidence": 0.64, "ok": false, "error": false}
+{"i": 991, "category": "Sports", "difficulty": "hard", "secs": 0.11, "tokens": 322, "confidence": 0.97, "ok": true, "error": false}
+{"i": 992, "category": "Entertainment: Video Games", "difficulty": "medium", "secs": 0.093, "tokens": 332, "confidence": 0.21, "ok": false, "error": false}
+{"i": 993, "category": "Entertainment: Books", "difficulty": "easy", "secs": 0.077, "tokens": 343, "confidence": 1.0, "ok": true, "error": false}
+{"i": 994, "category": "Entertainment: Video Games", "difficulty": "hard", "secs": 0.088, "tokens": 335, "confidence": 0.15, "ok": false, "error": false}
+{"i": 995, "category": "History", "difficulty": "medium", "secs": 0.095, "tokens": 333, "confidence": 1.0, "ok": true, "error": false}
+{"i": 996, "category": "Entertainment: Music", "difficulty": "easy", "secs": 0.09, "tokens": 331, "confidence": 1.0, "ok": true, "error": false}
+{"i": 997, "category": "Entertainment: Video Games", "difficulty": "easy", "secs": 0.084, "tokens": 332, "confidence": 0.61, "ok": true, "error": false}
+{"i": 998, "category": "History", "difficulty": "easy", "secs": 0.102, "tokens": 328, "confidence": 1.0, "ok": true, "error": false}
+{"i": 999, "category": "Entertainment: Video Games", "difficulty": "hard", "secs": 0.103, "tokens": 322, "confidence": 0.59, "ok": true, "error": false}
+{"i": 1000, "category": "Entertainment: Video Games", "difficulty": "easy", "secs": 0.106, "tokens": 353, "confidence": 1.0, "ok": true, "error": false}

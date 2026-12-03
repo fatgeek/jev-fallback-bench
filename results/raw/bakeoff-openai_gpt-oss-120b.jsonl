@@ -1,0 +1,100 @@
+{"i": 137, "secs": 0.438, "pick": null, "ok": false, "error": "unparsed: ''", "provider": "Google", "reasoning_tokens": 72}
+{"i": 582, "secs": 0.293, "pick": 0, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 14}
+{"i": 867, "secs": 0.319, "pick": null, "ok": false, "error": "unparsed: ''", "provider": "Google", "reasoning_tokens": 51}
+{"i": 821, "secs": 0.327, "pick": 1, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 9}
+{"i": 782, "secs": 0.222, "pick": 0, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 10}
+{"i": 64, "secs": 0.386, "pick": 2, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 42}
+{"i": 261, "secs": 0.244, "pick": 3, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 7}
+{"i": 120, "secs": 0.338, "pick": 1, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 8}
+{"i": 507, "secs": 0.38, "pick": 0, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 43}
+{"i": 779, "secs": 0.21, "pick": 3, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 5}
+{"i": 460, "secs": 0.349, "pick": 2, "ok": false, "error": null, "provider": "Google", "reasoning_tokens": 3}
+{"i": 483, "secs": 0.287, "pick": 0, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 15}
+{"i": 667, "secs": 0.289, "pick": 3, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 8}
+{"i": 388, "secs": 0.274, "pick": 1, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 14}
+{"i": 807, "secs": 0.738, "pick": 0, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 38}
+{"i": 214, "secs": 0.203, "pick": 0, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 4}
+{"i": 96, "secs": 0.236, "pick": 3, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 14}
+{"i": 499, "secs": 0.367, "pick": 2, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 50}
+{"i": 29, "secs": 0.296, "pick": 2, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 22}
+{"i": 855, "secs": 0.333, "pick": 1, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 27}
+{"i": 399, "secs": 0.351, "pick": 3, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 20}
+{"i": 443, "secs": 0.208, "pick": 1, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 6}
+{"i": 622, "secs": 0.263, "pick": 2, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 4}
+{"i": 780, "secs": 0.708, "pick": null, "ok": false, "error": "unparsed: ''", "provider": "Google", "reasoning_tokens": 65}
+{"i": 785, "secs": 0.313, "pick": 2, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 33}
+{"i": 2, "secs": 0.409, "pick": null, "ok": false, "error": "unparsed: ''", "provider": "Google", "reasoning_tokens": 62}
+{"i": 712, "secs": 0.545, "pick": 2, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 16}
+{"i": 456, "secs": 0.215, "pick": 1, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 5}
+{"i": 272, "secs": 0.178, "pick": 3, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 5}
+{"i": 738, "secs": 0.584, "pick": 0, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 42}
+{"i": 908, "secs": 0.408, "pick": null, "ok": false, "error": "unparsed: ''", "provider": "Google", "reasoning_tokens": 68}
+{"i": 234, "secs": 0.228, "pick": 3, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 20}
+{"i": 605, "secs": 0.357, "pick": 2, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 22}
+{"i": 104, "secs": 0.19, "pick": 3, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 3}
+{"i": 325, "secs": 0.416, "pick": null, "ok": false, "error": "unparsed: ''", "provider": "Google", "reasoning_tokens": 49}
+{"i": 31, "secs": 0.345, "pick": 3, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 4}
+{"i": 22, "secs": 0.315, "pick": 2, "ok": false, "error": null, "provider": "Google", "reasoning_tokens": 20}
+{"i": 26, "secs": 0.268, "pick": 1, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 16}
+{"i": 665, "secs": 0.372, "pick": 1, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 14}
+{"i": 554, "secs": 0.214, "pick": 0, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 5}
+{"i": 9, "secs": 0.301, "pick": 3, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 34}
+{"i": 390, "secs": 0.348, "pick": 2, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 37}
+{"i": 702, "secs": 0.404, "pick": null, "ok": false, "error": "unparsed: ''", "provider": "Google", "reasoning_tokens": 58}
+{"i": 221, "secs": 0.24, "pick": 2, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 7}
+{"i": 432, "secs": 0.301, "pick": 0, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 5}
+{"i": 743, "secs": 0.584, "pick": 2, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 37}
+{"i": 893, "secs": 0.386, "pick": null, "ok": false, "error": "unparsed: ''", "provider": "Google", "reasoning_tokens": 56}
+{"i": 540, "secs": 0.285, "pick": 2, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 27}
+{"i": 227, "secs": 0.311, "pick": 1, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 9}
+{"i": 907, "secs": 0.189, "pick": 0, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 7}
+{"i": 448, "secs": 0.45, "pick": null, "ok": false, "error": "unparsed: ''", "provider": "Google", "reasoning_tokens": 60}
+{"i": 903, "secs": 0.201, "pick": 2, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 5}
+{"i": 566, "secs": 0.218, "pick": 0, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 17}
+{"i": 238, "secs": 0.248, "pick": 3, "ok": false, "error": null, "provider": "Google", "reasoning_tokens": 19}
+{"i": 353, "secs": 0.384, "pick": 1, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 24}
+{"i": 236, "secs": 0.346, "pick": null, "ok": false, "error": "unparsed: ''", "provider": "Google", "reasoning_tokens": 82}
+{"i": 693, "secs": 0.258, "pick": 1, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 13}
+{"i": 224, "secs": 0.352, "pick": null, "ok": false, "error": "unparsed: ''", "provider": "Google", "reasoning_tokens": 67}
+{"i": 902, "secs": 0.523, "pick": 3, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 42}
+{"i": 470, "secs": 0.713, "pick": 3, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 45}
+{"i": 296, "secs": 0.226, "pick": 2, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 7}
+{"i": 875, "secs": 0.197, "pick": 0, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 9}
+{"i": 426, "secs": 0.371, "pick": null, "ok": false, "error": "unparsed: ''", "provider": "Google", "reasoning_tokens": 57}
+{"i": 569, "secs": 0.373, "pick": 3, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 3}
+{"i": 657, "secs": 0.235, "pick": 2, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 9}
+{"i": 102, "secs": 0.279, "pick": 3, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 27}
+{"i": 190, "secs": 0.604, "pick": null, "ok": false, "error": "unparsed: ''", "provider": "BaseTen", "reasoning_tokens": 0}
+{"i": 644, "secs": 0.637, "pick": null, "ok": false, "error": "unparsed: ''", "provider": "BaseTen", "reasoning_tokens": 0}
+{"i": 741, "secs": 0.196, "pick": 3, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 5}
+{"i": 303, "secs": 0.202, "pick": 1, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 3}
+{"i": 123, "secs": 0.343, "pick": null, "ok": false, "error": "unparsed: ''", "provider": "Google", "reasoning_tokens": 47}
+{"i": 760, "secs": 0.203, "pick": 2, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 3}
+{"i": 340, "secs": 0.274, "pick": 3, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 22}
+{"i": 882, "secs": 0.219, "pick": 2, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 8}
+{"i": 728, "secs": 0.349, "pick": 1, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 30}
+{"i": 512, "secs": 0.472, "pick": null, "ok": false, "error": "unparsed: ''", "provider": "Google", "reasoning_tokens": 72}
+{"i": 909, "secs": 0.24, "pick": 2, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 10}
+{"i": 519, "secs": 0.354, "pick": null, "ok": false, "error": "unparsed: ''", "provider": "Google", "reasoning_tokens": 56}
+{"i": 686, "secs": 0.213, "pick": 1, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 10}
+{"i": 194, "secs": 0.278, "pick": 1, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 31}
+{"i": 310, "secs": 0.386, "pick": null, "ok": false, "error": "unparsed: ''", "provider": "Google", "reasoning_tokens": 68}
+{"i": 290, "secs": 0.321, "pick": 2, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 42}
+{"i": 601, "secs": 0.297, "pick": 1, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 29}
+{"i": 511, "secs": 0.225, "pick": 1, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 8}
+{"i": 517, "secs": 0.349, "pick": 1, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 8}
+{"i": 402, "secs": 0.26, "pick": 1, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 15}
+{"i": 603, "secs": 0.316, "pick": 1, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 31}
+{"i": 35, "secs": 0.325, "pick": 3, "ok": true, "error": null, "provider": "BaseTen", "reasoning_tokens": 0}
+{"i": 491, "secs": 0.214, "pick": 0, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 7}
+{"i": 248, "secs": 0.209, "pick": 1, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 9}
+{"i": 761, "secs": 0.381, "pick": 3, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 27}
+{"i": 816, "secs": 0.231, "pick": 3, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 14}
+{"i": 413, "secs": 0.328, "pick": 0, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 9}
+{"i": 424, "secs": 0.318, "pick": 1, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 34}
+{"i": 680, "secs": 0.259, "pick": 0, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 14}
+{"i": 177, "secs": 0.175, "pick": 0, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 4}
+{"i": 375, "secs": 0.512, "pick": null, "ok": false, "error": "unparsed: ''", "provider": "Google", "reasoning_tokens": 53}
+{"i": 561, "secs": 0.565, "pick": 3, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 33}
+{"i": 719, "secs": 0.248, "pick": 0, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 23}
+{"i": 794, "secs": 0.213, "pick": 2, "ok": true, "error": null, "provider": "Google", "reasoning_tokens": 4}
