@@ -156,7 +156,7 @@ has been handled, median 48 ms, max 76 ms; the input dispatcher logged the touch
 
 **Run 2, 912 screens, with speed-ups:**
 
-Run 2's changes (as described by the run's author; the result files hold only timings):
+What changed for run 2 (from the run notes; the result files hold only timings):
 
 | change | stage median, run 1 | run 2 |
 |---|---|---|
