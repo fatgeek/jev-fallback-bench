@@ -14,11 +14,15 @@ def key():
     return _key
 
 
-def call(path, body=None, headers=None):
+def call(path, body=None, headers=None, timeout=60):
+    """-> decoded JSON, or {"http_error": ..., "body": ...}. Never raises on network or response faults.
+    timeout bounds each socket wait (connect, send, each read), so a stalled call ends instead of holding a worker."""
     hdrs = {"Authorization": f"Bearer {key()}", "Content-Type": "application/json", **(headers or {})}
     try:
-        conn = getattr(_local, "conn", None) or http.client.HTTPSConnection(HOST, timeout=60)
+        conn = getattr(_local, "conn", None) or http.client.HTTPSConnection(HOST, timeout=timeout)
         _local.conn = conn
+        conn.timeout = timeout  # the connection is reused, so apply this call's timeout to it
+        if conn.sock: conn.sock.settimeout(timeout)
         conn.request("POST" if body else "GET", BASE + path, json.dumps(body) if body else None, hdrs)
         r = conn.getresponse()
         data = r.read()
@@ -27,7 +31,10 @@ def call(path, body=None, headers=None):
         return {"http_error": "network", "body": str(e)}
     if r.status != 200:
         return {"http_error": r.status, "body": data.decode(errors="replace")[:500]}
-    return json.loads(data)
+    try:
+        return json.loads(data)
+    except ValueError:  # truncated or non-JSON 200
+        return {"http_error": "bad json", "body": data.decode(errors="replace")[:500]}
 
 
 def ask(state, questions, **kw):

@@ -8,7 +8,7 @@ Run with python3 -I from anywhere:
   trivia_flow.py live BACKUP [P]    real answer() flow with a fraction P of Jev calls broken (default 0.15)
 Calls run one at a time on warm keep-alive connections, so latencies are what a real-time loop would see.
 bakeoff/full overwrite their output files in TRIVIA_OUT."""
-import http.client, json, os, random, statistics, sys, threading, time
+import http.client, json, os, random, re, statistics, sys, threading, time
 from concurrent.futures import ThreadPoolExecutor, TimeoutError as FutTimeout
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I drops the script dir
 from jev_client import ask as jev_ask
@@ -34,18 +34,22 @@ def or_key():
 
 
 def jev(q, timeout=60):
-    """-> (index or None, confidence, error). Confidence is Jev's own 0-1 score."""
+    """-> (index or None, confidence, error). Confidence is Jev's own 0-1 score. Never raises on a bad response."""
     r = jev_ask({"clue": q["question"]}, {"a": {
         "type": "choice", "instructions": "`clue` is a Jeopardy! clue. Pick the response it describes.",
-        "criteria": {c: None for c in q["choices"]}}})
-    a = r.get("answers", {}).get("a")
-    if not a:
+        "criteria": {c: None for c in q["choices"]}}}, timeout=timeout)
+    try:
+        a = r["answers"]["a"]
+        return q["choices"].index(a["choice"]), float(a["confidence"]), None
+    except (TypeError, KeyError, ValueError):  # error reply, wrong shape, or a choice that wasn't offered
         return None, 0.0, str(r)[:200]
-    return q["choices"].index(a["choice"]), a["confidence"], None
+
+
+LETTER = re.compile(r"[\s*(]*([ABCD])[\s*).:]*")  # one answer letter, optionally like "(B)", "B.", "**B**"
 
 
 def openrouter(q, model, timeout=10):
-    """-> (index or None, provider, reasoning_tokens, error)."""
+    """-> (index or None, provider, reasoning_tokens, error). Never raises on a bad response."""
     body = {"model": model, "max_tokens": 4, "temperature": 0,
             "reasoning": {"effort": "minimal" if ("gpt-oss" in model or "gemini" in model) else "none", "exclude": True},
             "provider": {"sort": "latency"},
@@ -57,6 +61,8 @@ def openrouter(q, model, timeout=10):
     try:
         conn = getattr(_local, "or_conn", None) or http.client.HTTPSConnection("openrouter.ai", timeout=timeout)
         _local.or_conn = conn
+        conn.timeout = timeout  # the connection is reused, so apply this call's timeout to it
+        if conn.sock: conn.sock.settimeout(timeout)
         conn.request("POST", "/api/v1/chat/completions", json.dumps(body),
                      {"Authorization": f"Bearer {or_key()}", "Content-Type": "application/json"})
         resp = conn.getresponse(); data = resp.read()
@@ -65,11 +71,17 @@ def openrouter(q, model, timeout=10):
         return None, None, 0, f"network: {e}"
     if resp.status != 200:
         return None, None, 0, f"http {resp.status}: {data[:200]!r}"
-    r = json.loads(data)
-    text = (r["choices"][0]["message"].get("content") or "").strip().upper()
-    rt = (r.get("usage", {}).get("completion_tokens_details") or {}).get("reasoning_tokens") or 0
-    letter = next((ch for ch in text if ch in "ABCD"), None)  # unparseable counts as wrong
-    return ("ABCD".index(letter) if letter else None), r.get("provider"), rt, None if letter else f"unparsed: {text!r}"
+    try:
+        r = json.loads(data)
+        text = (r["choices"][0]["message"].get("content") or "").strip().upper()
+        rt = ((r.get("usage") or {}).get("completion_tokens_details") or {}).get("reasoning_tokens") or 0
+    except (ValueError, KeyError, IndexError, TypeError, AttributeError) as e:  # truncated or odd-shaped 200
+        return None, None, 0, f"bad response: {e!r} {data[:200]!r}"
+    m = LETTER.fullmatch(text)  # the whole reply must be the letter: "I DON'T KNOW" is not D
+    idx = "ABCD".index(m.group(1)) if m else None
+    if idx is not None and idx >= len(q["choices"]):
+        idx = None
+    return idx, r.get("provider"), rt, None if idx is not None else f"unparsed: {text!r}"
 
 
 def record(model, q, i):
@@ -152,38 +164,55 @@ def simulate(backup):
     summarize("parallel both, trust Jev conf>=0.8", rows)
 
 
-POOL = ThreadPoolExecutor(8)
+# Separate pools: Jev calls stuck on a dead connection can fill JEV_POOL but never delay the backup.
+JEV_POOL, BACKUP_POOL = ThreadPoolExecutor(8), ThreadPoolExecutor(8)
+
+
+def _pick(fut, timeout=None):
+    """A future's chosen index, or None if the call failed or raised. Raises only FutTimeout."""
+    try:
+        return fut.result(timeout=timeout)[0]
+    except FutTimeout:
+        raise
+    except Exception:  # a crashed adapter counts as a failed call, so the other model still gets its chance
+        return None
 
 
 def answer(q, backup, hedge=0.5, conf_min=0.8, deadline=8.0, break_jev=False, eager=False):
     """The production answering flow. -> (index, source). Never raises; always returns a pick.
-    eager=True asks the backup at the same time as Jev, so an unsure Jev costs no extra round trip."""
+    eager=True asks the backup at the same time as Jev, so an unsure Jev costs no extra round trip,
+    but it also means one backup call per question instead of only for the unsure or slow ones."""
     def j():
         if break_jev:  # injected fault: hang then fail, like the DNS outages seen during testing
             time.sleep(random.choice([0.0, 3.0])); return None, 0.0, "injected"
-        return jev(q)
+        return jev(q, timeout=deadline)
     t0 = time.monotonic()
-    fj = POOL.submit(j)
-    fb = POOL.submit(openrouter, q, backup) if eager else None
+    fj = JEV_POOL.submit(j)
+    fb = BACKUP_POOL.submit(openrouter, q, backup, deadline) if eager else None
     try:
-        idx, conf, _ = fj.result(timeout=hedge)
+        try:
+            r = fj.result(timeout=hedge)
+            idx, conf = r[0], float(r[1])
+        except Exception:  # slow (FutTimeout) or broken Jev: go to the backup
+            idx, conf = None, 0.0
         if idx is not None and conf >= conf_min:
             return idx, "jev"
-        jev_fallback = idx
-    except FutTimeout:
-        jev_fallback = None
-    fb = fb or POOL.submit(openrouter, q, backup)
-    while time.monotonic() - t0 < deadline:
-        if fb.done() and fb.result()[0] is not None:
-            return fb.result()[0], "backup"
-        if jev_fallback is None and fj.done() and fj.result()[0] is not None:
-            return fj.result()[0], "jev-late"
-        if fb.done() and fj.done():
-            break
-        time.sleep(0.01)
-    if jev_fallback is not None:
-        return jev_fallback, "jev-unsure"
-    return random.randrange(len(q["choices"])), "guess"  # everything failed: a guess still beats no answer
+        fb = fb or BACKUP_POOL.submit(openrouter, q, backup, deadline)
+        while time.monotonic() - t0 < deadline:
+            if fb.done() and _pick(fb) is not None:
+                return _pick(fb), "backup"
+            if idx is None and fj.done() and _pick(fj) is not None:
+                return _pick(fj), "jev-late"
+            if fb.done() and fj.done():
+                break
+            time.sleep(0.01)
+        if idx is not None:
+            return idx, "jev-unsure"
+        return random.randrange(len(q["choices"])), "guess"  # everything failed: a guess still beats no answer
+    finally:
+        # Drop calls still queued for this question; a running call stops at its socket timeout (<= deadline).
+        fj.cancel()
+        if fb: fb.cancel()
 
 
 def live(backup, p_break):
