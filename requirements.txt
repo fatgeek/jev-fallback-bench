@@ -1,2 +1,2 @@
 Pillow
-matplotlib  # charts only
+fonttools[woff]  # charts only (brotli, to read the WOFF2 fonts)

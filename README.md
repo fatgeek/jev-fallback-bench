@@ -187,7 +187,7 @@ to `0` for selective calls. New phone runs record the setting in each row's `eag
 
 ## Reproduce
 
-Python 3.11+, Pillow, tesseract 5 for the OCR parts, and matplotlib only for the charts.
+Python 3.11+, Pillow, tesseract 5 for the OCR parts, and fontTools with brotli (`fonttools[woff]`) only for the charts.
 
 ```sh
 export TRIVIA_QFILE=$PWD/data/sample-questions.jsonl TRIVIA_OUT=$PWD/out
