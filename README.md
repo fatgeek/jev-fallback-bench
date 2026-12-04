@@ -184,8 +184,10 @@ Run 2 answered 911 of 912 at 97.0%. One screen failed with "layout not found" be
 answer boxes ([issue #1](https://github.com/fatgeek/jev-fallback-bench/issues/1)). The same screen parsed fine in
 run 1, so the frame was probably grabbed before the viewer drew it. `phone_loop.py` now retries such a frame once
 after 150 ms (rows record `retry` and `first_error`), saves the missed frame as `layout-miss-NNNN.png`, and no longer
-drops the cached layout, which in run 2 forced a full scan on the next screen too. These changes have not been run on
-the phone yet. Jev answered 682 at 99.3%,
+drops the cached layout, which in run 2 forced a full scan on the next screen too. A later check on the phone, with
+no model calls, found that the viewer's open animation runs about 0.3 s past `am start -W`: frames grabbed at once
+had no layout, frames grabbed 0.5 s later all did, and the retry recovered every early frame. The cached-layout check
+rejected the mid-animation frames. Why run 2 missed only one screen in 912 is not known. Jev answered 682 at 99.3%,
 Gemini 225 at 90.7%, and 4 were late Jev answers (3 right). Most of the remaining time goes to the screenshot
 (0.34 s, a 10 MB raw frame) and the answer (0.24 s).
 
