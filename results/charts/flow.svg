@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 220" width="960" height="220" role="img" aria-labelledby="t d">
+  <title id="t">How each question is answered</title>
+  <desc id="d">Phone screen, screenshot, find boxes and OCR, then Jev (about 60 ms). If Jev's confidence is at least 0.8 and it answered in under 0.5 s, tap its answer. If it is unsure or slow, ask Gemini 3.1 Flash Lite (about 340 ms) and tap that answer.</desc>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#666666"/>
+    </marker>
+    <style>
+      text { font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 14px; fill: #191919; }
+      .lab { font-size: 13px; fill: #666666; }
+      .on { fill: #ffffff; font-weight: 600; }
+      .sub { font-size: 12.5px; }
+      .ln { fill: none; stroke: #666666; stroke-width: 1.6; marker-end: url(#ah); }
+    </style>
+  </defs>
+  <rect width="960" height="220" rx="10" fill="#ffffff"/>
+
+  <rect x="24" y="85" width="120" height="44" rx="22" fill="#ffffff" stroke="#191919" stroke-width="1.4"/>
+  <text x="84" y="112" text-anchor="middle">phone screen</text>
+
+  <path class="ln" d="M144 107 H226"/>
+  <text class="lab" x="185" y="98" text-anchor="middle">screenshot</text>
+
+  <rect x="228" y="82" width="134" height="50" rx="6" fill="#ffffff" stroke="#191919" stroke-width="1.4"/>
+  <text x="295" y="112" text-anchor="middle">find boxes + OCR</text>
+
+  <path class="ln" d="M362 107 H402"/>
+
+  <rect x="404" y="78" width="112" height="58" rx="8" fill="#257de0"/>
+  <text class="on" x="460" y="103" text-anchor="middle">Jev™</text>
+  <text class="on sub" x="460" y="122" text-anchor="middle">~60 ms</text>
+
+  <path class="ln" d="M516 98 H544 V40 H884 V83"/>
+  <text class="lab" x="714" y="31" text-anchor="middle">confidence ≥ 0.8 and under 0.5 s</text>
+
+  <path class="ln" d="M516 116 H544 V175 H662"/>
+  <text class="lab" x="603" y="166" text-anchor="middle">unsure or slow</text>
+
+  <rect x="664" y="146" width="170" height="58" rx="8" fill="#f47230"/>
+  <text class="on" x="749" y="171" text-anchor="middle">Gemini 3.1 Flash Lite</text>
+  <text class="on sub" x="749" y="190" text-anchor="middle">~340 ms</text>
+
+  <path class="ln" d="M834 175 H884 V131"/>
+
+  <rect x="824" y="85" width="120" height="44" rx="22" fill="#ffffff" stroke="#191919" stroke-width="1.4"/>
+  <text x="884" y="112" text-anchor="middle">tap answer</text>
+</svg>

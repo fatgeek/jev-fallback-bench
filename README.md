@@ -2,7 +2,7 @@
   <img src="assets/banner.jpg" alt="A greyhound sprints with an A-B-C-D answer card past a stopwatch while an owl on a stack of books waits to catch any card it drops. Title: Fast first. Smart second." width="100%">
 </p>
 
-# A fast trivia answerer with a smarter backup
+<h1 align="center">A fast trivia answerer with a smarter backup</h1>
 
 <p align="center">
   <b>97.0%</b> correct &nbsp;·&nbsp; <b>64 ms</b> median answer &nbsp;·&nbsp; <b>0.91 s</b> from screenshot to tap on a mid-range phone &nbsp;·&nbsp; <b>under $0.10</b> of backup-model calls
@@ -14,14 +14,9 @@
 | median latency | 0.062 s | 0.336 s | **0.064 s** |
 | share of questions sent to the slow model | 0% | 100% | **~23%** |
 
-```mermaid
-flowchart LR
-    S([phone screen]) -->|screenshot| O[find boxes + OCR]
-    O --> J{{"Jev<br/>~60 ms"}}
-    J -->|"confidence ≥ 0.8<br/>and under 0.5 s"| T([tap answer])
-    J -->|"unsure or slow"| G{{"Gemini 3.1 Flash Lite<br/>~340 ms"}}
-    G --> T
-```
+<p align="center">
+  <img src="results/charts/flow.svg" alt="Phone screen, screenshot, find boxes and OCR, then Jev (about 60 ms). If Jev's confidence is at least 0.8 and it answered in under 0.5 s, tap its answer; if it is unsure or slow, ask Gemini 3.1 Flash Lite (about 340 ms) and tap that answer." width="820">
+</p>
 
 This repo measures a multiple-choice answerer that asks a very fast, cheap model first and falls back to a
 slower, smarter one only when it has to. The fast model is Jev™ (TypeSafe™'s `systemone` API at
