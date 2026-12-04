@@ -8,11 +8,15 @@
   <b>97.0%</b> correct &nbsp;·&nbsp; <b>64 ms</b> median answer &nbsp;·&nbsp; <b>0.91 s</b> from screenshot to tap on a mid-range phone &nbsp;·&nbsp; <b>under $0.10</b> of backup-model calls
 </p>
 
+<div align="center">
+
 | | Jev™ alone | Gemini alone | **Jev, then Gemini if unsure** |
 |---|:-:|:-:|:-:|
 | accuracy (912 clues) | 93.2% | 96.6% | **97.0%** |
 | median latency | 0.062 s | 0.336 s | **0.064 s** |
 | share of questions sent to the slow model | 0% | 100% | **~23%** |
+
+</div>
 
 <p align="center">
   <img src="results/charts/flow.svg" alt="Phone screen, screenshot, find boxes and OCR, then Jev (about 60 ms). If Jev's confidence is at least 0.8 and it answered in under 0.5 s, tap its answer; if it is unsure or slow, ask Gemini 3.1 Flash Lite (about 340 ms) and tap that answer." width="820">
@@ -80,6 +84,8 @@ trips a single real-time client would see.
 
 ![Accuracy by Jev confidence](results/charts/calibration.svg)
 
+<div align="center">
+
 | Jev confidence | Open Trivia DB | Jeopardy-style clues |
 |---|---|---|
 | 0.0–0.3 | 38% (n=113) | 48% (n=42) |
@@ -89,9 +95,13 @@ trips a single real-time client would see.
 | 0.8–0.9 | 88% (n=42) | 97% (n=71) |
 | 0.9–1.0 | 99.3% (n=602) | 99.5% (n=635) |
 
+</div>
+
 ### 2. Choosing a backup: the same 100 clues
 
 ![Bake-off](results/charts/bakeoff.svg)
+
+<div align="center">
 
 | model | accuracy | p50 | p90 | notes |
 |---|---|---|---|---|
@@ -101,10 +111,14 @@ trips a single real-time client would see.
 | mistralai/mistral-small-2603 | 89% | 0.410 s | 0.713 s | one 1.7 s outlier |
 | openai/gpt-oss-120b | 78% | 0.312 s | 0.523 s | 19 replies with no letter in 64 tokens |
 
+</div>
+
 We picked Gemini 3.1 Flash Lite as the backup. It matched Jev's accuracy on this sample and was the fastest
 of the accurate models.
 
 ### 3. All 912 clues, and the escalation policy
+
+<div align="center">
 
 | | accuracy | p50 | p90 | max |
 |---|---|---|---|---|
@@ -112,6 +126,8 @@ of the accurate models.
 | Gemini alone | 96.6% | 0.336 s | 0.440 s | 1.14 s |
 | **Jev, then Gemini if conf < 0.8 or > 0.5 s** | **97.0%** | **0.064 s** | 0.412 s | 0.959 s |
 | Ask both every time, trust Jev if conf ≥ 0.8 | 97.0% | 0.064 s | 0.347 s | 0.900 s |
+
+</div>
 
 Gemini was right on 49 of Jev's 62 misses. On the 206 clues where Jev's confidence was under 0.8, Jev was
 right 72% of the time and Gemini 89%. Asking both every time trims the slow tail but doubles the calls.
@@ -153,12 +169,16 @@ has been handled, median 48 ms, max 76 ms; the input dispatcher logged the touch
 
 What changed for run 2 (from the run notes; the result files hold only timings):
 
+<div align="center">
+
 | change | stage median, run 1 | run 2 |
 |---|---|---|
 | reuse box positions while a few edge pixels still match | find boxes 0.55 s | 0.015 s |
 | libtesseract in-process via ctypes, 4 MB "fast" English model, 5 crops in parallel | OCR 0.83 s | 0.20 s |
 | ask Gemini alongside Jev on every screen ("eager"), not only when Jev is unsure or slow | answer 0.24 s | 0.24 s |
 | **whole pipeline, screenshot to tap** | **2.10 s** (p90 2.57) | **0.91 s** (p90 1.36, max 2.61) |
+
+</div>
 
 Run 2 answered 911 of 912 at 97.0%. One screen failed with "layout not found" because the box finder saw no
 answer boxes ([issue #1](https://github.com/fatgeek/jev-fallback-bench/issues/1)). Jev answered 682 at 99.3%,
