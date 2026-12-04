@@ -23,11 +23,10 @@ flowchart LR
     G --> T
 ```
 
-How fast and how accurate can a multiple-choice answerer be if it asks a very fast, cheap model first and
-only falls back to a slower, smarter one when it has to? This repo measures that for
-Jev™ (TypeSafe™'s `systemone` API at `api.typesafe.ai`) as the fast model and several OpenRouter models as
-the backup. It then moves the same flow from clean text to text read off rendered phone screens, and finally
-onto a phone, as a latency study of an on-device screen-read → LLM → tap loop.
+This repo measures a multiple-choice answerer that asks a very fast, cheap model first and falls back to a
+slower, smarter one only when it has to. The fast model is Jev™ (TypeSafe™'s `systemone` API at
+`api.typesafe.ai`); the backups are models on OpenRouter. The same flow then runs on text read off rendered
+phone screens, and finally on a phone, to time an on-device screen-read → LLM → tap loop.
 
 All numbers below were measured in late November and early December 2026. They are recomputed from the
 per-question result files in [`results/raw/`](results/raw) by [`tools/summarize.py`](tools/summarize.py)
@@ -35,19 +34,19 @@ into [`results/summary.json`](results/summary.json), except where a line says *r
 
 ## Short version
 
-- **Jev is fast and its confidence means something.** Median 0.06–0.10 s per question. When it says ≥ 0.9
-  confidence it is right 99% of the time; below 0.3 it is right only 38–48% of the time on four choices.
-- **Escalating the unsure ones fixes most of its misses.** Jev alone: 93.2% on 912 Jeopardy-style clues.
-  Jev first, Gemini 3.1 Flash Lite when Jev is under 0.8 confidence or slower than 0.5 s: **97.0%**, with a
-  median of 0.064 s and about 23% of questions going to the backup.
-- **The backup also covers outages.** With 15% of Jev calls deliberately broken (half of them hanging 3 s),
-  the flow answered 200/200, 98% correctly, never slower than 0.98 s (*reported*).
-- **Reading the text off a screen costs time and a little accuracy.** Tesseract OCR on rendered screens:
-  96.7% accuracy against 97.0% on clean text, and 1.3 s per screen.
-- **On a mid-range phone (Pixel 4a 5G) the whole loop ran at 2.1 s median**, screenshot to tap, at 96.4%
-  accuracy over 912 screens with no failures. Cached box positions and in-process tesseract with the small
-  model brought that to **0.91 s median** (p90 1.36 s) on a second full run, at 97.0% accuracy.
-- **Cost:** under $0.10 of OpenRouter calls for the whole experiment (*reported*).
+- Jev answers in a median of 0.06 to 0.10 s per question, and its confidence is calibrated. At 0.9 or
+  above it is right 99% of the time; below 0.3 it is right 38% to 48% of the time on four choices.
+- Sending the unsure questions to a backup fixes most of Jev's misses. Jev alone gets 93.2% of 912
+  Jeopardy-style clues. Asking Gemini 3.1 Flash Lite whenever Jev is under 0.8 confidence or slower than 0.5 s
+  gets 97.0%, at a median of 0.064 s, with about 23% of questions going to the backup.
+- The backup also covers outages. With 15% of Jev calls broken on purpose (half of them hanging for 3 s),
+  the flow answered 200 of 200, 98% correctly, and never took longer than 0.98 s (*reported*).
+- Reading the text off a screen costs time and a little accuracy. Tesseract OCR on rendered screens takes
+  1.3 s per screen, and accuracy drops from 97.0% on clean text to 96.7%.
+- On a Pixel 4a 5G the whole loop, screenshot to tap, ran at a 2.1 s median and 96.4% accuracy over 912
+  screens with no failures. Caching the box positions and running tesseract in-process with the small model
+  brought a second full run to a 0.91 s median (p90 1.36 s) at 97.0%.
+- The OpenRouter calls for the whole experiment cost under $0.10 (*reported*).
 
 ## The question sets
 
@@ -57,18 +56,20 @@ into [`results/summary.json`](results/summary.json), except where a line says *r
    for the format and [`data/sample-questions.jsonl`](data/sample-questions.jsonl) (8 questions written for this
    repo) to run the code. Result files refer to questions only by index.
 
-The prompts in [`src/trivia_flow.py`](src/trivia_flow.py) say "Jeopardy! clue" because that is the wording
-the runs used; it describes the clues' style.
+The prompts in [`src/trivia_flow.py`](src/trivia_flow.py) call each question a "Jeopardy! clue" to describe
+its style; the runs used that wording.
 
 ## Setup
 
-- **Jev:** one `choice` question per clue, the four options as criteria. Jev returns a pick and a 0–1
-  confidence.
-- **Backups via OpenRouter:** `max_tokens` 4 (64 for models that must reason first), temperature 0,
-  `provider.sort=latency`, reply with a single letter. Gemini needs `reasoning.effort=minimal`; with `none` it
-  returned empty text.
-- Calls are sequential on warm keep-alive connections from a home broadband connection, so the latencies
-  are round trips a single real-time client would see.
+Jev gets one `choice` question per clue, with the four options as criteria, and returns a pick and a
+confidence from 0 to 1.
+
+The OpenRouter backups get `max_tokens` 4 (64 for models that must reason first), temperature 0 and
+`provider.sort=latency`, and must reply with a single letter. Gemini needs `reasoning.effort=minimal`; with
+`none` it returned empty text.
+
+Calls run one at a time on warm keep-alive connections over home broadband, so the latencies are the round
+trips a single real-time client would see.
 
 ## Results
 
@@ -99,8 +100,8 @@ the runs used; it describes the clues' style.
 | mistralai/mistral-small-2603 | 89% | 0.410 s | 0.713 s | one 1.7 s outlier |
 | openai/gpt-oss-120b | 78% | 0.312 s | 0.523 s | 19 replies with no letter in 64 tokens |
 
-Gemini 3.1 Flash Lite was picked as the backup: as accurate as Jev on this sample and the fastest of the
-accurate ones.
+We picked Gemini 3.1 Flash Lite as the backup. It matched Jev's accuracy on this sample and was the fastest
+of the accurate models.
 
 ### 3. All 912 clues, and the escalation policy
 
@@ -113,7 +114,7 @@ accurate ones.
 
 Gemini was right on 49 of Jev's 62 misses. On the 206 clues where Jev's confidence was under 0.8, Jev was
 right 72% of the time and Gemini 89%. Asking both every time trims the slow tail but doubles the calls.
-The policy rows are a replay of the two recorded runs (`trivia_flow.py simulate`), not a separate live run.
+The policy rows replay the two recorded runs (`trivia_flow.py simulate`); they were not run live.
 
 ![Latency CDF](results/charts/latency-cdf.svg)
 
@@ -129,7 +130,7 @@ Each clue was drawn as a 1080×2340 phone screen (Roboto Medium, a clue box and 
   or `l`; one-letter answers failed.
 - Accuracy answering from the OCR text: 96.7% (clean text: 97.0%).
 - OCR time: median 1.35 s per screen (five tesseract launches, 8 screens processed in parallel on the PC),
-  so OCR, not the models, dominated latency.
+  several times longer than the model calls.
 
 ### 5. On the phone
 
@@ -157,23 +158,24 @@ Run 2's changes (as described by the run's author; the result files hold only ti
 | libtesseract in-process via ctypes, 4 MB "fast" English model, 5 crops in parallel | OCR 0.83 s | 0.20 s |
 | **whole pipeline, screenshot to tap** | **2.10 s** (p90 2.57) | **0.91 s** (p90 1.36, max 2.61) |
 
-Run 2 answered 911 of 912 at 97.0%; one screen failed with "layout not found" (the box finder saw no answer
-boxes; the cause was not investigated). Jev answered 682 at 99.3%, Gemini
-225 at 90.7%, and 4 were late Jev answers (3 right). The screenshot (0.34 s, a 10 MB raw frame) and the answer (0.24 s) are now most of what is left.
+Run 2 answered 911 of 912 at 97.0%. One screen failed with "layout not found" because the box finder saw no
+answer boxes ([issue #1](https://github.com/fatgeek/jev-fallback-bench/issues/1)). Jev answered 682 at 99.3%,
+Gemini 225 at 90.7%, and 4 were late Jev answers (3 right). Most of the remaining time goes to the screenshot
+(0.34 s, a 10 MB raw frame) and the answer (0.24 s).
 
 *Reported:* on the phone, tesseract CLI startup alone took 0.26 s with the 23 MB standard model. Asking Gemini
 at the same time as Jev ("eager" backup) cut 10 slow clues from 2.95 s to 1.82 s in a desktop test.
 
 ## Lessons
 
-- A fast model with calibrated confidence is worth more than a slightly more accurate slow one: the
+- A fast model with calibrated confidence is worth more than a slightly more accurate slow one, because the
   confidence tells you which 20% of questions to spend the slow model on.
-- Put a time limit on the fast path, not just a confidence limit. A hedge at 0.5 s turns outages and DNS
-  stalls into a 1 s answer instead of a hang.
-- Check the backup's output format. gpt-oss-120b was fast but often spent its tokens reasoning and returned no
-  letter; Gemini returned nothing with reasoning set to `none`.
-- In a screen loop, the model is the cheap part. Process start-up (tesseract, adb) and full-frame image work
-  cost more than the API calls; keep things loaded and crop early.
+- Give the fast path a time limit as well as a confidence limit. With a 0.5 s hedge, an outage or a DNS
+  stall costs about 1 s instead of hanging the loop.
+- Check what the backup sends back. gpt-oss-120b was fast but often spent its tokens reasoning and returned
+  no letter; Gemini returned nothing with reasoning set to `none`.
+- In a screen loop the model is the cheap part. Process start-up (tesseract, adb) and full-frame image work
+  cost more than the API calls, so keep things loaded and crop early.
 
 ## Reproduce
 
