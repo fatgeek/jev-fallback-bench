@@ -207,7 +207,7 @@ latency, `pick` chosen index, `ok` correct, `confidence` (Jev), `provider`/`reas
 
 ## Licence
 
-Code: MIT ([`LICENSE`](LICENSE)). Results, charts and this write-up: CC BY 4.0.
+MIT ([`LICENSE`](LICENSE)), © 2026 fatgeek: code, results, charts and this write-up.
 
 The banner illustration was AI-generated with GPT Image 2.6 (via kie.ai) on 2026-12-03; the title text was set in Roboto afterwards.
 
