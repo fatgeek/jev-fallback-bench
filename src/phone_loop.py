@@ -169,8 +169,44 @@ def locate(img):
         ok = ok and all(near(px((x, b[1]))[:3], (0x0b, 0x1e, 0x6b), 30) for b in answers for x in (b[0], b[2]))
         if ok:
             return _boxes
-    _boxes = find_boxes(img)
-    return _boxes
+    found = find_boxes(img)
+    if found and len(found[1]) == 4:
+        _boxes = found  # only a complete layout is reused, and a bad frame never clears the good one (issue #1)
+    return found
+
+
+RETRY_S = 0.15  # wait before the one retry when a frame shows no layout
+
+
+def grab():
+    """Screenshot and find the boxes. -> (timings, image, boxes, error or None)."""
+    m = {}
+    m["cap_s"], data = screencap()
+    m["cap_bytes"] = len(data)
+    t = time.monotonic()
+    try:
+        img = decode(data)
+        boxes, err = locate(img), None
+    except Exception as e:
+        img, boxes, err = None, None, f"decode: {e}"
+    m["locate_s"] = time.monotonic() - t
+    if not err and (not boxes or len(boxes[1]) != 4):
+        err = f"layout not found ({0 if not boxes else len(boxes[1])} answer boxes)"
+    return m, img, boxes, err
+
+
+def grab_with_retry():
+    """grab(), and once more after RETRY_S if the layout wasn't found: the viewer can still be drawing (issue #1).
+    -> (row fields, image, boxes, error or None, the failed first frame or None). cap_s and locate_s are the last
+    attempt's; a retry adds retry=True, first_error, first_cap_s and first_locate_s."""
+    m, img, boxes, err = grab()
+    if not err:
+        return m, img, boxes, None, None
+    first = {"retry": True, "first_error": err, "first_cap_s": m["cap_s"], "first_locate_s": m["locate_s"]}
+    bad = img
+    time.sleep(RETRY_S)
+    m, img, boxes, err = grab()
+    return {**m, **first}, img, boxes, err, bad
 
 
 def tap(x, y):
@@ -202,19 +238,15 @@ def sim(n):
             t_all = time.monotonic()
             r["show_s"], _ = show(i)
             time.sleep(0.3)  # viewer fade-in; excluded from the pipeline time below
-            t_pipe = time.monotonic()
-            r["cap_s"], png = screencap()
-            r["cap_bytes"] = len(png)
-            t = time.monotonic()
-            try:
-                img = decode(png)
-                boxes = locate(img)
-            except Exception as e:
-                img, boxes = None, None; r["error"] = f"decode: {e}"
-            r["locate_s"] = time.monotonic() - t
-            if not boxes or len(boxes[1]) != 4:
-                r.setdefault("error", f"layout not found ({0 if not boxes else len(boxes[1])} answer boxes)")
-                rows.append(r); f.write(json.dumps(r) + "\n"); continue
+            t_pipe = time.monotonic()  # pipeline time includes any retry
+            m, img, boxes, err, bad = grab_with_retry()
+            r.update(m)
+            def keep_bad():  # the frame that had no layout, for looking at later; saved outside the timed part
+                if bad is not None:
+                    bad.convert("RGB").save(f"{OUT}/layout-miss-{i:04d}.png")
+            if err:
+                r["error"] = err
+                rows.append(r); f.write(json.dumps(r) + "\n"); keep_bad(); continue
             clue_box, ans_boxes = boxes
             t = time.monotonic()
             q_text, choices = ocr(img, clue_box, ans_boxes)
@@ -233,6 +265,7 @@ def sim(n):
             r["loop_s"] = time.monotonic() - t_all
             rows.append({k: round(v, 4) if isinstance(v, float) else v for k, v in r.items()})
             f.write(json.dumps(rows[-1]) + "\n")
+            keep_bad()
             if (i + 1) % 25 == 0:
                 done = [x for x in rows if "ok" in x]
                 print(f"  {i+1}/{n} acc={sum(x['ok'] for x in done)/max(1,len(done)):.3f} "

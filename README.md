@@ -181,7 +181,11 @@ What changed for run 2 (from the run notes; the result files hold only timings):
 </div>
 
 Run 2 answered 911 of 912 at 97.0%. One screen failed with "layout not found" because the box finder saw no
-answer boxes ([issue #1](https://github.com/fatgeek/jev-fallback-bench/issues/1)). Jev answered 682 at 99.3%,
+answer boxes ([issue #1](https://github.com/fatgeek/jev-fallback-bench/issues/1)). The same screen parsed fine in
+run 1, so the frame was probably grabbed before the viewer drew it. `phone_loop.py` now retries such a frame once
+after 150 ms (rows record `retry` and `first_error`), saves the missed frame as `layout-miss-NNNN.png`, and no longer
+drops the cached layout, which in run 2 forced a full scan on the next screen too. These changes have not been run on
+the phone yet. Jev answered 682 at 99.3%,
 Gemini 225 at 90.7%, and 4 were late Jev answers (3 right). Most of the remaining time goes to the screenshot
 (0.34 s, a 10 MB raw frame) and the answer (0.24 s).
 
@@ -216,6 +220,7 @@ export JEV_KEY_FILE=~/keys/jev OPENROUTER_ENV=~/keys/openrouter.env   # files yo
 # offline, no keys needed
 python3 -I tests/test_flow.py                                  # answer-flow fault checks (stubbed models)
 python3 -I tests/test_ocr_lib.py                               # OCR workers vs. libtesseract set-up (faked library)
+python3 -I tests/test_layout.py                                # missed-layout retry and layout cache (drawn frames)
 python3 -I tools/summarize.py                                  # results/summary.json from results/raw
 TRIVIA_OUT=results/raw python3 -I src/trivia_flow.py simulate google/gemini-3.1-flash-lite
 python3 -I src/screen_ocr.py render && python3 -I src/screen_ocr.py ocr
