@@ -180,12 +180,14 @@ def _pick(fut, timeout=None):
 
 def answer(q, backup, hedge=0.5, conf_min=0.8, deadline=8.0, break_jev=False, eager=False):
     """The production answering flow. -> (index, source). Never raises; always returns a pick.
+    hedge is capped at half the deadline, so the backup always gets at least half the budget.
     eager=True asks the backup at the same time as Jev, so an unsure Jev costs no extra round trip,
     but it also means one backup call per question instead of only for the unsure or slow ones."""
     def j():
         if break_jev:  # injected fault: hang then fail, like the DNS outages seen during testing
             time.sleep(random.choice([0.0, 3.0])); return None, 0.0, "injected"
         return jev(q, timeout=deadline)
+    hedge = min(hedge, deadline / 2)  # a hedge longer than the deadline would leave the backup no time at all
     t0 = time.monotonic()
     fj = JEV_POOL.submit(j)
     fb = BACKUP_POOL.submit(openrouter, q, backup, deadline) if eager else None

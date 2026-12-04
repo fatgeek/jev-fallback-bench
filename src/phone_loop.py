@@ -93,26 +93,34 @@ TESSDATA = os.environ.get("TESSDATA_DIR")  # dir holding eng.traineddata; the 4 
 _tls = threading.local()
 
 
+_LIB_LOCK = threading.Lock()
+
+
 def _lib():
+    """libtesseract with its pointer types set, or None to use the CLI. The OCR workers call this at the same
+    time on the first screen, so the library is configured under a lock and published only when complete:
+    a worker calling TessBaseAPICreate before its restype is c_void_p would get a truncated pointer."""
     global _LIB
-    if "_LIB" not in globals():
-        for name in (os.environ.get("LIBTESS"), "libtesseract.so", "libtesseract.so.5"):
-            try:
-                _LIB = ctypes.CDLL(name) if name else None
-            except OSError:
-                continue
-            if _LIB:
-                break
-        else:
-            _LIB = None
-        if _LIB:
-            _LIB.TessBaseAPICreate.restype = ctypes.c_void_p
-            _LIB.TessBaseAPIInit3.argtypes = [ctypes.c_void_p, ctypes.c_char_p, ctypes.c_char_p]
-            _LIB.TessBaseAPISetPageSegMode.argtypes = [ctypes.c_void_p, ctypes.c_int]
-            _LIB.TessBaseAPISetImage.argtypes = [ctypes.c_void_p, ctypes.c_char_p] + [ctypes.c_int] * 4
-            _LIB.TessBaseAPIGetUTF8Text.argtypes = [ctypes.c_void_p]
-            _LIB.TessBaseAPIGetUTF8Text.restype = ctypes.c_void_p
-            _LIB.TessDeleteText.argtypes = [ctypes.c_void_p]
+    with _LIB_LOCK:
+        if "_LIB" not in globals():
+            lib = None
+            for name in (os.environ.get("LIBTESS"), "libtesseract.so", "libtesseract.so.5"):
+                if not name:
+                    continue
+                try:
+                    lib = ctypes.CDLL(name)
+                    break
+                except OSError:
+                    continue
+            if lib:
+                lib.TessBaseAPICreate.restype = ctypes.c_void_p
+                lib.TessBaseAPIInit3.argtypes = [ctypes.c_void_p, ctypes.c_char_p, ctypes.c_char_p]
+                lib.TessBaseAPISetPageSegMode.argtypes = [ctypes.c_void_p, ctypes.c_int]
+                lib.TessBaseAPISetImage.argtypes = [ctypes.c_void_p, ctypes.c_char_p] + [ctypes.c_int] * 4
+                lib.TessBaseAPIGetUTF8Text.argtypes = [ctypes.c_void_p]
+                lib.TessBaseAPIGetUTF8Text.restype = ctypes.c_void_p
+                lib.TessDeleteText.argtypes = [ctypes.c_void_p]
+            _LIB = lib  # publish only once fully configured
     return _LIB
 
 

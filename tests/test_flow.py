@@ -1,5 +1,6 @@
 """Offline checks for the answer flow (no API calls, no keys). Run: python3 -I tests/test_flow.py
-Covers issues #2 (stalled Jev starving the backup), #3 (bad responses escaping answer()) and #4 (letter parsing)."""
+Covers issues #2 (stalled Jev starving the backup), #3 (bad responses escaping answer()), #4 (letter parsing)
+and #12 (a deadline shorter than the hedge)."""
 import json, os, sys, tempfile, threading
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -75,6 +76,16 @@ finally:
 # Jev calls still queued when their question was answered were cancelled, so releasing the stall runs none of them.
 jf.JEV_POOL.submit(lambda: None).result(timeout=5)
 assert len(started) == 8, len(started)
+restore()
+
+# #12: a deadline shorter than the default hedge still reaches a healthy backup, within the deadline.
+import time
+jf.jev = lambda q, timeout=60: (time.sleep(.2), (None, 0.0, "timeout"))[1]
+jf.openrouter = lambda q, m, timeout=10: (1, None, 0, None)
+t0 = time.monotonic()
+res = jf.answer(Q, "b", deadline=.025)  # default hedge=0.5
+took = time.monotonic() - t0
+assert res == (1, "backup") and took < .025, (res, took)
 restore()
 
 print("ok: answer flow offline checks passed")

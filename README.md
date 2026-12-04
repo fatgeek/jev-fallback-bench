@@ -200,6 +200,7 @@ export JEV_KEY_FILE=~/keys/jev OPENROUTER_ENV=~/keys/openrouter.env   # files yo
 
 # offline, no keys needed
 python3 -I tests/test_flow.py                                  # answer-flow fault checks (stubbed models)
+python3 -I tests/test_ocr_lib.py                               # OCR workers vs. libtesseract set-up (faked library)
 python3 -I tools/summarize.py                                  # results/summary.json from results/raw
 TRIVIA_OUT=results/raw python3 -I src/trivia_flow.py simulate google/gemini-3.1-flash-lite
 python3 -I src/screen_ocr.py render && python3 -I src/screen_ocr.py ocr
