@@ -273,7 +273,7 @@ footer p{max-width:78ch}
 <section id="try">
   <div class="wrap">
     <h2>Move the cutoff yourself</h2>
-    <p class="lede">Each square is one of the 912 clues, replayed from both models' recorded answers. Raise the cutoff and more questions go to Gemini: accuracy goes up, and so does the wait. At 0 you get Jev alone, 93.2%.</p>
+    <p class="lede">Each square is one of the 912 clues, replayed from both models' recorded answers. Raise the cutoff and more questions go to Gemini, so the wait grows. Accuracy climbs to about 97% by 0.55 and holds there to 0.8. Above that it slips, because Gemini starts overruling answers Jev already had right. At 0 you get Jev alone, 93.2%.</p>
     <div class="sim">
       <div class="grid plate" id="grid" aria-hidden="true"></div>
       <div class="panel plate">
@@ -303,14 +303,14 @@ footer p{max-width:78ch}
 <section id="phone">
   <div class="wrap">
     <h2>Screenshot to tap in under a second</h2>
-    <p class="lede">A Pixel 4a 5G ran the loop by itself in Termux. For each question it showed a rendered screen, took a screenshot, found the answer boxes, read them with Tesseract, asked the models and tapped. It did two full runs of 912 screens. The second run kept everything loaded and reused the box positions.</p>
+    <p class="lede">A Pixel 4a 5G ran the loop by itself in Termux. For each question it showed a rendered screen, took a screenshot, found the answer boxes, read them with Tesseract, asked the models and tapped. It did two full runs of 912 screens. The second run kept everything loaded, reused the box positions, and asked Gemini alongside Jev on every screen instead of only when Jev was unsure.</p>
     <div class="runs" id="runs">
       <div class="run"><div class="run-head"><h3>Run 1</h3><span class="fig">2.10 s</span></div>
         <div class="stack" data-total="2.10"><div class="seg cap" data-s="0.345">shot</div><div class="seg loc" data-s="0.548">find boxes</div><div class="seg ocr" data-s="0.831">OCR</div><div class="seg ans" data-s="0.241">answer</div><div class="seg tap" data-s="0.066"></div></div>
         <p class="small">96.4% correct, no failures, 90th percentile 2.57 s.</p></div>
       <div class="run"><div class="run-head"><h3>Run 2</h3><span class="fig">0.91 s</span></div>
         <div class="stack" data-total="2.10"><div class="seg cap" data-s="0.338">shot</div><div class="seg loc" data-s="0.015"></div><div class="seg ocr" data-s="0.199">OCR</div><div class="seg ans" data-s="0.240">answer</div><div class="seg tap" data-s="0.073"></div></div>
-        <p class="small">97.0% correct on 911 of 912; one screen failed to find its layout. 90th percentile 1.36 s.</p></div>
+        <p class="small">97.0% correct on 911 of 912; one screen failed to find its layout. 90th percentile 1.36 s. Gemini was called for every screen.</p></div>
       <div class="keys"><span><i style="background:var(--ink-2)"></i>screenshot</span><span><i style="background:var(--teal-ink)"></i>find boxes</span><span><i style="background:var(--navy)"></i>OCR</span><span><i style="background:var(--orange-ink)"></i>answer</span><span><i style="background:#8a6a3a"></i>tap</span><span>Median of each stage, both bars on one scale.</span></div>
     </div>
   </div>
@@ -333,7 +333,7 @@ footer p{max-width:78ch}
 
 <footer>
   <div class="wrap">
-    <p>Measured in late November and early December 2026. Every number comes from the per-question result files in the <a href="https://github.com/fatgeek/jev-fallback-bench">jev-fallback-bench</a> repository, except the outage test, which the run reported. MIT licence, © 2026 fatgeek.</p>
+    <p>Measured in late November and early December 2026. Every number comes from the per-question result files in the <a href="https://github.com/fatgeek/jev-fallback-bench">jev-fallback-bench</a> repository, except the outage test, which the run reported. MIT licence, © 2026 fatgeek. The fonts are under the SIL Open Font License 1.1 (<a href="fonts/README.md">notices</a>).</p>
     <p>Jev™ and TypeSafe™ are trademarks of TypeSafe AI; Gemini and Pixel of Google LLC; Claude of Anthropic; other names belong to their owners. This is an independent benchmark, not affiliated with or endorsed by any of them. The illustration is AI-generated (GPT Image 2.6).</p>
   </div>
 </footer>

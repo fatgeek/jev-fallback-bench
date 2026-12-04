@@ -21,6 +21,9 @@ cat > ~/trivia/env.sh <<EOF
 export ADB_CMD="adb -s 127.0.0.1:$PORT" TRIVIA_RAW=1
 export TRIVIA_OUT=\$HOME/trivia/out TRIVIA_QFILE=\$HOME/trivia/questions.jsonl
 export JEV_KEY_FILE=\$HOME/trivia/keys/jev OPENROUTER_ENV=\$HOME/trivia/keys/openrouter.env
+# 1 = ask Gemini alongside Jev on every clue (fastest, as in phone run 2; one paid backup call per clue).
+# 0 = ask Gemini only when Jev is unsure or slow (about 23% of clues in the clean-text replay).
+export TRIVIA_EAGER=1
 EOF
 mkdir -p ~/trivia/out
-echo "Ready. Run:  source ~/trivia/env.sh && python3 -I ~/trivia/phone_loop.py sim 50"
+echo "Ready. Run:  source ~/trivia/env.sh && python3 -I ~/trivia/phone_loop.py sim"  # all questions in questions.jsonl

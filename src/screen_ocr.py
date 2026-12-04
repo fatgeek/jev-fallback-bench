@@ -100,6 +100,8 @@ if __name__ == "__main__":
     if cmd == "render":
         os.makedirs(IMG, exist_ok=True)
         n = int(sys.argv[2]) if len(sys.argv) > 2 else len(QS)
+        if not 0 < n <= len(QS):
+            sys.exit(f"render: N must be 1..{len(QS)} (the questions file has {len(QS)})")
         with ThreadPoolExecutor(8) as ex:
             list(ex.map(render, range(n)))
         print(f"rendered {n} images to {IMG}")

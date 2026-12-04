@@ -183,12 +183,14 @@ def stats(name, xs):
 def sim(n):
     import trivia_flow as jf
     from screen_ocr import QS, sim as textsim
+    if not 0 < n <= len(QS):  # check before any paid call or phone work
+        sys.exit(f"sim: N must be 1..{len(QS)} (the questions file has {len(QS)})")
     jf.jev(QS[0]); jf.openrouter(QS[0], BACKUP)  # warm both connections
     rows = []
     path = f"{OUT}/phone-sim.jsonl"
     with open(path, "w") as f:
         for i in range(n):
-            r = {"i": i}
+            r = {"i": i, "eager": EAGER}  # eager = Gemini asked on every clue, not only unsure/slow ones
             t_all = time.monotonic()
             r["show_s"], _ = show(i)
             time.sleep(0.3)  # viewer fade-in; excluded from the pipeline time below

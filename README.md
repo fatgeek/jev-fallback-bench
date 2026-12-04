@@ -12,7 +12,7 @@
 |---|:-:|:-:|:-:|
 | accuracy (912 clues) | 93.2% | 96.6% | **97.0%** |
 | median latency | 0.062 s | 0.336 s | **0.064 s** |
-| share of calls to the slow model | 0% | 100% | **~23%** |
+| share of questions sent to the slow model | 0% | 100% | **~23%** |
 
 ```mermaid
 flowchart LR
@@ -45,7 +45,8 @@ into [`results/summary.json`](results/summary.json), except where a line says *r
   1.3 s per screen, and accuracy drops from 97.0% on clean text to 96.7%.
 - On a Pixel 4a 5G the whole loop, screenshot to tap, ran at a 2.1 s median and 96.4% accuracy over 912
   screens with no failures. Caching the box positions and running tesseract in-process with the small model
-  brought a second full run to a 0.91 s median (p90 1.36 s) at 97.0%.
+  brought a second full run to a 0.91 s median (p90 1.36 s) at 97.0%. That run asked Gemini at the same time
+  as Jev on every screen ("eager" backup), so it made a Gemini call per question, not the ~23% above.
 - The OpenRouter calls for the whole experiment cost under $0.10 (*reported*).
 
 ## The question sets
@@ -67,6 +68,11 @@ confidence from 0 to 1.
 The OpenRouter backups get `max_tokens` 4 (64 for models that must reason first), temperature 0 and
 `provider.sort=latency`, and must reply with a single letter. Gemini needs `reasoning.effort=minimal`; with
 `none` it returned empty text.
+
+The recorded results were scored with an earlier, looser parser that took the first A–D letter anywhere in
+the reply, so a reply like "I don't know" would have counted as D. The replies themselves weren't saved, so
+this can't be checked after the fact. The code now accepts only a bare letter (`B`, `(B)`, `B.`) and treats
+anything else as unparsed.
 
 Calls run one at a time on warm keep-alive connections over home broadband, so the latencies are the round
 trips a single real-time client would see.
@@ -156,6 +162,7 @@ Run 2's changes (as described by the run's author; the result files hold only ti
 |---|---|---|
 | reuse box positions while a few edge pixels still match | find boxes 0.55 s | 0.015 s |
 | libtesseract in-process via ctypes, 4 MB "fast" English model, 5 crops in parallel | OCR 0.83 s | 0.20 s |
+| ask Gemini alongside Jev on every screen ("eager"), not only when Jev is unsure or slow | answer 0.24 s | 0.24 s |
 | **whole pipeline, screenshot to tap** | **2.10 s** (p90 2.57) | **0.91 s** (p90 1.36, max 2.61) |
 
 Run 2 answered 911 of 912 at 97.0%. One screen failed with "layout not found" because the box finder saw no
@@ -165,6 +172,12 @@ Gemini 225 at 90.7%, and 4 were late Jev answers (3 right). Most of the remainin
 
 *Reported:* on the phone, tesseract CLI startup alone took 0.26 s with the 23 MB standard model. Asking Gemini
 at the same time as Jev ("eager" backup) cut 10 slow clues from 2.95 s to 1.82 s in a desktop test.
+
+**Selective versus eager.** The ~23% figure is the clean-text policy replay: Gemini is asked only when Jev is
+under 0.8 confidence or slower than 0.5 s. Phone run 1 was selective. Phone run 2 was eager: one Gemini call
+for every screen (912), with Gemini's answer used on 225. In the results, `source` says which model's answer
+was used, not how many calls were made. `src/termux_setup.sh` sets `TRIVIA_EAGER=1` to match run 2; set it
+to `0` for selective calls. New phone runs record the setting in each row's `eager` field.
 
 ## Lessons
 
@@ -186,6 +199,7 @@ export TRIVIA_QFILE=$PWD/data/sample-questions.jsonl TRIVIA_OUT=$PWD/out
 export JEV_KEY_FILE=~/keys/jev OPENROUTER_ENV=~/keys/openrouter.env   # files you create; never commit them
 
 # offline, no keys needed
+python3 -I tests/test_flow.py                                  # answer-flow fault checks (stubbed models)
 python3 -I tools/summarize.py                                  # results/summary.json from results/raw
 TRIVIA_OUT=results/raw python3 -I src/trivia_flow.py simulate google/gemini-3.1-flash-lite
 python3 -I src/screen_ocr.py render && python3 -I src/screen_ocr.py ocr
@@ -210,6 +224,9 @@ latency, `pick` chosen index, `ok` correct, `confidence` (Jev), `provider`/`reas
 ## Licence
 
 MIT ([`LICENSE`](LICENSE)), © 2026 fatgeek: code, results, charts and this write-up.
+
+The web fonts in [`docs/fonts/`](docs/fonts) are not covered by the MIT licence. They are under the SIL Open
+Font License 1.1; the notices and licence text are beside them (see [`docs/fonts/README.md`](docs/fonts/README.md)).
 
 The banner illustration was AI-generated with GPT Image 2.6 (via kie.ai) on 2026-12-03; the title text was set in Roboto afterwards.
 

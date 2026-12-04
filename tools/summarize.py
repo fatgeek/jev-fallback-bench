@@ -68,7 +68,7 @@ def buckets(rows, edges=(0, .3, .5, .7, .8, .9, 1.01)):
 def main():
     S = {}
     o = load("opentdb-jev")
-    S["opentdb_jev"] = {"n": len(o), "accuracy": acc(o), "errors": sum(r["error"] for r in o), **lat([r["secs"] for r in o]),
+    S["opentdb_jev"] = {"n": len(o), "accuracy": acc(o), "errors": sum(1 for r in o if r["error"]), **lat([r["secs"] for r in o]),
                         "confidence_buckets": buckets(o)}
 
     bake = {}
