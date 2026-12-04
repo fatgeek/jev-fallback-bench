@@ -1,4 +1,27 @@
+<p align="center">
+  <img src="assets/banner.jpg" alt="A greyhound sprints with an A-B-C-D answer card past a stopwatch while an owl on a stack of books waits to catch any card it drops. Title: Fast first. Smart second." width="100%">
+</p>
+
 # A fast trivia answerer with a smarter backup
+
+<p align="center">
+  <b>97.0%</b> correct &nbsp;·&nbsp; <b>64 ms</b> median answer &nbsp;·&nbsp; <b>0.91 s</b> from screenshot to tap on a mid-range phone &nbsp;·&nbsp; <b>under $0.10</b> of backup-model calls
+</p>
+
+| | Jev alone | Gemini alone | **Jev, then Gemini if unsure** |
+|---|:-:|:-:|:-:|
+| accuracy (912 clues) | 93.2% | 96.6% | **97.0%** |
+| median latency | 0.062 s | 0.336 s | **0.064 s** |
+| share of calls to the slow model | 0% | 100% | **~23%** |
+
+```mermaid
+flowchart LR
+    S([phone screen]) -->|screenshot| O[find boxes + OCR]
+    O --> J{{"Jev<br/>~60 ms"}}
+    J -->|"confidence ≥ 0.8<br/>and under 0.5 s"| T([tap answer])
+    J -->|"unsure or slow"| G{{"Gemini 3.1 Flash Lite<br/>~340 ms"}}
+    G --> T
+```
 
 How fast and how accurate can a multiple-choice answerer be if it asks a very fast, cheap model first and
 only falls back to a slower, smarter one when it has to? This repo measures that for
@@ -185,3 +208,5 @@ latency, `pick` chosen index, `ok` correct, `confidence` (Jev), `provider`/`reas
 ## Licence
 
 Code: MIT ([`LICENSE`](LICENSE)). Results, charts and this write-up: CC BY 4.0.
+
+The banner illustration was AI-generated with GPT Image 2.6 (via kie.ai) on 2026-12-03; the title text was set in Roboto afterwards.
