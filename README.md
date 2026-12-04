@@ -8,7 +8,7 @@
   <b>97.0%</b> correct &nbsp;·&nbsp; <b>64 ms</b> median answer &nbsp;·&nbsp; <b>0.91 s</b> from screenshot to tap on a mid-range phone &nbsp;·&nbsp; <b>under $0.10</b> of backup-model calls
 </p>
 
-| | Jev alone | Gemini alone | **Jev, then Gemini if unsure** |
+| | Jev™ alone | Gemini alone | **Jev, then Gemini if unsure** |
 |---|:-:|:-:|:-:|
 | accuracy (912 clues) | 93.2% | 96.6% | **97.0%** |
 | median latency | 0.062 s | 0.336 s | **0.064 s** |
@@ -25,7 +25,7 @@ flowchart LR
 
 How fast and how accurate can a multiple-choice answerer be if it asks a very fast, cheap model first and
 only falls back to a slower, smarter one when it has to? This repo measures that for
-Jev (TypeSafe's `systemone` API at `api.typesafe.ai`) as the fast model and several OpenRouter models as
+Jev™ (TypeSafe™'s `systemone` API at `api.typesafe.ai`) as the fast model and several OpenRouter models as
 the backup. It then moves the same flow from clean text to text read off rendered phone screens, and finally
 onto a phone, as a latency study of an on-device screen-read → LLM → tap loop.
 
@@ -210,3 +210,11 @@ latency, `pick` chosen index, `ok` correct, `confidence` (Jev), `provider`/`reas
 Code: MIT ([`LICENSE`](LICENSE)). Results, charts and this write-up: CC BY 4.0.
 
 The banner illustration was AI-generated with GPT Image 2.6 (via kie.ai) on 2026-12-03; the title text was set in Roboto afterwards.
+
+## Trademarks
+
+Jev™ and TypeSafe™ are trademarks of TypeSafe AI. Gemini and Pixel are trademarks of Google LLC; Claude
+of Anthropic; OpenRouter, Mistral, gpt-oss and OpenAI of their respective owners; Jeopardy! is a registered
+trademark of Jeopardy Productions, Inc. All other names are the property of their respective owners and are
+used here only to identify the products tested. This is an independent benchmark, not affiliated with,
+sponsored by or endorsed by any of these companies.
