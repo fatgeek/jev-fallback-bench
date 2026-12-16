@@ -202,7 +202,7 @@ footer p{max-width:78ch}
     <h1>Fast first.<br>Smart second.</h1>
     <div class="intro">
     <p class="say">Right <span class="fig">97.0%</span> of the time, with a median answer in <span class="fig">64&nbsp;ms</span>, and <span class="fig">0.91&nbsp;s</span> from screenshot to tap on a mid-range phone.</p>
-    <p class="lede">Ask a very fast, cheap model first. When it hesitates, hand the question to a slower, smarter one. We tried that on 912 hard four-choice trivia clues, then ran the whole loop on a phone.</p>
+    <p class="lede">While exploring routing for an agentic operating system, I wondered how often a fast model would need a second opinion. I tested that on 912 four-choice trivia clues, then ran the whole loop on a phone.</p>
     </div>
     </div>
   </div>
@@ -210,7 +210,7 @@ footer p{max-width:78ch}
 <section id="race">
   <div class="wrap">
     <h2>One question, five clocks</h2>
-    <p class="lede">The same 100 clues went to Jev™ and to four models on OpenRouter, one at a time over warm connections. Jev was quickest by a wide margin, and it tied for most accurate.</p>
+    <p class="lede">I sent the same 100 clues to Jev™ and four models on OpenRouter, one at a time over warm connections. Jev was quickest by a wide margin, and it tied for most accurate.</p>
     <div class="race plate" id="raceBox">
       <div class="lane jev" data-ms="62"><div class="who">Jev<small>the fast model</small></div><div class="track"><div class="runner"></div></div><div class="res">62 ms · 97%</div></div>
       <div class="lane" data-ms="312"><div class="who">gpt-oss-120b<small>often returned no letter</small></div><div class="track"><div class="runner"></div></div><div class="res">312 ms · 78%</div></div>
@@ -265,7 +265,7 @@ footer p{max-width:78ch}
     </div>
     <div class="outage">
       <h3>It covers outages too</h3>
-      <p class="say">We broke 15% of Jev's calls on purpose, half failing at once and half hanging for three seconds. It still answered <span class="fig">200 of 200</span>, got <span class="fig">98%</span> right, and the slowest took <span class="fig">0.98 s</span>.</p>
+      <p class="say">I deliberately made 15% of Jev's calls fail. Half failed immediately and half hung for three seconds. With the backup, the system still answered <span class="fig">200 of 200</span>, got <span class="fig">98%</span> right, and the slowest took <span class="fig">0.98 s</span>.</p>
     </div>
   </div>
 </section>
@@ -320,7 +320,7 @@ footer p{max-width:78ch}
 
 <section id="lessons">
   <div class="wrap">
-    <h2>What we'd keep</h2>
+    <h2>What I’d keep</h2>
     <ol class="lessons">
       <li><h3>Calibration matters more than raw accuracy</h3><p>A fast model whose confidence you can trust tells you which fifth of the questions are worth the slow model's time.</p></li>
       <li><h3>Limit time as well as confidence</h3><p>A half-second deadline turns an outage or a DNS stall into a one-second answer instead of a hang.</p></li>
@@ -333,7 +333,7 @@ footer p{max-width:78ch}
 
 <footer>
   <div class="wrap">
-    <p>Measured in late November and early December 2026. Every number comes from the per-question result files in the <a href="https://github.com/fatgeek/jev-fallback-bench">jev-fallback-bench</a> repository, except the outage test, which the run reported. MIT licence, © 2026 fatgeek. The fonts are under the SIL Open Font License 1.1 (<a href="fonts/README.md">notices</a>).</p>
+    <p>I ran the tests in late November and early December 2026. Every number comes from the per-question result files in the <a href="https://github.com/fatgeek/jev-fallback-bench">jev-fallback-bench</a> repository, except the outage test, which the run reported. MIT licence, © 2026 fatgeek. The fonts are under the SIL Open Font License 1.1 (<a href="fonts/README.md">notices</a>).</p>
     <p>Jev™ and TypeSafe™ are trademarks of TypeSafe AI; Gemini and Pixel of Google LLC; Claude of Anthropic; other names belong to their owners. This is an independent benchmark, not affiliated with or endorsed by any of them. The illustration is AI-generated (GPT Image 2.6).</p>
   </div>
 </footer>

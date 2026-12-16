@@ -8,6 +8,22 @@
   <b>97.0%</b> correct &nbsp;·&nbsp; <b>64 ms</b> median answer &nbsp;·&nbsp; <b>0.91 s</b> from screenshot to tap on a mid-range phone &nbsp;·&nbsp; <b>under $0.10</b> of backup-model calls
 </p>
 
+## Why I tried this
+
+I started looking at model routing for an agentic operating system I’m thinking about building.
+An agent might pick a tool, check the result and then pick another tool. Half a second doesn’t sound
+like much until I have to wait for it at every step.
+
+I wanted to know whether I could let a fast model make most of those calls and still catch its mistakes.
+Trivia gave me a simple way to test the idea. Each clue had four choices and a known answer, so I could
+measure exactly how much time a second opinion cost and whether it helped.
+
+I called a backup when Jev™ was unsure of its answer or took too long to reply. I later expanded
+that experiment to six models and 30 pairings in
+[Model Cascade Bench](https://github.com/fatgeek/model-cascade-bench).
+
+## What I found
+
 <div align="center">
 
 | | Jev™ alone | Gemini alone | **Jev, then Gemini if unsure** |
@@ -22,14 +38,13 @@
   <img src="results/charts/flow.svg" alt="Phone screen, screenshot, find boxes and OCR, then Jev (about 60 ms). If Jev's confidence is at least 0.8 and it answered in under 0.5 s, tap its answer; if it is unsure or slow, ask Gemini 3.1 Flash Lite (about 340 ms) and tap that answer." width="820">
 </p>
 
-This repo measures a multiple-choice answerer that asks a very fast, cheap model first and falls back to a
-slower, smarter one only when it has to. The fast model is Jev™ (TypeSafe™'s `systemone` API at
-`api.typesafe.ai`); the backups are models on OpenRouter. The same flow then runs on text read off rendered
-phone screens, and finally on a phone, to time an on-device screen-read → LLM → tap loop.
+I used Jev™ (TypeSafe™'s `systemone` API at `api.typesafe.ai`) and tested backups on OpenRouter.
+The table shows a replay of recorded answers on clean text. I also measured how long the whole process
+took on a phone, from capturing the screen and reading the text to tapping an answer.
 
-All numbers below were measured in late November and early December 2026. They are recomputed from the
-per-question result files in [`results/raw/`](results/raw) by [`tools/summarize.py`](tools/summarize.py)
-into [`results/summary.json`](results/summary.json), except where a line says *reported*.
+I ran these tests in late November and early December 2026. Unless I mark a figure as *reported*,
+[`tools/summarize.py`](tools/summarize.py) computes it from the per-question files in
+[`results/raw/`](results/raw) and writes it to [`results/summary.json`](results/summary.json).
 
 ## Short version
 
@@ -50,7 +65,7 @@ into [`results/summary.json`](results/summary.json), except where a line says *r
 
 ## The question sets
 
-1. **Open Trivia DB**, 1,000 mixed 4-choice questions (public, CC BY-SA 4.0). Used for the first Jev run.
+1. **Open Trivia DB**, 1,000 mixed 4-choice questions (public, CC BY-SA 4.0). I used these questions for my first Jev run.
 2. **912 Jeopardy-style clues**, four-choice trivia clues written as statements ("this city…"), harder than
    Open Trivia DB because many lean on wordplay. The set is not published; see [`data/SCHEMA.md`](data/SCHEMA.md)
    for the format and [`data/sample-questions.jsonl`](data/sample-questions.jsonl) (8 questions written for this
@@ -68,13 +83,13 @@ The OpenRouter backups get `max_tokens` 4 (64 for models that must reason first)
 `provider.sort=latency`, and must reply with a single letter. Gemini needs `reasoning.effort=minimal`; with
 `none` it returned empty text.
 
-The recorded results were scored with an earlier, looser parser that took the first A–D letter anywhere in
-the reply, so a reply like "I don't know" would have counted as D. The replies themselves weren't saved, so
-this can't be checked after the fact. The code now accepts only a bare letter (`B`, `(B)`, `B.`) and treats
+I scored the original runs with a looser parser that took the first letter from A to D anywhere in
+the reply. It would have counted "I don't know" as D. I didn’t save the replies, so I can’t check how
+often that happened. The code now accepts only a bare letter (`B`, `(B)`, `B.`) and treats
 anything else as unparsed.
 
-Calls run one at a time on warm keep-alive connections over home broadband, so the latencies are the round
-trips a single real-time client would see.
+For the individual model tests, I made one call at a time over my home broadband connection. I kept the
+connections open between calls and measured the round trip from my client.
 
 ## Results
 
@@ -113,7 +128,7 @@ trips a single real-time client would see.
 
 </div>
 
-We picked Gemini 3.1 Flash Lite as the backup. It matched Jev's accuracy on this sample and was the fastest
+I picked Gemini 3.1 Flash Lite as the backup. It matched Jev's accuracy on this sample and was the fastest
 of the accurate models.
 
 ### 3. All 912 clues, and the escalation policy
@@ -131,17 +146,18 @@ of the accurate models.
 
 Gemini was right on 49 of Jev's 62 misses. On the 206 clues where Jev's confidence was under 0.8, Jev was
 right 72% of the time and Gemini 89%. Asking both every time trims the slow tail but doubles the calls.
-The policy rows replay the two recorded runs (`trivia_flow.py simulate`); they were not run live.
+I calculated the two policy rows by replaying the recorded runs (`trivia_flow.py simulate`).
 
 ![Latency CDF](results/charts/latency-cdf.svg)
 
-**Fault injection** (*reported*, `trivia_flow.py live`): 200 clues through the real `answer()` flow with 15% of
-Jev calls broken, half failing at once and half hanging 3 s. 200/200 answered, 98% correct, max 0.98 s.
+**Fault injection** (*reported*, `trivia_flow.py live`). I ran 200 clues through the real `answer()` flow and
+made 15% of Jev calls fail. Half failed at once and half hung for 3 s. The system answered 200/200,
+got 98% right and took at most 0.98 s.
 
 ### 4. From clean text to OCR'd screens
 
-Each clue was drawn as a 1080×2340 phone screen (Roboto Medium, a clue box and four answer boxes; see
-[`src/screen_ocr.py`](src/screen_ocr.py)) and read back with the tesseract CLI on a desktop PC.
+I drew each clue as a 1080×2340 phone screen with Roboto Medium, a clue box and four answer boxes
+(see [`src/screen_ocr.py`](src/screen_ocr.py)). I then read it back with the tesseract CLI on a desktop PC.
 
 - Text: 876/912 clues and 3,601/3,648 choices came back exact (*reported*). Errors are mostly `I` read as `|`
   or `l`; one-letter answers failed.
@@ -167,7 +183,7 @@ has been handled, median 48 ms, max 76 ms; the input dispatcher logged the touch
 
 **Run 2, 912 screens, with speed-ups:**
 
-What changed for run 2 (from the run notes; the result files hold only timings):
+I recorded the changes for run 2 in my notes. The result files hold only timings.
 
 <div align="center">
 
@@ -187,7 +203,7 @@ after 150 ms (rows record `retry` and `first_error`), saves the missed frame as 
 drops the cached layout, which in run 2 forced a full scan on the next screen too. A later check on the phone, with
 no model calls, found that the viewer's open animation runs about 0.3 s past `am start -W`: frames grabbed at once
 had no layout, frames grabbed 0.5 s later all did, and the retry recovered every early frame. The cached-layout check
-rejected the mid-animation frames. Why run 2 missed only one screen in 912 is not known. Jev answered 682 at 99.3%,
+rejected the mid-animation frames. I still don’t know why run 2 missed only one screen in 912. Jev answered 682 at 99.3%,
 Gemini 225 at 90.7%, and 4 were late Jev answers (3 right). Most of the remaining time goes to the screenshot
 (0.34 s, a 10 MB raw frame) and the answer (0.24 s).
 
@@ -202,8 +218,8 @@ to `0` for selective calls. New phone runs record the setting in each row's `eag
 
 ## Lessons
 
-- A fast model with calibrated confidence is worth more than a slightly more accurate slow one, because the
-  confidence tells you which 20% of questions to spend the slow model on.
+- Jev’s confidence score helped me decide which questions were worth sending to Gemini. I could use Jev
+  alone on most clues and let Gemini catch many of the mistakes on the rest.
 - Give the fast path a time limit as well as a confidence limit. With a 0.5 s hedge, an outage or a DNS
   stall costs about 1 s instead of hanging the loop.
 - Check what the backup sends back. gpt-oss-120b was fast but often spent its tokens reasoning and returned

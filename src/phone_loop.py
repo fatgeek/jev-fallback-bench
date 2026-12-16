@@ -88,7 +88,7 @@ def find_boxes(img):
     return clue, answers
 
 
-os.environ.setdefault("OMP_THREAD_LIMIT", "1")  # before libtesseract loads; we parallelise across crops instead
+os.environ.setdefault("OMP_THREAD_LIMIT", "1")  # before libtesseract loads; crops run in parallel
 TESSDATA = os.environ.get("TESSDATA_DIR")  # dir holding eng.traineddata; the 4 MB "fast" model loads and runs quicker
 _tls = threading.local()
 

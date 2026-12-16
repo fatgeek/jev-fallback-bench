@@ -67,7 +67,7 @@ def tesseract(img):
     buf = BytesIO(); img.save(buf, "PNG")
     r = subprocess.run(["tesseract", "stdin", "stdout", "--psm", "6", "-l", "eng"],
                        input=buf.getvalue(), capture_output=True, check=True,
-                       env={**os.environ, "OMP_THREAD_LIMIT": "1"})  # one thread each; we parallelise per image
+                       env={**os.environ, "OMP_THREAD_LIMIT": "1"})  # one thread each; images run in parallel
     return " ".join(r.stdout.decode().split())
 
 
